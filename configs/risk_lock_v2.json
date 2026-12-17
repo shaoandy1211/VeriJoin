@@ -1,0 +1,19 @@
+{
+  "code/risk_2b.py": "998f1806b1e806567547430b0bb505892a26e144d199be108b1876d17ae99f5d",
+  "code/test_risk_2b.py": "64dee31105fad2a3793efa149dab0d06b3f57e4e463ed9fd6d55c58ae9b7e8ee",
+  "docs/02_method_formal_spec_v2.md": "9b208cf6707fd75d385e18773af15ec8fe8386191a3c94391fc68612501db340",
+  "results/runs/phase2_dev/phase2b/06_review.md": "61a3e3240c8ccc5804e468a6bd37806b00900ac7d6b3faa56b1ef53c83c25902",
+  "results/runs/phase2_dev/phase2b/guard_v2/card_games.json": "4f8bb943ef554d18f357a13b8375f99ce16564f540d73b0452a6dc790ea7f790",
+  "results/runs/phase2_dev/phase2b/offline_completion/battle_death.json": "8c6c8d76d2538e53cefbd6ad219c76a77b29e43b7a8c6349cbb7e6fc33a6c783",
+  "results/runs/phase2_dev/phase2b/offline_completion/card_games_timings.json": "f73e181a8fa693539183fe9c41e8e45fbb67e15319957bd3740d208a68c69ed9",
+  "results/runs/phase2_dev/phase2b/offline_completion/counterexamples.json": "3276843afc7093d6306e41b1e2b2b7dd515b5817b82bd9eaaf3b2376f0920399",
+  "results/runs/phase2_dev/phase2b/offline_completion/counts.json": "9ca241cbd6b1fb76e15c25e35d5c509af40f14fc7c7a7b058ac86980e5dd0a29",
+  "results/runs/phase2_dev/phase2b/offline_completion/debit_card_specializing.json": "7217f0d68105a740acf1afa7fb10bce99c2a1baa20220fbd24ea729ab651879a",
+  "results/runs/phase2_dev/phase2b/offline_completion/debit_card_specializing_timings.json": "3c4270c70f10147cc8f1b8f94a2ca6186612d84d9bb67248f7fdae4238f3e912",
+  "results/runs/phase2_dev/phase2b/offline_completion/employee_hire_evaluation.json": "e3996a2ada79358493b23aba4ef8d55156c2adc8309cf7e3d1d8a2996d2b0a8c",
+  "results/runs/phase2_dev/phase2b/offline_completion/performance.json": "1b262ddab48b106abdfa712f6a4a41060d4851dcf0ae777e2ecce9ca41f28bac",
+  "results/runs/phase2_dev/phase2b/offline_completion/poker_player.json": "28664f26ab981c79aadea6b4249df7e56b66aa0710cd83cb9c5b3328c227bd16",
+  "results/runs/phase2_dev/phase2b/offline_completion/positives.json": "adc1ddcb979b0921e3b73782b1f95d560a7d2798e6fb839bd60c41a4c04a3ef5",
+  "results/runs/phase2_dev/phase2b/offline_completion/wta_1.json": "6b4b8a11679c96b5341854ec2a3e5b4cd3037db4b01710e7f91640acac40bdb1",
+  "results/runs/phase2_dev/phase2b/test_risk.txt": "24a3249505395611b03f638d86c4afcab264b8afaf66f7483e46d73f0131d8af"
+}

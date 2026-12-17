@@ -1,0 +1,43 @@
+{
+  "cap": {
+    "check": 1024,
+    "draft": 768,
+    "repair": 768
+  },
+  "context": 8192,
+  "decoder": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "n": 1,
+    "seed": 20261215,
+    "stream": false,
+    "temperature": 0,
+    "top_p": 1
+  },
+  "draft_source": {
+    "CoEvo-Restricted": "G",
+    "F": "F",
+    "F3": "F",
+    "G": "G",
+    "G3": "G",
+    "H": "H",
+    "H3": "H",
+    "M1": "H",
+    "M2-only": "H",
+    "NoProbe": "H",
+    "Ours-Balanced": "H",
+    "Ours-Strict": "H"
+  },
+  "frozen_concurrency": 16,
+  "probe": {
+    "EDGE_MS": 300,
+    "MAX_EDGES": 8,
+    "MIN_N": 5,
+    "SAMPLE": 500,
+    "SCAN": 2048,
+    "SUPPORT": 0.95,
+    "TOTAL_MS": 1200
+  },
+  "retries": 0
+}

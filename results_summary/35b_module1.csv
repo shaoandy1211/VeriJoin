@@ -1,0 +1,3 @@
+arm,scope,n_roles,initial_flagged_roles,role_flag_pct,inspected_edges,edge_flag_pct,zero_warning_roles,initial_zero_blocks,independent_key_warning_roles,shared_override_roles,shared_per_key_warning_pct,post_pairs,post_in_initial_warning_roles,post_applicability
+Ours-Balanced,actual,2444,157,6.423895253682487,unreported,unreported,81,unreported,77,0,0.0,4,3,applicable
+Ours-Strict,actual,2444,157,6.423895253682487,unreported,unreported,81,unreported,77,0,0.0,0,0,no repair

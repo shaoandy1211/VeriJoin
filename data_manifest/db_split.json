@@ -1,0 +1,26 @@
+{
+  "development": {
+    "databases": 6,
+    "exclude_stem_sha256": [
+      "1282ec97735110a8cafb9c5c384f57290828058d15a76490e5d73fe9b36cb408",
+      "332a228e886f3105cadcd84acccf9b2ea631eff03394d286f2c9248a9e152df3",
+      "3f11f09c5fdb633472aedb1ef080c9b489852a16e52cfad72c6ac753dac81c79",
+      "5e0070ce93d2b15091c08e49fffdf0cb220021263c2035b166b376a088352dff",
+      "78fd09b13dfdb1b5f3a8c3a3a1a45e620ca8328e9e86b38ad67c422a1d2acc72",
+      "e02698a905ef02b98edfd9e264cb0b69b17b22e4cafccb0ba3496686ed172f1d"
+    ],
+    "pairs": 150
+  },
+  "held_out": {
+    "all": 1222,
+    "all_comparable": 1219,
+    "bird": 9,
+    "databases": 25,
+    "single": 883,
+    "single_comparable": 880,
+    "spider": 16,
+    "strict": 755,
+    "strict_comparable": 752
+  },
+  "split_sha256": "fbfbbcd4fc6f33fdb50f583819978141616daa94793a8fc70cb602709fb17254"
+}
