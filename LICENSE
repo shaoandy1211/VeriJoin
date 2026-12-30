@@ -22,10 +22,12 @@ SOFTWARE.
 
 Third-Party Notices
 
-The MIT License above applies only to the original VeriJoin implementation
-and the offline verification and plotting scripts in this repository.
+The MIT License above applies to the original VeriJoin implementation
+and the offline verification scripts and synthetic demo in this repository.
 
 Spider, BIRD, RBAC-Text2SQL, official third-party evaluators, model weights,
 tokenizers and upstream Python dependencies are neither distributed nor
 sublicensed with this package. They remain subject to their respective
 original licenses.
+
+The aggregated summary tables and demo media assets in this release are provided under the same MIT License.

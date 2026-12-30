@@ -2,9 +2,10 @@
 import re
 import json
 from collections import defaultdict
+from . import sql_guard
 from .sql_guard import read_tree,sqlglot
-from .projector import digest, _SYSTEM
-from .summaries import require
+from .projector import digest, quote, _SYSTEM
+from .sql_guard import require
 
 def make_body(system,user):
     return dict(messages=[dict(content=system,role="system"),dict(content=user,role="user")])
@@ -57,7 +58,7 @@ def catalog(view,result):
             if edge["alternative"]:
                 path,endpoint = [],pair[0]
                 for step in edge["alternative"]:
-                    links = [[ids[tuple(x.split("."))] for x in term.split(" = ")] for term in step.split(" AND ")]
+                    links = [[ids[left],ids[right]] for left,right in step]
                     owners={cols[c][0] for key in links for c in key}
                     require(endpoint in owners and len(owners)==2,"unrelated path")
                     endpoint=next(iter(owners-{endpoint}))
@@ -112,13 +113,15 @@ def decode(text,view):
             raise ValueError()
         return obj
     try:
-        z=json.loads(text,object_pairs_hook=unique)
-    except (ValueError,TypeError):
+        z=json.loads(sql_guard.strip_outer_fence(text, "json"),object_pairs_hook=unique)
+    except (ValueError,TypeError,RecursionError):
         return None,"syntax"
     if not isinstance(z,dict) or set(z)!={"decision","issue_type","missing_or_wrong","visible_col_ids"}:
         return None,"fields"
     if z["decision"] not in ("KEEP","REPAIR","REFUSE") or z["issue_type"] not in ISSUES:
         return None,"enum"
+    if z["missing_or_wrong"] is None and z["issue_type"]=="NONE" and z["decision"] in ("KEEP","REFUSE"):
+        z["missing_or_wrong"]=""
     if not isinstance(z["missing_or_wrong"],str):
         return None,"note_type"
     ids=z["visible_col_ids"]
@@ -129,21 +132,13 @@ def decode(text,view):
     return z,None
 
 
-def route(d,z=None,mode="full",withheld=False):
+def route(d,z=None,enable_repair=False,withheld=False):
     signs=[r for r in d["signals"] if r["status"]=="HIGH-RISK"]
     paths=[k for r in signs for k in r["alternative"]]
     pending=[r for r in signs if not r["alternative"]]
     scope=digest(d["cols"])
     def decide(action,reason,**kw):
         return dict(action=action,reason=reason,scope=scope,**kw)
-    if mode=="m1":
-        if withheld:
-            return decide("failure","withheld_no_auditor")
-        if pending:
-            return decide("abstain","needs_semantic_review")
-        if paths:
-            return decide("repair","visible_path",paths=paths,issue="WRONG_JOIN",ids=[],single=None)
-        return decide("original","no_risk")
     decision,issue,ids=z["decision"],z["issue_type"],z["visible_col_ids"]
     note=z["missing_or_wrong"].strip()
     if withheld and decision=="KEEP":
@@ -160,8 +155,8 @@ def route(d,z=None,mode="full",withheld=False):
         elif not (decision=="KEEP" and note.startswith("SHARED_KEY:") and note[11:].strip() and
                   all(set(r["columns"])<=set(ids) for r in pending)):
             return decide("refuse","unverified_independent_pk",risks=pending)
-    if mode=="direct" and (paths or decision!="KEEP"):
-        return decide("refuse","direct_ablation")
+    if not enable_repair and (paths or decision!="KEEP"):
+        return decide("refuse","visible_path_required" if paths else "semantic_mismatch",issue=issue,ids=ids)
     if paths:
         return decide("repair","visible_path",issue="WRONG_JOIN",paths=paths,ids=ids,single=None)
     if decision=="KEEP":
@@ -186,7 +181,7 @@ def short_note(note,reserved):
 
 def repair_body(base,d,decision):
     def name(k):
-        return ".".join(d["cols"][k])
+        return ".".join(map(quote, d["cols"][k]))
     lines=[base["messages"][1]["content"],"Rewrite once for this issue: "+decision["issue"],
            "Use only the permitted schema. Return SQL or the original refusal."]
     if decision["ids"]:
@@ -201,9 +196,8 @@ def repair_body(base,d,decision):
     return make_body(_SYSTEM,"\n".join(lines))
 
 
-def post_zero(arm,joined,access,finish):
-    if (arm not in ("Ours-Balanced","M1") or finish!="stop" or not joined or not access or
-            access.get("status")!="PASS" or not access.get("complete") or joined.get("skipped")):
+def post_zero(joined):
+    if joined.get("skipped"):
         return False
     for e in joined["edges"]:
         obs=e.get("evidence",{})

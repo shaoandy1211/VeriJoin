@@ -1,0 +1,49 @@
+1
+00:00:00,300 --> 00:00:05,148
+Hiding restricted foreign keys stops direct leaks—
+yet leaves unrelated integer primary keys exposed.
+
+2
+00:00:05,398 --> 00:00:14,494
+Column-hiding baseline joins ticket_no to account_no (7 wrong rows)
+or drops hidden filters to miscount 515 vs 206 seats.
+
+3
+00:00:14,844 --> 00:00:19,860
+Module 1 verifies cross-table joins locally
+over granted columns only—zero LLM calls.
+
+4
+00:00:20,110 --> 00:00:25,318
+In milliseconds, value probing flags partial overlap
+and unlinked ranges as high-risk evidence for M2.
+
+5
+00:00:25,668 --> 00:00:31,212
+Module 2 audits drafts against permitted catalog C1–C4
+and M1 evidence—never exposing hidden names.
+
+6
+00:00:31,462 --> 00:00:36,166
+On unresolved risks or missing filters, a deterministic router
+blocks execution and stamps Cert_ref.json.
+
+7
+00:00:36,516 --> 00:00:41,892
+With every column unlocked, filtering 'open' against stored 'OPN'
+hits 0 rows on the read-only trial.
+
+8
+00:00:42,142 --> 00:00:53,926
+On empty/all-NULL trials only, Module 3 surfaces CLS, OPN, HLD,
+refines once, re-verifies AST & M1, rescues 5 rows (safe fallback).
+
+9
+00:00:54,276 --> 00:01:00,972
+VeriJoin unifies probing, refusal, and value recovery—
+training-free, <= 3 LLM calls by default.
+
+10
+00:01:01,222 --> 00:01:06,166
+Try VeriJoin Workbench locally:
+python -B demo/app.py

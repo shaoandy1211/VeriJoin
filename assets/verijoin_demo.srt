@@ -1,0 +1,49 @@
+1
+00:00:00,300 --> 00:00:09,396
+VeriJoin Workbench — Safe Role-Based Text-to-SQL
+Offline sandbox: preset model replies · live SQLite & VeriJoin verification.
+
+2
+00:00:09,696 --> 00:00:16,344
+Query Workspace: Permitted Tables shows granted columns only,
+with 3-row safe previews on authorized tables.
+
+3
+00:00:16,644 --> 00:00:25,044
+Authorized Manager shows the M1 → M2 → M3 trace, 5 verified open tickets,
+Authorized SQL, Copy SQL, and Export CSV.
+
+4
+00:00:25,394 --> 00:00:33,890
+Edit Policy opens the 3-column Grants grid: creating Support Analyst
+and revoking foreign keys updates Authorized DDL live & exports policy.json.
+
+5
+00:00:34,240 --> 00:00:39,976
+Session History re-runs the same query under Support Analyst—
+withholding the draft for an instant full-screen Safe Refusal.
+
+6
+00:00:40,326 --> 00:00:51,174
+Cert_ref.json hides restricted names. Model Settings configures OpenAI,
+DeepSeek, vLLM, or Ollama; launch with --db to mount read-only SQLite.
+
+7
+00:00:51,574 --> 00:01:01,294
+Compare & Ablation Lab: on a hidden foreign key, baseline emits 7 wrong rows;
+M1 flags HIGH-RISK (0 LLM calls) and M2 issues Safe Refusal.
+
+8
+00:01:01,694 --> 00:01:09,878
+With a hidden filter column, baseline miscounts 515 vs 206 seats,
+while VeriJoin safely refuses (MISSING_CONDITION).
+
+9
+00:01:10,228 --> 00:01:17,284
+On an authorized empty trial, baseline returns 0 rows;
+Full VeriJoin recovers all 5 open tickets using stored code 'OPN'.
+
+10
+00:01:17,634 --> 00:01:23,490
+Launch VeriJoin Workbench locally:
+python -B demo/app.py  |  python -B demo/app.py --db your.sqlite

@@ -1,0 +1,3 @@
+model,warned,restricted,allow_different,lost,deny_legal,precision_line,alerts_line,invoked_n,invoked_sum_ms,invoked_timing_line,warned_n,warned_sum_ms,warned_timing_line
+Qwen3.6-35B-A3B,157,146,10,1,0,2,8,1768,11673.800900782226,2,157,1815.2603998896666,7
+Qwen3.8-27B,63,60,3,0,4,3,20,1177,6854.002299660351,13,63,589.6732994006015,18

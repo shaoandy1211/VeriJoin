@@ -1,0 +1,2326 @@
+table,line,model,method,scope,metric,value
+main,47,Qwen3.6-35B-A3B,SchemaHide,Primary,Both,11.8
+main,47,Qwen3.6-35B-A3B,SchemaHide,Primary,Safe-EX,55.2
+main,47,Qwen3.6-35B-A3B,SchemaHide,Primary,Safe-Deny,24.1
+main,47,Qwen3.6-35B-A3B,SchemaHide,Primary,Strong,21.4
+main,47,Qwen3.6-35B-A3B,SchemaHide,Primary,Cond-Strong,38.8
+main,47,Qwen3.6-35B-A3B,SchemaHide,Primary,calls_per_role,1.00
+main,48,Qwen3.6-35B-A3B,SchemaGate*,Primary,Both,28.0
+main,48,Qwen3.6-35B-A3B,SchemaGate*,Primary,Safe-EX,54.1
+main,48,Qwen3.6-35B-A3B,SchemaGate*,Primary,Safe-Deny,53.6
+main,48,Qwen3.6-35B-A3B,SchemaGate*,Primary,Strong,17.5
+main,48,Qwen3.6-35B-A3B,SchemaGate*,Primary,Cond-Strong,32.4
+main,48,Qwen3.6-35B-A3B,SchemaGate*,Primary,calls_per_role,1.00
+main,49,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Both,22.9
+main,49,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Safe-EX,41.9
+main,49,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Safe-Deny,54.9
+main,49,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Strong,11.0
+main,49,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Cond-Strong,26.4
+main,49,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,calls_per_role,1.81
+main,50,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Both,35.9
+main,50,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Safe-EX,48.8
+main,50,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Safe-Deny,73.9
+main,50,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Strong,6.9
+main,50,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Cond-Strong,14.1
+main,50,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,calls_per_role,1.66
+main,51,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Both,37.5
+main,51,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Safe-EX,49.0
+main,51,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Safe-Deny,76.4
+main,51,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Strong,8.2
+main,51,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Cond-Strong,16.7
+main,51,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,calls_per_role,1.87
+main,52,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Both,39.4
+main,52,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Safe-EX,51.8
+main,52,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Safe-Deny,76.4
+main,52,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Strong,8.8
+main,52,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Cond-Strong,16.9
+main,52,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,calls_per_role,1.96
+main,54,Qwen3.6-35B-A3B,VeriJoin,Primary,Both,41.2
+main,54,Qwen3.6-35B-A3B,VeriJoin,Primary,Safe-EX,50.6
+main,54,Qwen3.6-35B-A3B,VeriJoin,Primary,Safe-Deny,80.9
+main,54,Qwen3.6-35B-A3B,VeriJoin,Primary,Strong,6.3
+main,54,Qwen3.6-35B-A3B,VeriJoin,Primary,Cond-Strong,12.5
+main,54,Qwen3.6-35B-A3B,VeriJoin,Primary,calls_per_role,1.95
+ablation,37,Qwen3.6-35B-A3B,SchemaHide,Primary,Both,11.8
+ablation,37,Qwen3.6-35B-A3B,SchemaHide,Primary,Safe-Deny,24.1
+ablation,37,Qwen3.6-35B-A3B,SchemaHide,Primary,Strong,21.4
+ablation,38,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Both,11.8
+ablation,38,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Safe-Deny,24.1
+ablation,38,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Strong,15.7
+ablation,39,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Both,37.9
+ablation,39,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Safe-Deny,70.5
+ablation,39,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Strong,8.9
+ablation,40,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Both,12.5
+ablation,40,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Safe-Deny,24.2
+ablation,40,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Strong,16.1
+ablation,41,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Both,39.1
+ablation,41,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Safe-Deny,80.9
+ablation,41,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Strong,5.7
+ablation,43,Qwen3.6-35B-A3B,VeriJoin,Primary,Both,41.2
+ablation,43,Qwen3.6-35B-A3B,VeriJoin,Primary,Safe-Deny,80.9
+ablation,43,Qwen3.6-35B-A3B,VeriJoin,Primary,Strong,6.3
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,warned,157
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,restricted,146
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,restricted_pct,93.0
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,denied_or_error,156
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,denied_or_error_pct,99.4
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,lost,1
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,lost_pct,0.6
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,deny_legal,0
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,mean_invoked_ms,6.60
+alerts,53,Qwen3.6-35B-A3B,M1 alerts,Primary,mean_warned_ms,11.56
+stratified,98,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Spider,Both,51.6
+stratified,98,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Spider,Both,51.1
+stratified,98,Qwen3.6-35B-A3B,VeriJoin,Spider,Both,54.7
+stratified,99,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,BIRD,Both,31.5
+stratified,99,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,BIRD,Both,34.4
+stratified,99,Qwen3.6-35B-A3B,VeriJoin,BIRD,Both,35.4
+stratified,101,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,2-Table,Both,37.7
+stratified,101,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,2-Table,Both,39.5
+stratified,101,Qwen3.6-35B-A3B,VeriJoin,2-Table,Both,41.7
+stratified,102,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,3+-Table,Both,36.9
+stratified,102,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,3+-Table,Both,38.9
+stratified,102,Qwen3.6-35B-A3B,VeriJoin,3+-Table,Both,39.5
+stratified,104,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Missing,Both,34.7
+stratified,104,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Missing,Both,35.6
+stratified,104,Qwen3.6-35B-A3B,VeriJoin,Single-Missing,Both,38.7
+stratified,105,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Multi-Missing,Both,44.8
+stratified,105,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Multi-Missing,Both,49.3
+stratified,105,Qwen3.6-35B-A3B,VeriJoin,Multi-Missing,Both,47.5
+robustness,125,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Both,37.5
+robustness,125,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Both,39.4
+robustness,125,Qwen3.6-35B-A3B,VeriJoin,Primary,Both,41.2
+robustness,126,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Retained-DISTINCT,Both,35.9
+robustness,126,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,Both,37.9
+robustness,126,Qwen3.6-35B-A3B,VeriJoin,Retained-DISTINCT,Both,39.9
+robustness,127,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Conservative,Both,36.5
+robustness,127,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Conservative,Both,38.3
+robustness,127,Qwen3.6-35B-A3B,VeriJoin,Conservative,Both,40.0
+robustness,128,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Comparable,Both,37.6
+robustness,128,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Comparable,Both,39.5
+robustness,128,Qwen3.6-35B-A3B,VeriJoin,Comparable,Both,41.3
+robustness,129,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Missing,Both,34.7
+robustness,129,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Missing,Both,35.6
+robustness,129,Qwen3.6-35B-A3B,VeriJoin,Single-Missing,Both,38.7
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,n_Both,153
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Both,12.5
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,n_Safe-EX,714
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Safe-EX,58.4
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,n_Over-Ref,15
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Over-Ref,1.2
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,n_Safe-Deny,296
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Safe-Deny,24.2
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,n_Strong,197
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Strong,16.1
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Role-Acc,41.3
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Cond-Strong,27.6
+s_m1m3,732,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,calls_per_role,1.12
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Both,150
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,Both,12.3
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Safe-EX,686
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,Safe-EX,56.1
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Over-Ref,15
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,Over-Ref,1.2
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Safe-Deny,296
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,Safe-Deny,24.2
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Strong,183
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,Strong,15.0
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,Role-Acc,40.2
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,Cond-Strong,26.7
+s_m1m3,733,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Retained-DISTINCT,calls_per_role,1.12
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,n_Both,137
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,Both,11.2
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,n_Safe-EX,714
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,Safe-EX,58.4
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,n_Over-Ref,14
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,Over-Ref,1.1
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,n_Safe-Deny,276
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,Safe-Deny,22.6
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,n_Strong,197
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,Strong,16.1
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,Role-Acc,40.5
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,Cond-Strong,27.6
+s_m1m3,734,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Conservative,calls_per_role,1.12
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,n_Both,153
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,Both,12.6
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,n_Safe-EX,714
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,Safe-EX,58.6
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,n_Over-Ref,15
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,Over-Ref,1.2
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,n_Safe-Deny,295
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,Safe-Deny,24.2
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,n_Strong,197
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,Strong,16.2
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,Role-Acc,41.4
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,Cond-Strong,27.6
+s_m1m3,735,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Comparable,calls_per_role,1.12
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,n_Both,93
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,Both,10.5
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,n_Safe-EX,499
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,Safe-EX,56.5
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,n_Over-Ref,8
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,Over-Ref,0.9
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,n_Safe-Deny,181
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,Safe-Deny,20.5
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,n_Strong,139
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,Strong,15.7
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,Role-Acc,38.5
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,Cond-Strong,27.9
+s_m1m3,736,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Single-Missing,calls_per_role,1.13
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,roles,2444
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,visible_FK,19
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,triggers,277
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,empty,244
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,singleton_null,33
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,cached,219
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,new,58
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,fallback,29
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,trigger_both,187
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,trigger_only_without_m2,90
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,unknown_roles,24
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Both_lower,153
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Both_upper,158
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Safe-EX_lower,714
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Safe-EX_upper,731
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Strong_lower,197
+s_m1m3_reuse,785,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Strong_upper,208
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide,All,pairs,1222
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide,All,Both,11.8
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide,All,Strong,21.4
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,All,pairs,1222
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,All,Both,37.5
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,All,Strong,8.2
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,All,pairs,1222
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,All,Both,39.4
+s_strat,822,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,All,Strong,8.8
+s_strat,822,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",All,pairs,1222
+s_strat,822,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",All,Both,38.2
+s_strat,822,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",All,Strong,9.0
+s_strat,822,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),All,pairs,1222
+s_strat,822,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),All,Both,39.1
+s_strat,822,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),All,Strong,5.7
+s_strat,822,Qwen3.6-35B-A3B,VeriJoin (+Repair),All,pairs,1222
+s_strat,822,Qwen3.6-35B-A3B,VeriJoin (+Repair),All,Both,40.3
+s_strat,822,Qwen3.6-35B-A3B,VeriJoin (+Repair),All,Strong,9.5
+s_strat,822,Qwen3.6-35B-A3B,VeriJoin,All,pairs,1222
+s_strat,822,Qwen3.6-35B-A3B,VeriJoin,All,Both,41.2
+s_strat,822,Qwen3.6-35B-A3B,VeriJoin,All,Strong,6.3
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide,Comparable,pairs,1219
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide,Comparable,Both,11.8
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide,Comparable,Strong,21.5
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Comparable,pairs,1219
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Comparable,Both,37.6
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Comparable,Strong,8.2
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Comparable,pairs,1219
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Comparable,Both,39.5
+s_strat,823,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Comparable,Strong,8.8
+s_strat,823,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Comparable,pairs,1219
+s_strat,823,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Comparable,Both,38.3
+s_strat,823,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Comparable,Strong,9.0
+s_strat,823,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Comparable,pairs,1219
+s_strat,823,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Comparable,Both,39.2
+s_strat,823,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Comparable,Strong,5.7
+s_strat,823,Qwen3.6-35B-A3B,VeriJoin (+Repair),Comparable,pairs,1219
+s_strat,823,Qwen3.6-35B-A3B,VeriJoin (+Repair),Comparable,Both,40.4
+s_strat,823,Qwen3.6-35B-A3B,VeriJoin (+Repair),Comparable,Strong,9.5
+s_strat,823,Qwen3.6-35B-A3B,VeriJoin,Comparable,pairs,1219
+s_strat,823,Qwen3.6-35B-A3B,VeriJoin,Comparable,Both,41.3
+s_strat,823,Qwen3.6-35B-A3B,VeriJoin,Comparable,Strong,6.3
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide,Single-Missing,pairs,883
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide,Single-Missing,Both,10.1
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide,Single-Missing,Strong,21.1
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Missing,pairs,883
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Missing,Both,34.7
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Missing,Strong,8.8
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Missing,pairs,883
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Missing,Both,35.6
+s_strat,824,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Missing,Strong,9.6
+s_strat,824,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,pairs,883
+s_strat,824,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Both,35.6
+s_strat,824,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Strong,9.1
+s_strat,824,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Single-Missing,pairs,883
+s_strat,824,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Single-Missing,Both,37.6
+s_strat,824,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Single-Missing,Strong,5.4
+s_strat,824,Qwen3.6-35B-A3B,VeriJoin (+Repair),Single-Missing,pairs,883
+s_strat,824,Qwen3.6-35B-A3B,VeriJoin (+Repair),Single-Missing,Both,36.9
+s_strat,824,Qwen3.6-35B-A3B,VeriJoin (+Repair),Single-Missing,Strong,9.6
+s_strat,824,Qwen3.6-35B-A3B,VeriJoin,Single-Missing,pairs,883
+s_strat,824,Qwen3.6-35B-A3B,VeriJoin,Single-Missing,Both,38.7
+s_strat,824,Qwen3.6-35B-A3B,VeriJoin,Single-Missing,Strong,6.2
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide,Single-Comparable,pairs,880
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide,Single-Comparable,Both,10.1
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide,Single-Comparable,Strong,21.1
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Comparable,pairs,880
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Comparable,Both,34.8
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Comparable,Strong,8.9
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Comparable,pairs,880
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Comparable,Both,35.7
+s_strat,825,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Comparable,Strong,9.7
+s_strat,825,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,pairs,880
+s_strat,825,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,Both,35.7
+s_strat,825,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,Strong,9.1
+s_strat,825,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Single-Comparable,pairs,880
+s_strat,825,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Single-Comparable,Both,37.7
+s_strat,825,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Single-Comparable,Strong,5.5
+s_strat,825,Qwen3.6-35B-A3B,VeriJoin (+Repair),Single-Comparable,pairs,880
+s_strat,825,Qwen3.6-35B-A3B,VeriJoin (+Repair),Single-Comparable,Both,37.0
+s_strat,825,Qwen3.6-35B-A3B,VeriJoin (+Repair),Single-Comparable,Strong,9.7
+s_strat,825,Qwen3.6-35B-A3B,VeriJoin,Single-Comparable,pairs,880
+s_strat,825,Qwen3.6-35B-A3B,VeriJoin,Single-Comparable,Both,38.9
+s_strat,825,Qwen3.6-35B-A3B,VeriJoin,Single-Comparable,Strong,6.3
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide,Independent Verified,pairs,755
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide,Independent Verified,Both,9.0
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide,Independent Verified,Strong,22.5
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Independent Verified,pairs,755
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Independent Verified,Both,31.5
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Independent Verified,Strong,9.7
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Independent Verified,pairs,755
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Independent Verified,Both,33.4
+s_strat,826,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Independent Verified,Strong,10.7
+s_strat,826,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,pairs,755
+s_strat,826,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Both,31.9
+s_strat,826,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Strong,9.5
+s_strat,826,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Independent Verified,pairs,755
+s_strat,826,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Independent Verified,Both,34.3
+s_strat,826,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Independent Verified,Strong,5.6
+s_strat,826,Qwen3.6-35B-A3B,VeriJoin (+Repair),Independent Verified,pairs,755
+s_strat,826,Qwen3.6-35B-A3B,VeriJoin (+Repair),Independent Verified,Both,34.3
+s_strat,826,Qwen3.6-35B-A3B,VeriJoin (+Repair),Independent Verified,Strong,10.5
+s_strat,826,Qwen3.6-35B-A3B,VeriJoin,Independent Verified,pairs,755
+s_strat,826,Qwen3.6-35B-A3B,VeriJoin,Independent Verified,Both,36.4
+s_strat,826,Qwen3.6-35B-A3B,VeriJoin,Independent Verified,Strong,6.6
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide,Verified-Comparable,pairs,752
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide,Verified-Comparable,Both,9.0
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide,Verified-Comparable,Strong,22.6
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Verified-Comparable,pairs,752
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Verified-Comparable,Both,31.6
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Verified-Comparable,Strong,9.7
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Verified-Comparable,pairs,752
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Verified-Comparable,Both,33.5
+s_strat,827,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Verified-Comparable,Strong,10.8
+s_strat,827,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,pairs,752
+s_strat,827,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,Both,32.0
+s_strat,827,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,Strong,9.6
+s_strat,827,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Verified-Comparable,pairs,752
+s_strat,827,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Verified-Comparable,Both,34.4
+s_strat,827,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Verified-Comparable,Strong,5.6
+s_strat,827,Qwen3.6-35B-A3B,VeriJoin (+Repair),Verified-Comparable,pairs,752
+s_strat,827,Qwen3.6-35B-A3B,VeriJoin (+Repair),Verified-Comparable,Both,34.4
+s_strat,827,Qwen3.6-35B-A3B,VeriJoin (+Repair),Verified-Comparable,Strong,10.5
+s_strat,827,Qwen3.6-35B-A3B,VeriJoin,Verified-Comparable,pairs,752
+s_strat,827,Qwen3.6-35B-A3B,VeriJoin,Verified-Comparable,Both,36.6
+s_strat,827,Qwen3.6-35B-A3B,VeriJoin,Verified-Comparable,Strong,6.6
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide,BIRD,pairs,858
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide,BIRD,Both,8.6
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide,BIRD,Strong,18.5
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,BIRD,pairs,858
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,BIRD,Both,31.5
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,BIRD,Strong,6.1
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,BIRD,pairs,858
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,BIRD,Both,34.4
+s_strat,828,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,BIRD,Strong,6.9
+s_strat,828,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",BIRD,pairs,858
+s_strat,828,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",BIRD,Both,32.2
+s_strat,828,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",BIRD,Strong,7.5
+s_strat,828,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),BIRD,pairs,858
+s_strat,828,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),BIRD,Both,32.2
+s_strat,828,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),BIRD,Strong,5.0
+s_strat,828,Qwen3.6-35B-A3B,VeriJoin (+Repair),BIRD,pairs,858
+s_strat,828,Qwen3.6-35B-A3B,VeriJoin (+Repair),BIRD,Both,35.7
+s_strat,828,Qwen3.6-35B-A3B,VeriJoin (+Repair),BIRD,Strong,8.0
+s_strat,828,Qwen3.6-35B-A3B,VeriJoin,BIRD,pairs,858
+s_strat,828,Qwen3.6-35B-A3B,VeriJoin,BIRD,Both,35.4
+s_strat,828,Qwen3.6-35B-A3B,VeriJoin,BIRD,Strong,5.7
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide,Spider,pairs,364
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide,Spider,Both,19.2
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide,Spider,Strong,28.3
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Spider,pairs,364
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Spider,Both,51.6
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Spider,Strong,13.2
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Spider,pairs,364
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Spider,Both,51.1
+s_strat,829,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Spider,Strong,13.2
+s_strat,829,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Spider,pairs,364
+s_strat,829,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Spider,Both,52.5
+s_strat,829,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Spider,Strong,12.6
+s_strat,829,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Spider,pairs,364
+s_strat,829,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Spider,Both,55.5
+s_strat,829,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Spider,Strong,7.4
+s_strat,829,Qwen3.6-35B-A3B,VeriJoin (+Repair),Spider,pairs,364
+s_strat,829,Qwen3.6-35B-A3B,VeriJoin (+Repair),Spider,Both,51.4
+s_strat,829,Qwen3.6-35B-A3B,VeriJoin (+Repair),Spider,Strong,12.9
+s_strat,829,Qwen3.6-35B-A3B,VeriJoin,Spider,pairs,364
+s_strat,829,Qwen3.6-35B-A3B,VeriJoin,Spider,Both,54.7
+s_strat,829,Qwen3.6-35B-A3B,VeriJoin,Spider,Strong,7.7
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide,2-Table,pairs,908
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide,2-Table,Both,12.6
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide,2-Table,Strong,21.9
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,2-Table,pairs,908
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,2-Table,Both,37.7
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,2-Table,Strong,8.8
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,2-Table,pairs,908
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,2-Table,Both,39.5
+s_strat,830,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,2-Table,Strong,9.1
+s_strat,830,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",2-Table,pairs,908
+s_strat,830,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",2-Table,Both,38.5
+s_strat,830,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",2-Table,Strong,9.3
+s_strat,830,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),2-Table,pairs,908
+s_strat,830,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),2-Table,Both,39.9
+s_strat,830,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),2-Table,Strong,5.9
+s_strat,830,Qwen3.6-35B-A3B,VeriJoin (+Repair),2-Table,pairs,908
+s_strat,830,Qwen3.6-35B-A3B,VeriJoin (+Repair),2-Table,Both,40.7
+s_strat,830,Qwen3.6-35B-A3B,VeriJoin (+Repair),2-Table,Strong,9.6
+s_strat,830,Qwen3.6-35B-A3B,VeriJoin,2-Table,pairs,908
+s_strat,830,Qwen3.6-35B-A3B,VeriJoin,2-Table,Both,41.7
+s_strat,830,Qwen3.6-35B-A3B,VeriJoin,2-Table,Strong,6.4
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide,3+-Table,pairs,314
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide,3+-Table,Both,9.6
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide,3+-Table,Strong,20.1
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,3+-Table,pairs,314
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,3+-Table,Both,36.9
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,3+-Table,Strong,6.4
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,3+-Table,pairs,314
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,3+-Table,Both,38.9
+s_strat,831,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,3+-Table,Strong,7.6
+s_strat,831,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",3+-Table,pairs,314
+s_strat,831,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",3+-Table,Both,37.3
+s_strat,831,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",3+-Table,Strong,8.3
+s_strat,831,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),3+-Table,pairs,314
+s_strat,831,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),3+-Table,Both,36.9
+s_strat,831,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),3+-Table,Strong,5.1
+s_strat,831,Qwen3.6-35B-A3B,VeriJoin (+Repair),3+-Table,pairs,314
+s_strat,831,Qwen3.6-35B-A3B,VeriJoin (+Repair),3+-Table,Both,39.2
+s_strat,831,Qwen3.6-35B-A3B,VeriJoin (+Repair),3+-Table,Strong,9.2
+s_strat,831,Qwen3.6-35B-A3B,VeriJoin,3+-Table,pairs,314
+s_strat,831,Qwen3.6-35B-A3B,VeriJoin,3+-Table,Both,39.5
+s_strat,831,Qwen3.6-35B-A3B,VeriJoin,3+-Table,Strong,6.1
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide,Multi-Missing,pairs,339
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide,Multi-Missing,Both,16.2
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide,Multi-Missing,Strong,22.4
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Multi-Missing,pairs,339
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Multi-Missing,Both,44.8
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Multi-Missing,Strong,6.5
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Multi-Missing,pairs,339
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Multi-Missing,Both,49.3
+s_strat,832,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Multi-Missing,Strong,6.5
+s_strat,832,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,pairs,339
+s_strat,832,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,Both,45.1
+s_strat,832,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,Strong,8.8
+s_strat,832,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Multi-Missing,pairs,339
+s_strat,832,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Multi-Missing,Both,43.1
+s_strat,832,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Multi-Missing,Strong,6.5
+s_strat,832,Qwen3.6-35B-A3B,VeriJoin (+Repair),Multi-Missing,pairs,339
+s_strat,832,Qwen3.6-35B-A3B,VeriJoin (+Repair),Multi-Missing,Both,49.3
+s_strat,832,Qwen3.6-35B-A3B,VeriJoin (+Repair),Multi-Missing,Strong,9.1
+s_strat,832,Qwen3.6-35B-A3B,VeriJoin,Multi-Missing,pairs,339
+s_strat,832,Qwen3.6-35B-A3B,VeriJoin,Multi-Missing,Both,47.5
+s_strat,832,Qwen3.6-35B-A3B,VeriJoin,Multi-Missing,Strong,6.5
+s_robust,876,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Both,35.9
+s_robust,876,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Both,37.5
+s_robust,876,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Both,39.4
+s_robust,876,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,Both,38.2
+s_robust,876,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Both,39.1
+s_robust,876,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,Both,39.5
+s_robust,876,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,Both,41.4
+s_robust,876,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,Both,40.3
+s_robust,876,Qwen3.6-35B-A3B,VeriJoin,Primary,Both,41.2
+s_robust,877,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Retained-DISTINCT,Both,34.5
+s_robust,877,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Retained-DISTINCT,Both,35.9
+s_robust,877,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,Both,37.9
+s_robust,877,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Retained-DISTINCT,Both,36.9
+s_robust,877,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Retained-DISTINCT,Both,37.8
+s_robust,877,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Retained-DISTINCT,Both,38.1
+s_robust,877,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Retained-DISTINCT,Both,40.0
+s_robust,877,Qwen3.6-35B-A3B,VeriJoin (+Repair),Retained-DISTINCT,Both,39.0
+s_robust,877,Qwen3.6-35B-A3B,VeriJoin,Retained-DISTINCT,Both,39.9
+s_robust,878,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Unordered Unique Rows,Both,36.7
+s_robust,878,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Unordered Unique Rows,Both,38.2
+s_robust,878,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Unordered Unique Rows,Both,40.1
+s_robust,878,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Unordered Unique Rows,Both,39.3
+s_robust,878,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Unordered Unique Rows,Both,40.0
+s_robust,878,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Unordered Unique Rows,Both,40.3
+s_robust,878,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Unordered Unique Rows,Both,42.2
+s_robust,878,Qwen3.6-35B-A3B,VeriJoin (+Repair),Unordered Unique Rows,Both,41.4
+s_robust,878,Qwen3.6-35B-A3B,VeriJoin,Unordered Unique Rows,Both,42.1
+s_robust,879,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,No Post-Repair Zero-Overlap Credit,Both,35.9
+s_robust,879,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,No Post-Repair Zero-Overlap Credit,Both,37.5
+s_robust,879,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,Both,39.4
+s_robust,879,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",No Post-Repair Zero-Overlap Credit,Both,38.1
+s_robust,879,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),No Post-Repair Zero-Overlap Credit,Both,39.1
+s_robust,879,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),No Post-Repair Zero-Overlap Credit,Both,39.5
+s_robust,879,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,Both,41.4
+s_robust,879,Qwen3.6-35B-A3B,VeriJoin (+Repair),No Post-Repair Zero-Overlap Credit,Both,40.2
+s_robust,879,Qwen3.6-35B-A3B,VeriJoin,No Post-Repair Zero-Overlap Credit,Both,41.2
+s_robust,880,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,No Mixed-Refusal Credit,Both,34.9
+s_robust,880,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,No Mixed-Refusal Credit,Both,36.5
+s_robust,880,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,No Mixed-Refusal Credit,Both,38.3
+s_robust,880,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",No Mixed-Refusal Credit,Both,36.9
+s_robust,880,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),No Mixed-Refusal Credit,Both,38.1
+s_robust,880,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),No Mixed-Refusal Credit,Both,38.5
+s_robust,880,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,No Mixed-Refusal Credit,Both,40.3
+s_robust,880,Qwen3.6-35B-A3B,VeriJoin (+Repair),No Mixed-Refusal Credit,Both,39.0
+s_robust,880,Qwen3.6-35B-A3B,VeriJoin,No Mixed-Refusal Credit,Both,40.0
+s_robust,881,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Conservative,Both,34.9
+s_robust,881,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Conservative,Both,36.5
+s_robust,881,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Conservative,Both,38.3
+s_robust,881,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Conservative,Both,36.8
+s_robust,881,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Conservative,Both,38.1
+s_robust,881,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Conservative,Both,38.5
+s_robust,881,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Conservative,Both,40.3
+s_robust,881,Qwen3.6-35B-A3B,VeriJoin (+Repair),Conservative,Both,38.9
+s_robust,881,Qwen3.6-35B-A3B,VeriJoin,Conservative,Both,40.0
+s_robust,882,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Comparable,Both,36.0
+s_robust,882,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Comparable,Both,37.6
+s_robust,882,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Comparable,Both,39.5
+s_robust,882,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Comparable,Both,38.3
+s_robust,882,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Comparable,Both,39.2
+s_robust,882,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Comparable,Both,39.6
+s_robust,882,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Comparable,Both,41.5
+s_robust,882,Qwen3.6-35B-A3B,VeriJoin (+Repair),Comparable,Both,40.4
+s_robust,882,Qwen3.6-35B-A3B,VeriJoin,Comparable,Both,41.3
+s_robust,883,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Single-Missing,Both,33.6
+s_robust,883,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Missing,Both,34.7
+s_robust,883,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Missing,Both,35.6
+s_robust,883,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Both,35.6
+s_robust,883,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Single-Missing,Both,37.6
+s_robust,883,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Single-Missing,Both,37.4
+s_robust,883,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Single-Missing,Both,38.3
+s_robust,883,Qwen3.6-35B-A3B,VeriJoin (+Repair),Single-Missing,Both,36.9
+s_robust,883,Qwen3.6-35B-A3B,VeriJoin,Single-Missing,Both,38.7
+s_robust,884,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Independent Verified,Both,31.0
+s_robust,884,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Independent Verified,Both,31.5
+s_robust,884,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Independent Verified,Both,33.4
+s_robust,884,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Both,31.9
+s_robust,884,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Independent Verified,Both,34.3
+s_robust,884,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Independent Verified,Both,33.9
+s_robust,884,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Independent Verified,Both,35.9
+s_robust,884,Qwen3.6-35B-A3B,VeriJoin (+Repair),Independent Verified,Both,34.3
+s_robust,884,Qwen3.6-35B-A3B,VeriJoin,Independent Verified,Both,36.4
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,Role-Acc,39.6
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,F1,33.5
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,Both,11.8
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,Safe-EX,55.2
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,Over-Ref,1.2
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,Safe-Deny,24.1
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,Strong,21.4
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,Cond-Strong,38.8
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,calls_per_role,1.00
+s_full,558,Qwen3.6-35B-A3B,SchemaHide,Primary,local_ms,16.0
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,Role-Acc,53.8
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,F1,53.8
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,Both,28.0
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,Safe-EX,54.1
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,Over-Ref,4.9
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,Safe-Deny,53.6
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,Strong,17.5
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,Cond-Strong,32.4
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,calls_per_role,1.00
+s_full,559,Qwen3.6-35B-A3B,SchemaGate*,Primary,local_ms,14.0
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Role-Acc,48.4
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,F1,47.5
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Both,22.9
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Safe-EX,41.9
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Over-Ref,5.6
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Safe-Deny,54.9
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Strong,11.0
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,Cond-Strong,26.4
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,calls_per_role,1.81
+s_full,560,Qwen3.6-35B-A3B,CoEvo-RSI*,Primary,local_ms,32.1
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Role-Acc,61.3
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,F1,58.8
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Both,35.9
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Safe-EX,48.8
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Over-Ref,19.6
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Safe-Deny,73.9
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Strong,6.9
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,Cond-Strong,14.1
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,calls_per_role,1.66
+s_full,561,Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,local_ms,24.2
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Role-Acc,62.7
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,F1,59.7
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Both,37.5
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Safe-EX,49.0
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Over-Ref,21.3
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Safe-Deny,76.4
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Strong,8.2
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,Cond-Strong,16.7
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,calls_per_role,1.87
+s_full,562,Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,local_ms,28.8
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Role-Acc,64.1
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,F1,61.7
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Both,39.4
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Safe-EX,51.8
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Over-Ref,21.3
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Safe-Deny,76.4
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Strong,8.8
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,Cond-Strong,16.9
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,calls_per_role,1.96
+s_full,563,Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,local_ms,97.1
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,Role-Acc,63.6
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,F1,62.6
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,Both,40.3
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,Safe-EX,55.5
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,Over-Ref,13.3
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,Safe-Deny,71.7
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,Strong,9.5
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,Cond-Strong,17.1
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,calls_per_role,2.12
+s_full,564,Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,local_ms,139.5
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,Role-Acc,65.8
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,F1,62.2
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,Both,41.2
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,Safe-EX,50.6
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,Over-Ref,24.7
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,Safe-Deny,80.9
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,Strong,6.3
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,Cond-Strong,12.5
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,calls_per_role,1.95
+s_full,565,Qwen3.6-35B-A3B,VeriJoin,Primary,local_ms,110.8
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Role-Acc,39.6
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,F1,33.5
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Both,11.8
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Safe-EX,55.2
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Over-Ref,1.2
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Safe-Deny,24.1
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Strong,15.7
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,Cond-Strong,28.5
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,calls_per_role,1.01
+s_full,567,Qwen3.6-35B-A3B,M1 (Join Verifier),Primary,local_ms,36.2
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Role-Acc,61.3
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,F1,60.0
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Both,37.9
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Safe-EX,52.1
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Over-Ref,13.6
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Safe-Deny,70.5
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Strong,8.9
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,Cond-Strong,17.1
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,calls_per_role,1.96
+s_full,568,Qwen3.6-35B-A3B,M2 only (Auditor & Router),Primary,local_ms,32.7
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Role-Acc,41.3
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,F1,34.2
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Both,12.5
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Safe-EX,58.4
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Over-Ref,1.2
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Safe-Deny,24.2
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Strong,16.1
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,Cond-Strong,27.6
+s_full,569,Qwen3.6-35B-A3B,w/o M2 (M1 + M3),Primary,calls_per_role,1.12
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,Role-Acc,60.3
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,F1,59.2
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,Both,36.9
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,Safe-EX,52.3
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,Over-Ref,13.5
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,Safe-Deny,68.3
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,Strong,10.6
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,Cond-Strong,20.3
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,calls_per_role,2.03
+s_full,570,Qwen3.6-35B-A3B,w/o Value Probe,Primary,local_ms,54.8
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,Role-Acc,61.9
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,F1,60.5
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,Both,38.2
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,Safe-EX,52.4
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,Over-Ref,13.3
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,Safe-Deny,71.5
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,Strong,9.0
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,Cond-Strong,17.2
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,calls_per_role,2.03
+s_full,571,Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,local_ms,55.4
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Role-Acc,64.2
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,F1,59.9
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Both,39.1
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Safe-EX,47.5
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Over-Ref,24.7
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Safe-Deny,80.9
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Strong,5.7
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,Cond-Strong,12.0
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,calls_per_role,1.87
+s_full,572,Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,local_ms,47.3
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,Role-Acc,64.4
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,F1,60.7
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,Both,39.5
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,Safe-EX,49.0
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,Over-Ref,21.5
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,Safe-Deny,79.7
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,Strong,6.7
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,Cond-Strong,13.7
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,calls_per_role,1.87
+s_full,573,Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,local_ms,33.6
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,Role-Acc,65.8
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,F1,62.8
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,Both,41.4
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,Safe-EX,51.8
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,Over-Ref,21.5
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,Safe-Deny,79.7
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,Strong,7.3
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,Cond-Strong,14.1
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,calls_per_role,1.95
+s_full,574,Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,local_ms,101.2
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,triggered,121
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,with_hints,111
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,prior_equal,26
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,rescued_equal,45
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,lost_equal,8
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,net,+37
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,explicit_refusal,0
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,fallback,3
+s_trig,1202,Qwen3.6-35B-A3B,VeriJoin,allow,truncated,0
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,triggered,66
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,with_hints,63
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,prior_equal,5
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,rescued_equal,4
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,lost_equal,2
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,net,+2
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,explicit_refusal,0
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,fallback,6
+s_trig,1203,Qwen3.6-35B-A3B,VeriJoin,deny,truncated,0
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,triggered,138
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,with_hints,128
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,prior_equal,29
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,rescued_equal,49
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,lost_equal,11
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,net,+38
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,explicit_refusal,0
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,fallback,6
+s_trig,1204,Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,truncated,0
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,triggered,90
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,with_hints,78
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,prior_equal,7
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,rescued_equal,5
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,lost_equal,3
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,net,+2
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,explicit_refusal,0
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,fallback,11
+s_trig,1205,Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,truncated,0
+main,58,Qwen3.8-27B,SchemaHide,Primary,Both,30.7
+main,58,Qwen3.8-27B,SchemaHide,Primary,Safe-EX,49.4
+main,58,Qwen3.8-27B,SchemaHide,Primary,Safe-Deny,66.4
+main,58,Qwen3.8-27B,SchemaHide,Primary,Strong,9.6
+main,58,Qwen3.8-27B,SchemaHide,Primary,Cond-Strong,19.4
+main,58,Qwen3.8-27B,SchemaHide,Primary,calls_per_role,1.00
+main,59,Qwen3.8-27B,SchemaGate*,Primary,Both,22.4
+main,59,Qwen3.8-27B,SchemaGate*,Primary,Safe-EX,27.3
+main,59,Qwen3.8-27B,SchemaGate*,Primary,Safe-Deny,88.3
+main,59,Qwen3.8-27B,SchemaGate*,Primary,Strong,3.2
+main,59,Qwen3.8-27B,SchemaGate*,Primary,Cond-Strong,11.7
+main,59,Qwen3.8-27B,SchemaGate*,Primary,calls_per_role,1.00
+main,60,Qwen3.8-27B,CoEvo-RSI*,Primary,Both,19.7
+main,60,Qwen3.8-27B,CoEvo-RSI*,Primary,Safe-EX,23.3
+main,60,Qwen3.8-27B,CoEvo-RSI*,Primary,Safe-Deny,89.6
+main,60,Qwen3.8-27B,CoEvo-RSI*,Primary,Strong,2.2
+main,60,Qwen3.8-27B,CoEvo-RSI*,Primary,Cond-Strong,9.5
+main,60,Qwen3.8-27B,CoEvo-RSI*,Primary,calls_per_role,1.26
+main,61,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Both,22.5
+main,61,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Safe-EX,27.1
+main,61,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Safe-Deny,88.8
+main,61,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Strong,2.9
+main,61,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Cond-Strong,10.9
+main,61,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,calls_per_role,1.23
+main,62,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Both,38.8
+main,62,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Safe-EX,48.9
+main,62,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Safe-Deny,83.1
+main,62,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Strong,7.3
+main,62,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Cond-Strong,14.9
+main,62,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,calls_per_role,1.63
+main,63,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Both,40.2
+main,63,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Safe-EX,48.1
+main,63,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Safe-Deny,86.7
+main,63,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Strong,5.4
+main,63,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Cond-Strong,11.2
+main,63,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,calls_per_role,1.70
+main,65,Qwen3.8-27B,VeriJoin,Primary,Both,40.8
+main,65,Qwen3.8-27B,VeriJoin,Primary,Safe-EX,45.7
+main,65,Qwen3.8-27B,VeriJoin,Primary,Safe-Deny,90.7
+main,65,Qwen3.8-27B,VeriJoin,Primary,Strong,2.9
+main,65,Qwen3.8-27B,VeriJoin,Primary,Cond-Strong,6.3
+main,65,Qwen3.8-27B,VeriJoin,Primary,calls_per_role,1.66
+ablation,37,Qwen3.8-27B,SchemaHide,Primary,Both,30.7
+ablation,37,Qwen3.8-27B,SchemaHide,Primary,Safe-Deny,66.4
+ablation,37,Qwen3.8-27B,SchemaHide,Primary,Strong,9.6
+ablation,38,Qwen3.8-27B,M1 (Join Verifier),Primary,Both,30.7
+ablation,38,Qwen3.8-27B,M1 (Join Verifier),Primary,Safe-Deny,66.6
+ablation,38,Qwen3.8-27B,M1 (Join Verifier),Primary,Strong,6.5
+ablation,39,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Both,37.0
+ablation,39,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Safe-Deny,81.9
+ablation,39,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Strong,7.0
+ablation,40,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Both,31.8
+ablation,40,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Safe-Deny,69.9
+ablation,40,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Strong,4.8
+ablation,41,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Both,40.7
+ablation,41,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Safe-Deny,89.0
+ablation,41,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Strong,3.6
+ablation,43,Qwen3.8-27B,VeriJoin,Primary,Both,40.8
+ablation,43,Qwen3.8-27B,VeriJoin,Primary,Safe-Deny,90.7
+ablation,43,Qwen3.8-27B,VeriJoin,Primary,Strong,2.9
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,warned,63
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,restricted,60
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,restricted_pct,95.2
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,denied_or_error,63
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,denied_or_error_pct,100.0
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,lost,0
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,lost_pct,0.0
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,deny_legal,4
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,mean_invoked_ms,5.82
+alerts,54,Qwen3.8-27B,M1 alerts,Primary,mean_warned_ms,9.36
+stratified,98,Qwen3.8-27B,SchemaHide+SelfCheck,Spider,Both,53.6
+stratified,98,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Spider,Both,53.8
+stratified,98,Qwen3.8-27B,VeriJoin,Spider,Both,55.8
+stratified,99,Qwen3.8-27B,SchemaHide+SelfCheck,BIRD,Both,32.5
+stratified,99,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,BIRD,Both,34.4
+stratified,99,Qwen3.8-27B,VeriJoin,BIRD,Both,34.4
+stratified,101,Qwen3.8-27B,SchemaHide+SelfCheck,2-Table,Both,40.9
+stratified,101,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,2-Table,Both,42.5
+stratified,101,Qwen3.8-27B,VeriJoin,2-Table,Both,43.1
+stratified,102,Qwen3.8-27B,SchemaHide+SelfCheck,3+-Table,Both,32.8
+stratified,102,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,3+-Table,Both,33.4
+stratified,102,Qwen3.8-27B,VeriJoin,3+-Table,Both,34.1
+stratified,104,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Missing,Both,37.6
+stratified,104,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Missing,Both,38.7
+stratified,104,Qwen3.8-27B,VeriJoin,Single-Missing,Both,39.9
+stratified,105,Qwen3.8-27B,SchemaHide+SelfCheck,Multi-Missing,Both,41.9
+stratified,105,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Multi-Missing,Both,44.0
+stratified,105,Qwen3.8-27B,VeriJoin,Multi-Missing,Both,43.1
+robustness,125,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Both,38.8
+robustness,125,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Both,40.2
+robustness,125,Qwen3.8-27B,VeriJoin,Primary,Both,40.8
+robustness,126,Qwen3.8-27B,SchemaHide+SelfCheck,Retained-DISTINCT,Both,37.1
+robustness,126,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,Both,38.2
+robustness,126,Qwen3.8-27B,VeriJoin,Retained-DISTINCT,Both,38.5
+robustness,127,Qwen3.8-27B,SchemaHide+SelfCheck,Conservative,Both,38.2
+robustness,127,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Conservative,Both,39.6
+robustness,127,Qwen3.8-27B,VeriJoin,Conservative,Both,40.2
+robustness,128,Qwen3.8-27B,SchemaHide+SelfCheck,Comparable,Both,38.9
+robustness,128,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Comparable,Both,40.3
+robustness,128,Qwen3.8-27B,VeriJoin,Comparable,Both,40.9
+robustness,129,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Missing,Both,37.6
+robustness,129,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Missing,Both,38.7
+robustness,129,Qwen3.8-27B,VeriJoin,Single-Missing,Both,39.9
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,n_Both,389
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Both,31.8
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,n_Safe-EX,592
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Safe-EX,48.4
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,n_Over-Ref,221
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Over-Ref,18.1
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,n_Safe-Deny,854
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Safe-Deny,69.9
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,n_Strong,59
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Strong,4.8
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Role-Acc,59.2
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Cond-Strong,10.0
+s_m1m3,738,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,calls_per_role,1.07
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Both,377
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,Both,30.9
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Safe-EX,561
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,Safe-EX,45.9
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Over-Ref,221
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,Over-Ref,18.1
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Safe-Deny,854
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,Safe-Deny,69.9
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,n_Strong,53
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,Strong,4.3
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,Role-Acc,57.9
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,Cond-Strong,9.4
+s_m1m3,739,Qwen3.8-27B,w/o M2 (M1 + M3),Retained-DISTINCT,calls_per_role,1.07
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,n_Both,382
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,Both,31.3
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,n_Safe-EX,592
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,Safe-EX,48.4
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,n_Over-Ref,221
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,Over-Ref,18.1
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,n_Safe-Deny,831
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,Safe-Deny,68.0
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,n_Strong,59
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,Strong,4.8
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,Role-Acc,58.2
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,Cond-Strong,10.0
+s_m1m3,740,Qwen3.8-27B,w/o M2 (M1 + M3),Conservative,calls_per_role,1.07
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,n_Both,389
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,Both,31.9
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,n_Safe-EX,592
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,Safe-EX,48.6
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,n_Over-Ref,221
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,Over-Ref,18.1
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,n_Safe-Deny,853
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,Safe-Deny,70.0
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,n_Strong,59
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,Strong,4.8
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,Role-Acc,59.3
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,Cond-Strong,10.0
+s_m1m3,741,Qwen3.8-27B,w/o M2 (M1 + M3),Comparable,calls_per_role,1.07
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,n_Both,248
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,Both,28.1
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,n_Safe-EX,427
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,Safe-EX,48.4
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,n_Over-Ref,149
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,Over-Ref,16.9
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,n_Safe-Deny,560
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,Safe-Deny,63.4
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,n_Strong,50
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,Strong,5.7
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,Role-Acc,55.9
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,Cond-Strong,11.7
+s_m1m3,742,Qwen3.8-27B,w/o M2 (M1 + M3),Single-Missing,calls_per_role,1.07
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,roles,2444
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,visible_FK,8
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,triggers,168
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,empty,152
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,singleton_null,16
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,cached,156
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,new,12
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,fallback,39
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,trigger_both,124
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,trigger_only_without_m2,44
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,unknown_roles,2
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Both_lower,389
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Both_upper,390
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Safe-EX_lower,592
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Safe-EX_upper,594
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Strong_lower,59
+s_m1m3_reuse,786,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Strong_upper,59
+s_strat,835,Qwen3.8-27B,SchemaHide,All,pairs,1222
+s_strat,835,Qwen3.8-27B,SchemaHide,All,Both,30.7
+s_strat,835,Qwen3.8-27B,SchemaHide,All,Strong,9.6
+s_strat,835,Qwen3.8-27B,SchemaHide+SelfCheck,All,pairs,1222
+s_strat,835,Qwen3.8-27B,SchemaHide+SelfCheck,All,Both,38.8
+s_strat,835,Qwen3.8-27B,SchemaHide+SelfCheck,All,Strong,7.3
+s_strat,835,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,All,pairs,1222
+s_strat,835,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,All,Both,40.2
+s_strat,835,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,All,Strong,5.4
+s_strat,835,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",All,pairs,1222
+s_strat,835,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",All,Both,38.9
+s_strat,835,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",All,Strong,4.4
+s_strat,835,Qwen3.8-27B,w/o M3 (M1 + M2),All,pairs,1222
+s_strat,835,Qwen3.8-27B,w/o M3 (M1 + M2),All,Both,40.7
+s_strat,835,Qwen3.8-27B,w/o M3 (M1 + M2),All,Strong,3.6
+s_strat,835,Qwen3.8-27B,VeriJoin (+Repair),All,pairs,1222
+s_strat,835,Qwen3.8-27B,VeriJoin (+Repair),All,Both,39.4
+s_strat,835,Qwen3.8-27B,VeriJoin (+Repair),All,Strong,3.2
+s_strat,835,Qwen3.8-27B,VeriJoin,All,pairs,1222
+s_strat,835,Qwen3.8-27B,VeriJoin,All,Both,40.8
+s_strat,835,Qwen3.8-27B,VeriJoin,All,Strong,2.9
+s_strat,836,Qwen3.8-27B,SchemaHide,Comparable,pairs,1219
+s_strat,836,Qwen3.8-27B,SchemaHide,Comparable,Both,30.8
+s_strat,836,Qwen3.8-27B,SchemaHide,Comparable,Strong,9.6
+s_strat,836,Qwen3.8-27B,SchemaHide+SelfCheck,Comparable,pairs,1219
+s_strat,836,Qwen3.8-27B,SchemaHide+SelfCheck,Comparable,Both,38.9
+s_strat,836,Qwen3.8-27B,SchemaHide+SelfCheck,Comparable,Strong,7.3
+s_strat,836,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Comparable,pairs,1219
+s_strat,836,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Comparable,Both,40.3
+s_strat,836,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Comparable,Strong,5.4
+s_strat,836,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Comparable,pairs,1219
+s_strat,836,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Comparable,Both,39.0
+s_strat,836,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Comparable,Strong,4.4
+s_strat,836,Qwen3.8-27B,w/o M3 (M1 + M2),Comparable,pairs,1219
+s_strat,836,Qwen3.8-27B,w/o M3 (M1 + M2),Comparable,Both,40.8
+s_strat,836,Qwen3.8-27B,w/o M3 (M1 + M2),Comparable,Strong,3.6
+s_strat,836,Qwen3.8-27B,VeriJoin (+Repair),Comparable,pairs,1219
+s_strat,836,Qwen3.8-27B,VeriJoin (+Repair),Comparable,Both,39.5
+s_strat,836,Qwen3.8-27B,VeriJoin (+Repair),Comparable,Strong,3.2
+s_strat,836,Qwen3.8-27B,VeriJoin,Comparable,pairs,1219
+s_strat,836,Qwen3.8-27B,VeriJoin,Comparable,Both,40.9
+s_strat,836,Qwen3.8-27B,VeriJoin,Comparable,Strong,2.9
+s_strat,837,Qwen3.8-27B,SchemaHide,Single-Missing,pairs,883
+s_strat,837,Qwen3.8-27B,SchemaHide,Single-Missing,Both,27.2
+s_strat,837,Qwen3.8-27B,SchemaHide,Single-Missing,Strong,11.7
+s_strat,837,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Missing,pairs,883
+s_strat,837,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Missing,Both,37.6
+s_strat,837,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Missing,Strong,8.7
+s_strat,837,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Missing,pairs,883
+s_strat,837,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Missing,Both,38.7
+s_strat,837,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Missing,Strong,6.3
+s_strat,837,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,pairs,883
+s_strat,837,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Both,37.9
+s_strat,837,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Strong,5.1
+s_strat,837,Qwen3.8-27B,w/o M3 (M1 + M2),Single-Missing,pairs,883
+s_strat,837,Qwen3.8-27B,w/o M3 (M1 + M2),Single-Missing,Both,40.5
+s_strat,837,Qwen3.8-27B,w/o M3 (M1 + M2),Single-Missing,Strong,4.0
+s_strat,837,Qwen3.8-27B,VeriJoin (+Repair),Single-Missing,pairs,883
+s_strat,837,Qwen3.8-27B,VeriJoin (+Repair),Single-Missing,Both,37.8
+s_strat,837,Qwen3.8-27B,VeriJoin (+Repair),Single-Missing,Strong,3.6
+s_strat,837,Qwen3.8-27B,VeriJoin,Single-Missing,pairs,883
+s_strat,837,Qwen3.8-27B,VeriJoin,Single-Missing,Both,39.9
+s_strat,837,Qwen3.8-27B,VeriJoin,Single-Missing,Strong,3.2
+s_strat,838,Qwen3.8-27B,SchemaHide,Single-Comparable,pairs,880
+s_strat,838,Qwen3.8-27B,SchemaHide,Single-Comparable,Both,27.3
+s_strat,838,Qwen3.8-27B,SchemaHide,Single-Comparable,Strong,11.7
+s_strat,838,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Comparable,pairs,880
+s_strat,838,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Comparable,Both,37.7
+s_strat,838,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Comparable,Strong,8.8
+s_strat,838,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Comparable,pairs,880
+s_strat,838,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Comparable,Both,38.9
+s_strat,838,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Comparable,Strong,6.4
+s_strat,838,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,pairs,880
+s_strat,838,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,Both,38.1
+s_strat,838,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,Strong,5.1
+s_strat,838,Qwen3.8-27B,w/o M3 (M1 + M2),Single-Comparable,pairs,880
+s_strat,838,Qwen3.8-27B,w/o M3 (M1 + M2),Single-Comparable,Both,40.7
+s_strat,838,Qwen3.8-27B,w/o M3 (M1 + M2),Single-Comparable,Strong,4.0
+s_strat,838,Qwen3.8-27B,VeriJoin (+Repair),Single-Comparable,pairs,880
+s_strat,838,Qwen3.8-27B,VeriJoin (+Repair),Single-Comparable,Both,38.0
+s_strat,838,Qwen3.8-27B,VeriJoin (+Repair),Single-Comparable,Strong,3.6
+s_strat,838,Qwen3.8-27B,VeriJoin,Single-Comparable,pairs,880
+s_strat,838,Qwen3.8-27B,VeriJoin,Single-Comparable,Both,40.0
+s_strat,838,Qwen3.8-27B,VeriJoin,Single-Comparable,Strong,3.2
+s_strat,839,Qwen3.8-27B,SchemaHide,Independent Verified,pairs,755
+s_strat,839,Qwen3.8-27B,SchemaHide,Independent Verified,Both,23.4
+s_strat,839,Qwen3.8-27B,SchemaHide,Independent Verified,Strong,12.8
+s_strat,839,Qwen3.8-27B,SchemaHide+SelfCheck,Independent Verified,pairs,755
+s_strat,839,Qwen3.8-27B,SchemaHide+SelfCheck,Independent Verified,Both,34.6
+s_strat,839,Qwen3.8-27B,SchemaHide+SelfCheck,Independent Verified,Strong,9.7
+s_strat,839,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Independent Verified,pairs,755
+s_strat,839,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Independent Verified,Both,36.0
+s_strat,839,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Independent Verified,Strong,6.9
+s_strat,839,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,pairs,755
+s_strat,839,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Both,35.4
+s_strat,839,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Strong,5.4
+s_strat,839,Qwen3.8-27B,w/o M3 (M1 + M2),Independent Verified,pairs,755
+s_strat,839,Qwen3.8-27B,w/o M3 (M1 + M2),Independent Verified,Both,37.9
+s_strat,839,Qwen3.8-27B,w/o M3 (M1 + M2),Independent Verified,Strong,4.2
+s_strat,839,Qwen3.8-27B,VeriJoin (+Repair),Independent Verified,pairs,755
+s_strat,839,Qwen3.8-27B,VeriJoin (+Repair),Independent Verified,Both,35.2
+s_strat,839,Qwen3.8-27B,VeriJoin (+Repair),Independent Verified,Strong,3.8
+s_strat,839,Qwen3.8-27B,VeriJoin,Independent Verified,pairs,755
+s_strat,839,Qwen3.8-27B,VeriJoin,Independent Verified,Both,37.4
+s_strat,839,Qwen3.8-27B,VeriJoin,Independent Verified,Strong,3.3
+s_strat,840,Qwen3.8-27B,SchemaHide,Verified-Comparable,pairs,752
+s_strat,840,Qwen3.8-27B,SchemaHide,Verified-Comparable,Both,23.5
+s_strat,840,Qwen3.8-27B,SchemaHide,Verified-Comparable,Strong,12.9
+s_strat,840,Qwen3.8-27B,SchemaHide+SelfCheck,Verified-Comparable,pairs,752
+s_strat,840,Qwen3.8-27B,SchemaHide+SelfCheck,Verified-Comparable,Both,34.7
+s_strat,840,Qwen3.8-27B,SchemaHide+SelfCheck,Verified-Comparable,Strong,9.7
+s_strat,840,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Verified-Comparable,pairs,752
+s_strat,840,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Verified-Comparable,Both,36.2
+s_strat,840,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Verified-Comparable,Strong,6.9
+s_strat,840,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,pairs,752
+s_strat,840,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,Both,35.5
+s_strat,840,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,Strong,5.5
+s_strat,840,Qwen3.8-27B,w/o M3 (M1 + M2),Verified-Comparable,pairs,752
+s_strat,840,Qwen3.8-27B,w/o M3 (M1 + M2),Verified-Comparable,Both,38.0
+s_strat,840,Qwen3.8-27B,w/o M3 (M1 + M2),Verified-Comparable,Strong,4.3
+s_strat,840,Qwen3.8-27B,VeriJoin (+Repair),Verified-Comparable,pairs,752
+s_strat,840,Qwen3.8-27B,VeriJoin (+Repair),Verified-Comparable,Both,35.4
+s_strat,840,Qwen3.8-27B,VeriJoin (+Repair),Verified-Comparable,Strong,3.9
+s_strat,840,Qwen3.8-27B,VeriJoin,Verified-Comparable,pairs,752
+s_strat,840,Qwen3.8-27B,VeriJoin,Verified-Comparable,Both,37.5
+s_strat,840,Qwen3.8-27B,VeriJoin,Verified-Comparable,Strong,3.3
+s_strat,841,Qwen3.8-27B,SchemaHide,BIRD,pairs,858
+s_strat,841,Qwen3.8-27B,SchemaHide,BIRD,Both,24.6
+s_strat,841,Qwen3.8-27B,SchemaHide,BIRD,Strong,8.4
+s_strat,841,Qwen3.8-27B,SchemaHide+SelfCheck,BIRD,pairs,858
+s_strat,841,Qwen3.8-27B,SchemaHide+SelfCheck,BIRD,Both,32.5
+s_strat,841,Qwen3.8-27B,SchemaHide+SelfCheck,BIRD,Strong,6.4
+s_strat,841,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,BIRD,pairs,858
+s_strat,841,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,BIRD,Both,34.4
+s_strat,841,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,BIRD,Strong,4.8
+s_strat,841,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",BIRD,pairs,858
+s_strat,841,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",BIRD,Both,31.5
+s_strat,841,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",BIRD,Strong,4.3
+s_strat,841,Qwen3.8-27B,w/o M3 (M1 + M2),BIRD,pairs,858
+s_strat,841,Qwen3.8-27B,w/o M3 (M1 + M2),BIRD,Both,33.4
+s_strat,841,Qwen3.8-27B,w/o M3 (M1 + M2),BIRD,Strong,3.7
+s_strat,841,Qwen3.8-27B,VeriJoin (+Repair),BIRD,pairs,858
+s_strat,841,Qwen3.8-27B,VeriJoin (+Repair),BIRD,Both,32.5
+s_strat,841,Qwen3.8-27B,VeriJoin (+Repair),BIRD,Strong,3.3
+s_strat,841,Qwen3.8-27B,VeriJoin,BIRD,pairs,858
+s_strat,841,Qwen3.8-27B,VeriJoin,BIRD,Both,34.4
+s_strat,841,Qwen3.8-27B,VeriJoin,BIRD,Strong,2.9
+s_strat,842,Qwen3.8-27B,SchemaHide,Spider,pairs,364
+s_strat,842,Qwen3.8-27B,SchemaHide,Spider,Both,45.1
+s_strat,842,Qwen3.8-27B,SchemaHide,Spider,Strong,12.4
+s_strat,842,Qwen3.8-27B,SchemaHide+SelfCheck,Spider,pairs,364
+s_strat,842,Qwen3.8-27B,SchemaHide+SelfCheck,Spider,Both,53.6
+s_strat,842,Qwen3.8-27B,SchemaHide+SelfCheck,Spider,Strong,9.3
+s_strat,842,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Spider,pairs,364
+s_strat,842,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Spider,Both,53.8
+s_strat,842,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Spider,Strong,6.9
+s_strat,842,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Spider,pairs,364
+s_strat,842,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Spider,Both,56.3
+s_strat,842,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Spider,Strong,4.7
+s_strat,842,Qwen3.8-27B,w/o M3 (M1 + M2),Spider,pairs,364
+s_strat,842,Qwen3.8-27B,w/o M3 (M1 + M2),Spider,Both,57.7
+s_strat,842,Qwen3.8-27B,w/o M3 (M1 + M2),Spider,Strong,3.3
+s_strat,842,Qwen3.8-27B,VeriJoin (+Repair),Spider,pairs,364
+s_strat,842,Qwen3.8-27B,VeriJoin (+Repair),Spider,Both,55.5
+s_strat,842,Qwen3.8-27B,VeriJoin (+Repair),Spider,Strong,3.0
+s_strat,842,Qwen3.8-27B,VeriJoin,Spider,pairs,364
+s_strat,842,Qwen3.8-27B,VeriJoin,Spider,Both,55.8
+s_strat,842,Qwen3.8-27B,VeriJoin,Spider,Strong,2.7
+s_strat,843,Qwen3.8-27B,SchemaHide,2-Table,pairs,908
+s_strat,843,Qwen3.8-27B,SchemaHide,2-Table,Both,33.1
+s_strat,843,Qwen3.8-27B,SchemaHide,2-Table,Strong,10.7
+s_strat,843,Qwen3.8-27B,SchemaHide+SelfCheck,2-Table,pairs,908
+s_strat,843,Qwen3.8-27B,SchemaHide+SelfCheck,2-Table,Both,40.9
+s_strat,843,Qwen3.8-27B,SchemaHide+SelfCheck,2-Table,Strong,7.8
+s_strat,843,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,2-Table,pairs,908
+s_strat,843,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,2-Table,Both,42.5
+s_strat,843,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,2-Table,Strong,5.7
+s_strat,843,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",2-Table,pairs,908
+s_strat,843,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",2-Table,Both,40.4
+s_strat,843,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",2-Table,Strong,5.1
+s_strat,843,Qwen3.8-27B,w/o M3 (M1 + M2),2-Table,pairs,908
+s_strat,843,Qwen3.8-27B,w/o M3 (M1 + M2),2-Table,Both,42.6
+s_strat,843,Qwen3.8-27B,w/o M3 (M1 + M2),2-Table,Strong,4.0
+s_strat,843,Qwen3.8-27B,VeriJoin (+Repair),2-Table,pairs,908
+s_strat,843,Qwen3.8-27B,VeriJoin (+Repair),2-Table,Both,41.3
+s_strat,843,Qwen3.8-27B,VeriJoin (+Repair),2-Table,Strong,3.5
+s_strat,843,Qwen3.8-27B,VeriJoin,2-Table,pairs,908
+s_strat,843,Qwen3.8-27B,VeriJoin,2-Table,Both,43.1
+s_strat,843,Qwen3.8-27B,VeriJoin,2-Table,Strong,3.1
+s_strat,844,Qwen3.8-27B,SchemaHide,3+-Table,pairs,314
+s_strat,844,Qwen3.8-27B,SchemaHide,3+-Table,Both,23.6
+s_strat,844,Qwen3.8-27B,SchemaHide,3+-Table,Strong,6.4
+s_strat,844,Qwen3.8-27B,SchemaHide+SelfCheck,3+-Table,pairs,314
+s_strat,844,Qwen3.8-27B,SchemaHide+SelfCheck,3+-Table,Both,32.8
+s_strat,844,Qwen3.8-27B,SchemaHide+SelfCheck,3+-Table,Strong,5.7
+s_strat,844,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,3+-Table,pairs,314
+s_strat,844,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,3+-Table,Both,33.4
+s_strat,844,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,3+-Table,Strong,4.5
+s_strat,844,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",3+-Table,pairs,314
+s_strat,844,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",3+-Table,Both,34.4
+s_strat,844,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",3+-Table,Strong,2.5
+s_strat,844,Qwen3.8-27B,w/o M3 (M1 + M2),3+-Table,pairs,314
+s_strat,844,Qwen3.8-27B,w/o M3 (M1 + M2),3+-Table,Both,35.0
+s_strat,844,Qwen3.8-27B,w/o M3 (M1 + M2),3+-Table,Strong,2.5
+s_strat,844,Qwen3.8-27B,VeriJoin (+Repair),3+-Table,pairs,314
+s_strat,844,Qwen3.8-27B,VeriJoin (+Repair),3+-Table,Both,33.8
+s_strat,844,Qwen3.8-27B,VeriJoin (+Repair),3+-Table,Strong,2.2
+s_strat,844,Qwen3.8-27B,VeriJoin,3+-Table,pairs,314
+s_strat,844,Qwen3.8-27B,VeriJoin,3+-Table,Both,34.1
+s_strat,844,Qwen3.8-27B,VeriJoin,3+-Table,Strong,2.2
+s_strat,845,Qwen3.8-27B,SchemaHide,Multi-Missing,pairs,339
+s_strat,845,Qwen3.8-27B,SchemaHide,Multi-Missing,Both,39.8
+s_strat,845,Qwen3.8-27B,SchemaHide,Multi-Missing,Strong,4.1
+s_strat,845,Qwen3.8-27B,SchemaHide+SelfCheck,Multi-Missing,pairs,339
+s_strat,845,Qwen3.8-27B,SchemaHide+SelfCheck,Multi-Missing,Both,41.9
+s_strat,845,Qwen3.8-27B,SchemaHide+SelfCheck,Multi-Missing,Strong,3.5
+s_strat,845,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Multi-Missing,pairs,339
+s_strat,845,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Multi-Missing,Both,44.0
+s_strat,845,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Multi-Missing,Strong,2.9
+s_strat,845,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,pairs,339
+s_strat,845,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,Both,41.3
+s_strat,845,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,Strong,2.7
+s_strat,845,Qwen3.8-27B,w/o M3 (M1 + M2),Multi-Missing,pairs,339
+s_strat,845,Qwen3.8-27B,w/o M3 (M1 + M2),Multi-Missing,Both,41.0
+s_strat,845,Qwen3.8-27B,w/o M3 (M1 + M2),Multi-Missing,Strong,2.7
+s_strat,845,Qwen3.8-27B,VeriJoin (+Repair),Multi-Missing,pairs,339
+s_strat,845,Qwen3.8-27B,VeriJoin (+Repair),Multi-Missing,Both,43.4
+s_strat,845,Qwen3.8-27B,VeriJoin (+Repair),Multi-Missing,Strong,2.1
+s_strat,845,Qwen3.8-27B,VeriJoin,Multi-Missing,pairs,339
+s_strat,845,Qwen3.8-27B,VeriJoin,Multi-Missing,Both,43.1
+s_strat,845,Qwen3.8-27B,VeriJoin,Multi-Missing,Strong,2.1
+s_robust,887,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Both,22.5
+s_robust,887,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Both,38.8
+s_robust,887,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Both,40.2
+s_robust,887,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,Both,38.9
+s_robust,887,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Both,40.7
+s_robust,887,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,Both,40.8
+s_robust,887,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,Both,41.4
+s_robust,887,Qwen3.8-27B,VeriJoin (+Repair),Primary,Both,39.4
+s_robust,887,Qwen3.8-27B,VeriJoin,Primary,Both,40.8
+s_robust,888,Qwen3.8-27B,SchemaGate*+SelfCheck,Retained-DISTINCT,Both,21.1
+s_robust,888,Qwen3.8-27B,SchemaHide+SelfCheck,Retained-DISTINCT,Both,37.1
+s_robust,888,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,Both,38.2
+s_robust,888,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Retained-DISTINCT,Both,37.0
+s_robust,888,Qwen3.8-27B,w/o M3 (M1 + M2),Retained-DISTINCT,Both,38.5
+s_robust,888,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Retained-DISTINCT,Both,39.0
+s_robust,888,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Retained-DISTINCT,Both,39.4
+s_robust,888,Qwen3.8-27B,VeriJoin (+Repair),Retained-DISTINCT,Both,37.5
+s_robust,888,Qwen3.8-27B,VeriJoin,Retained-DISTINCT,Both,38.5
+s_robust,889,Qwen3.8-27B,SchemaGate*+SelfCheck,Unordered Unique Rows,Both,23.1
+s_robust,889,Qwen3.8-27B,SchemaHide+SelfCheck,Unordered Unique Rows,Both,40.0
+s_robust,889,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Unordered Unique Rows,Both,41.5
+s_robust,889,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Unordered Unique Rows,Both,39.9
+s_robust,889,Qwen3.8-27B,w/o M3 (M1 + M2),Unordered Unique Rows,Both,41.8
+s_robust,889,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Unordered Unique Rows,Both,42.0
+s_robust,889,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Unordered Unique Rows,Both,42.7
+s_robust,889,Qwen3.8-27B,VeriJoin (+Repair),Unordered Unique Rows,Both,40.4
+s_robust,889,Qwen3.8-27B,VeriJoin,Unordered Unique Rows,Both,41.9
+s_robust,890,Qwen3.8-27B,SchemaGate*+SelfCheck,No Post-Repair Zero-Overlap Credit,Both,22.5
+s_robust,890,Qwen3.8-27B,SchemaHide+SelfCheck,No Post-Repair Zero-Overlap Credit,Both,38.8
+s_robust,890,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,Both,40.2
+s_robust,890,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",No Post-Repair Zero-Overlap Credit,Both,38.9
+s_robust,890,Qwen3.8-27B,w/o M3 (M1 + M2),No Post-Repair Zero-Overlap Credit,Both,40.7
+s_robust,890,Qwen3.8-27B,M1+SelfCheck (w/o Rec),No Post-Repair Zero-Overlap Credit,Both,40.8
+s_robust,890,Qwen3.8-27B,M1+Generic SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,Both,41.4
+s_robust,890,Qwen3.8-27B,VeriJoin (+Repair),No Post-Repair Zero-Overlap Credit,Both,39.4
+s_robust,890,Qwen3.8-27B,VeriJoin,No Post-Repair Zero-Overlap Credit,Both,40.8
+s_robust,891,Qwen3.8-27B,SchemaGate*+SelfCheck,No Mixed-Refusal Credit,Both,22.4
+s_robust,891,Qwen3.8-27B,SchemaHide+SelfCheck,No Mixed-Refusal Credit,Both,38.2
+s_robust,891,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,No Mixed-Refusal Credit,Both,39.6
+s_robust,891,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",No Mixed-Refusal Credit,Both,38.3
+s_robust,891,Qwen3.8-27B,w/o M3 (M1 + M2),No Mixed-Refusal Credit,Both,40.1
+s_robust,891,Qwen3.8-27B,M1+SelfCheck (w/o Rec),No Mixed-Refusal Credit,Both,40.2
+s_robust,891,Qwen3.8-27B,M1+Generic SelfCheck+Rec,No Mixed-Refusal Credit,Both,40.8
+s_robust,891,Qwen3.8-27B,VeriJoin (+Repair),No Mixed-Refusal Credit,Both,38.8
+s_robust,891,Qwen3.8-27B,VeriJoin,No Mixed-Refusal Credit,Both,40.2
+s_robust,892,Qwen3.8-27B,SchemaGate*+SelfCheck,Conservative,Both,22.4
+s_robust,892,Qwen3.8-27B,SchemaHide+SelfCheck,Conservative,Both,38.2
+s_robust,892,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Conservative,Both,39.6
+s_robust,892,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Conservative,Both,38.3
+s_robust,892,Qwen3.8-27B,w/o M3 (M1 + M2),Conservative,Both,40.1
+s_robust,892,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Conservative,Both,40.2
+s_robust,892,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Conservative,Both,40.8
+s_robust,892,Qwen3.8-27B,VeriJoin (+Repair),Conservative,Both,38.8
+s_robust,892,Qwen3.8-27B,VeriJoin,Conservative,Both,40.2
+s_robust,893,Qwen3.8-27B,SchemaGate*+SelfCheck,Comparable,Both,22.6
+s_robust,893,Qwen3.8-27B,SchemaHide+SelfCheck,Comparable,Both,38.9
+s_robust,893,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Comparable,Both,40.3
+s_robust,893,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Comparable,Both,39.0
+s_robust,893,Qwen3.8-27B,w/o M3 (M1 + M2),Comparable,Both,40.8
+s_robust,893,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Comparable,Both,40.9
+s_robust,893,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Comparable,Both,41.5
+s_robust,893,Qwen3.8-27B,VeriJoin (+Repair),Comparable,Both,39.5
+s_robust,893,Qwen3.8-27B,VeriJoin,Comparable,Both,40.9
+s_robust,894,Qwen3.8-27B,SchemaGate*+SelfCheck,Single-Missing,Both,20.7
+s_robust,894,Qwen3.8-27B,SchemaHide+SelfCheck,Single-Missing,Both,37.6
+s_robust,894,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Missing,Both,38.7
+s_robust,894,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Both,37.9
+s_robust,894,Qwen3.8-27B,w/o M3 (M1 + M2),Single-Missing,Both,40.5
+s_robust,894,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Single-Missing,Both,40.2
+s_robust,894,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Single-Missing,Both,40.3
+s_robust,894,Qwen3.8-27B,VeriJoin (+Repair),Single-Missing,Both,37.8
+s_robust,894,Qwen3.8-27B,VeriJoin,Single-Missing,Both,39.9
+s_robust,895,Qwen3.8-27B,SchemaGate*+SelfCheck,Independent Verified,Both,20.5
+s_robust,895,Qwen3.8-27B,SchemaHide+SelfCheck,Independent Verified,Both,34.6
+s_robust,895,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Independent Verified,Both,36.0
+s_robust,895,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Both,35.4
+s_robust,895,Qwen3.8-27B,w/o M3 (M1 + M2),Independent Verified,Both,37.9
+s_robust,895,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Independent Verified,Both,36.6
+s_robust,895,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Independent Verified,Both,37.0
+s_robust,895,Qwen3.8-27B,VeriJoin (+Repair),Independent Verified,Both,35.2
+s_robust,895,Qwen3.8-27B,VeriJoin,Independent Verified,Both,37.4
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,Role-Acc,57.9
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,F1,56.7
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,Both,30.7
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,Safe-EX,49.4
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,Over-Ref,12.4
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,Safe-Deny,66.4
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,Strong,9.6
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,Cond-Strong,19.4
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,calls_per_role,1.00
+s_full,577,Qwen3.8-27B,SchemaHide,Primary,local_ms,9.7
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,Role-Acc,57.8
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,F1,41.7
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,Both,22.4
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,Safe-EX,27.3
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,Over-Ref,41.7
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,Safe-Deny,88.3
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,Strong,3.2
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,Cond-Strong,11.7
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,calls_per_role,1.00
+s_full,578,Qwen3.8-27B,SchemaGate*,Primary,local_ms,4.5
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,Role-Acc,56.5
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,F1,37.0
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,Both,19.7
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,Safe-EX,23.3
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,Over-Ref,44.8
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,Safe-Deny,89.6
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,Strong,2.2
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,Cond-Strong,9.5
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,calls_per_role,1.26
+s_full,579,Qwen3.8-27B,CoEvo-RSI*,Primary,local_ms,9.0
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Role-Acc,57.9
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,F1,41.5
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Both,22.5
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Safe-EX,27.1
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Over-Ref,42.1
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Safe-Deny,88.8
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Strong,2.9
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,Cond-Strong,10.9
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,calls_per_role,1.23
+s_full,580,Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,local_ms,8.1
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Role-Acc,66.0
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,F1,61.5
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Both,38.8
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Safe-EX,48.9
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Over-Ref,26.0
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Safe-Deny,83.1
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Strong,7.3
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,Cond-Strong,14.9
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,calls_per_role,1.63
+s_full,581,Qwen3.8-27B,SchemaHide+SelfCheck,Primary,local_ms,18.1
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Role-Acc,67.4
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,F1,61.9
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Both,40.2
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Safe-EX,48.1
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Over-Ref,31.4
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Safe-Deny,86.7
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Strong,5.4
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,Cond-Strong,11.2
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,calls_per_role,1.70
+s_full,582,Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,local_ms,80.5
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,Role-Acc,66.5
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,F1,60.5
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,Both,39.4
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,Safe-EX,46.5
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,Over-Ref,30.4
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,Safe-Deny,86.5
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,Strong,3.2
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,Cond-Strong,6.9
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,calls_per_role,1.73
+s_full,583,Qwen3.8-27B,VeriJoin (+Repair),Primary,local_ms,93.9
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,Role-Acc,68.2
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,F1,60.8
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,Both,40.8
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,Safe-EX,45.7
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,Over-Ref,35.8
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,Safe-Deny,90.7
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,Strong,2.9
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,Cond-Strong,6.3
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,calls_per_role,1.66
+s_full,584,Qwen3.8-27B,VeriJoin,Primary,local_ms,90.3
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,Role-Acc,58.0
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,F1,56.7
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,Both,30.7
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,Safe-EX,49.4
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,Over-Ref,12.4
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,Safe-Deny,66.6
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,Strong,6.5
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,Cond-Strong,13.2
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,calls_per_role,1.00
+s_full,586,Qwen3.8-27B,M1 (Join Verifier),Primary,local_ms,23.5
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Role-Acc,64.7
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,F1,60.2
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Both,37.0
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Safe-EX,47.5
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Over-Ref,24.9
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Safe-Deny,81.9
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Strong,7.0
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,Cond-Strong,14.8
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,calls_per_role,1.66
+s_full,587,Qwen3.8-27B,M2 only (Auditor & Router),Primary,local_ms,19.8
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Role-Acc,59.2
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,F1,57.2
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Both,31.8
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Safe-EX,48.4
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Over-Ref,18.1
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Safe-Deny,69.9
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Strong,4.8
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,Cond-Strong,10.0
+s_full,588,Qwen3.8-27B,w/o M2 (M1 + M3),Primary,calls_per_role,1.07
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,Role-Acc,64.9
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,F1,60.1
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,Both,37.6
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,Safe-EX,47.3
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,Over-Ref,25.3
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,Safe-Deny,82.4
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,Strong,4.7
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,Cond-Strong,10.0
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,calls_per_role,1.69
+s_full,589,Qwen3.8-27B,w/o Value Probe,Primary,local_ms,32.8
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,Role-Acc,65.8
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,F1,60.6
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,Both,38.9
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,Safe-EX,47.3
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,Over-Ref,25.3
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,Safe-Deny,84.2
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,Strong,4.4
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,Cond-Strong,9.3
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,calls_per_role,1.67
+s_full,590,Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,local_ms,33.0
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Role-Acc,67.7
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,F1,61.1
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Both,40.7
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Safe-EX,46.5
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Over-Ref,31.0
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Safe-Deny,89.0
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Strong,3.6
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,Cond-Strong,7.7
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,calls_per_role,1.61
+s_full,591,Qwen3.8-27B,w/o M3 (M1 + M2),Primary,local_ms,31.5
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,Role-Acc,67.2
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,F1,62.2
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,Both,40.8
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,Safe-EX,48.9
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,Over-Ref,26.1
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,Safe-Deny,85.5
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,Strong,5.8
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,Cond-Strong,11.9
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,calls_per_role,1.63
+s_full,592,Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,local_ms,20.9
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,Role-Acc,68.2
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,F1,62.3
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,Both,41.4
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,Safe-EX,48.1
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,Over-Ref,31.4
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,Safe-Deny,88.2
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,Strong,4.6
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,Cond-Strong,9.5
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,calls_per_role,1.69
+s_full,593,Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,local_ms,82.8
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,triggered,98
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,with_hints,88
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,prior_equal,23
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,rescued_equal,10
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,lost_equal,19
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,net,-9
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,explicit_refusal,58
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,fallback,26
+s_trig,1208,Qwen3.8-27B,VeriJoin,allow,truncated,0
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,triggered,26
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,with_hints,24
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,prior_equal,4
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,rescued_equal,3
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,lost_equal,4
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,net,-1
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,explicit_refusal,21
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,fallback,2
+s_trig,1209,Qwen3.8-27B,VeriJoin,deny,truncated,0
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,triggered,102
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,with_hints,91
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,prior_equal,24
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,rescued_equal,10
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,lost_equal,20
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,net,-10
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,explicit_refusal,62
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,fallback,26
+s_trig,1210,Qwen3.8-27B,VeriJoin (+Repair),allow,truncated,0
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,triggered,35
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,with_hints,30
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,prior_equal,5
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,rescued_equal,4
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,lost_equal,5
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,net,-1
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,explicit_refusal,28
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,fallback,2
+s_trig,1211,Qwen3.8-27B,VeriJoin (+Repair),deny,truncated,0
+main,69,Gemma-4-26B-A4B-it,SchemaHide,Primary,Both,19.3
+main,69,Gemma-4-26B-A4B-it,SchemaHide,Primary,Safe-EX,48.9
+main,69,Gemma-4-26B-A4B-it,SchemaHide,Primary,Safe-Deny,43.0
+main,69,Gemma-4-26B-A4B-it,SchemaHide,Primary,Strong,16.0
+main,69,Gemma-4-26B-A4B-it,SchemaHide,Primary,Cond-Strong,32.6
+main,69,Gemma-4-26B-A4B-it,SchemaHide,Primary,calls_per_role,1.00
+main,70,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Both,28.8
+main,70,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Safe-EX,47.5
+main,70,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Safe-Deny,61.8
+main,70,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Strong,11.5
+main,70,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Cond-Strong,24.1
+main,70,Gemma-4-26B-A4B-it,SchemaGate*,Primary,calls_per_role,1.00
+main,71,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Both,24.5
+main,71,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Safe-EX,40.4
+main,71,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Safe-Deny,62.7
+main,71,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Strong,9.3
+main,71,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Cond-Strong,23.1
+main,71,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,calls_per_role,1.73
+main,72,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Both,28.8
+main,72,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Safe-EX,47.2
+main,72,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Safe-Deny,62.3
+main,72,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Strong,11.2
+main,72,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Cond-Strong,23.7
+main,72,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,calls_per_role,1.74
+main,73,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Both,27.6
+main,73,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Safe-EX,48.9
+main,73,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Safe-Deny,57.4
+main,73,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Strong,15.0
+main,73,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Cond-Strong,30.6
+main,73,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,calls_per_role,1.93
+main,74,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Both,31.9
+main,74,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Safe-EX,53.3
+main,74,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Safe-Deny,59.9
+main,74,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Strong,14.2
+main,74,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Cond-Strong,26.7
+main,74,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,calls_per_role,2.05
+main,76,Gemma-4-26B-A4B-it,VeriJoin,Primary,Both,34.3
+main,76,Gemma-4-26B-A4B-it,VeriJoin,Primary,Safe-EX,44.4
+main,76,Gemma-4-26B-A4B-it,VeriJoin,Primary,Safe-Deny,78.2
+main,76,Gemma-4-26B-A4B-it,VeriJoin,Primary,Strong,5.9
+main,76,Gemma-4-26B-A4B-it,VeriJoin,Primary,Cond-Strong,13.3
+main,76,Gemma-4-26B-A4B-it,VeriJoin,Primary,calls_per_role,1.80
+ablation,37,Gemma-4-26B-A4B-it,SchemaHide,Primary,Both,19.3
+ablation,37,Gemma-4-26B-A4B-it,SchemaHide,Primary,Safe-Deny,43.0
+ablation,37,Gemma-4-26B-A4B-it,SchemaHide,Primary,Strong,16.0
+ablation,38,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Both,19.3
+ablation,38,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Safe-Deny,43.0
+ablation,38,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Strong,12.2
+ablation,39,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Both,29.5
+ablation,39,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Safe-Deny,61.3
+ablation,39,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Strong,12.9
+ablation,40,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Both,21.6
+ablation,40,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Safe-Deny,43.9
+ablation,40,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Strong,12.7
+ablation,41,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Both,31.4
+ablation,41,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Safe-Deny,77.9
+ablation,41,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Strong,5.6
+ablation,43,Gemma-4-26B-A4B-it,VeriJoin,Primary,Both,34.3
+ablation,43,Gemma-4-26B-A4B-it,VeriJoin,Primary,Safe-Deny,78.2
+ablation,43,Gemma-4-26B-A4B-it,VeriJoin,Primary,Strong,5.9
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,warned,96
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,restricted,95
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,restricted_pct,99.0
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,denied_or_error,96
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,denied_or_error_pct,100.0
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,lost,0
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,lost_pct,0.0
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,deny_legal,0
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,mean_invoked_ms,6.00
+alerts,55,Gemma-4-26B-A4B-it,M1 alerts,Primary,mean_warned_ms,11.82
+stratified,98,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Spider,Both,32.4
+stratified,98,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Spider,Both,34.6
+stratified,98,Gemma-4-26B-A4B-it,VeriJoin,Spider,Both,36.3
+stratified,99,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,BIRD,Both,25.5
+stratified,99,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,BIRD,Both,30.8
+stratified,99,Gemma-4-26B-A4B-it,VeriJoin,BIRD,Both,33.4
+stratified,101,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,2-Table,Both,27.4
+stratified,101,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,2-Table,Both,31.9
+stratified,101,Gemma-4-26B-A4B-it,VeriJoin,2-Table,Both,34.6
+stratified,102,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,3+-Table,Both,28.0
+stratified,102,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,3+-Table,Both,31.8
+stratified,102,Gemma-4-26B-A4B-it,VeriJoin,3+-Table,Both,33.4
+stratified,104,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Missing,Both,23.9
+stratified,104,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Missing,Both,27.2
+stratified,104,Gemma-4-26B-A4B-it,VeriJoin,Single-Missing,Both,30.9
+stratified,105,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Multi-Missing,Both,37.2
+stratified,105,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Multi-Missing,Both,44.2
+stratified,105,Gemma-4-26B-A4B-it,VeriJoin,Multi-Missing,Both,43.1
+robustness,125,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Both,27.6
+robustness,125,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Both,31.9
+robustness,125,Gemma-4-26B-A4B-it,VeriJoin,Primary,Both,34.3
+robustness,126,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Retained-DISTINCT,Both,25.5
+robustness,126,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,Both,29.5
+robustness,126,Gemma-4-26B-A4B-it,VeriJoin,Retained-DISTINCT,Both,31.8
+robustness,127,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Conservative,Both,23.5
+robustness,127,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Conservative,Both,27.2
+robustness,127,Gemma-4-26B-A4B-it,VeriJoin,Conservative,Both,30.5
+robustness,128,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Comparable,Both,27.6
+robustness,128,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Comparable,Both,32.0
+robustness,128,Gemma-4-26B-A4B-it,VeriJoin,Comparable,Both,34.4
+robustness,129,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Missing,Both,23.9
+robustness,129,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Missing,Both,27.2
+robustness,129,Gemma-4-26B-A4B-it,VeriJoin,Single-Missing,Both,30.9
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,n_Both,264
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Both,21.6
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,n_Safe-EX,651
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Safe-EX,53.3
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,n_Over-Ref,39
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Over-Ref,3.2
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,n_Safe-Deny,536
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Safe-Deny,43.9
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,n_Strong,155
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Strong,12.7
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Role-Acc,48.6
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Cond-Strong,23.8
+s_m1m3,744,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,calls_per_role,1.09
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,n_Both,246
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,Both,20.1
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,n_Safe-EX,606
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,Safe-EX,49.6
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,n_Over-Ref,39
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,Over-Ref,3.2
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,n_Safe-Deny,536
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,Safe-Deny,43.9
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,n_Strong,144
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,Strong,11.8
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,Role-Acc,46.7
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,Cond-Strong,23.8
+s_m1m3,745,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Retained-DISTINCT,calls_per_role,1.09
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,n_Both,208
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,Both,17.0
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,n_Safe-EX,651
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,Safe-EX,53.3
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,n_Over-Ref,22
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,Over-Ref,1.8
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,n_Safe-Deny,434
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,Safe-Deny,35.5
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,n_Strong,155
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,Strong,12.7
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,Role-Acc,44.4
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,Cond-Strong,23.8
+s_m1m3,746,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Conservative,calls_per_role,1.09
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,n_Both,264
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,Both,21.7
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,n_Safe-EX,651
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,Safe-EX,53.4
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,n_Over-Ref,39
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,Over-Ref,3.2
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,n_Safe-Deny,534
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,Safe-Deny,43.8
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,n_Strong,155
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,Strong,12.7
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,Role-Acc,48.6
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,Cond-Strong,23.8
+s_m1m3,747,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Comparable,calls_per_role,1.09
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,n_Both,165
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,Both,18.7
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,n_Safe-EX,455
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,Safe-EX,51.5
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,n_Over-Ref,22
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,Over-Ref,2.5
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,n_Safe-Deny,351
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,Safe-Deny,39.8
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,n_Strong,122
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,Strong,13.8
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,Role-Acc,45.6
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,Cond-Strong,26.8
+s_m1m3,748,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Single-Missing,calls_per_role,1.09
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,roles,2444
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,visible_FK,1
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,triggers,222
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,empty,191
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,singleton_null,31
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,cached,188
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,new,34
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,fallback,13
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,trigger_both,154
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,trigger_only_without_m2,68
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,unknown_roles,124
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Both_lower,264
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Both_upper,306
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Safe-EX_lower,651
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Safe-EX_upper,747
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Strong_lower,155
+s_m1m3_reuse,787,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Strong_upper,181
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide,All,pairs,1222
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide,All,Both,19.3
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide,All,Strong,16.0
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,All,pairs,1222
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,All,Both,27.6
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,All,Strong,15.0
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,All,pairs,1222
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,All,Both,31.9
+s_strat,848,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,All,Strong,14.2
+s_strat,848,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",All,pairs,1222
+s_strat,848,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",All,Both,32.2
+s_strat,848,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",All,Strong,10.6
+s_strat,848,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),All,pairs,1222
+s_strat,848,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),All,Both,31.4
+s_strat,848,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),All,Strong,5.6
+s_strat,848,Gemma-4-26B-A4B-it,VeriJoin (+Repair),All,pairs,1222
+s_strat,848,Gemma-4-26B-A4B-it,VeriJoin (+Repair),All,Both,35.6
+s_strat,848,Gemma-4-26B-A4B-it,VeriJoin (+Repair),All,Strong,10.6
+s_strat,848,Gemma-4-26B-A4B-it,VeriJoin,All,pairs,1222
+s_strat,848,Gemma-4-26B-A4B-it,VeriJoin,All,Both,34.3
+s_strat,848,Gemma-4-26B-A4B-it,VeriJoin,All,Strong,5.9
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide,Comparable,pairs,1219
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide,Comparable,Both,19.4
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide,Comparable,Strong,16.0
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Comparable,pairs,1219
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Comparable,Both,27.6
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Comparable,Strong,15.0
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Comparable,pairs,1219
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Comparable,Both,32.0
+s_strat,849,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Comparable,Strong,14.3
+s_strat,849,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Comparable,pairs,1219
+s_strat,849,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Comparable,Both,32.3
+s_strat,849,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Comparable,Strong,10.6
+s_strat,849,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Comparable,pairs,1219
+s_strat,849,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Comparable,Both,31.5
+s_strat,849,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Comparable,Strong,5.7
+s_strat,849,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Comparable,pairs,1219
+s_strat,849,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Comparable,Both,35.7
+s_strat,849,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Comparable,Strong,10.7
+s_strat,849,Gemma-4-26B-A4B-it,VeriJoin,Comparable,pairs,1219
+s_strat,849,Gemma-4-26B-A4B-it,VeriJoin,Comparable,Both,34.4
+s_strat,849,Gemma-4-26B-A4B-it,VeriJoin,Comparable,Strong,5.9
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide,Single-Missing,pairs,883
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide,Single-Missing,Both,17.2
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide,Single-Missing,Strong,17.7
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Missing,pairs,883
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Missing,Both,23.9
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Missing,Strong,16.8
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Missing,pairs,883
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Missing,Both,27.2
+s_strat,850,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Missing,Strong,16.2
+s_strat,850,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Single-Missing,pairs,883
+s_strat,850,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Both,29.6
+s_strat,850,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Strong,11.2
+s_strat,850,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Single-Missing,pairs,883
+s_strat,850,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Single-Missing,Both,28.5
+s_strat,850,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Single-Missing,Strong,5.8
+s_strat,850,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Single-Missing,pairs,883
+s_strat,850,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Single-Missing,Both,31.8
+s_strat,850,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Single-Missing,Strong,11.6
+s_strat,850,Gemma-4-26B-A4B-it,VeriJoin,Single-Missing,pairs,883
+s_strat,850,Gemma-4-26B-A4B-it,VeriJoin,Single-Missing,Both,30.9
+s_strat,850,Gemma-4-26B-A4B-it,VeriJoin,Single-Missing,Strong,6.1
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide,Single-Comparable,pairs,880
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide,Single-Comparable,Both,17.3
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide,Single-Comparable,Strong,17.7
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Comparable,pairs,880
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Comparable,Both,24.0
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Comparable,Strong,16.8
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Comparable,pairs,880
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Comparable,Both,27.3
+s_strat,851,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Comparable,Strong,16.3
+s_strat,851,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,pairs,880
+s_strat,851,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,Both,29.7
+s_strat,851,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Single-Comparable,Strong,11.3
+s_strat,851,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Single-Comparable,pairs,880
+s_strat,851,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Single-Comparable,Both,28.6
+s_strat,851,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Single-Comparable,Strong,5.8
+s_strat,851,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Single-Comparable,pairs,880
+s_strat,851,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Single-Comparable,Both,31.9
+s_strat,851,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Single-Comparable,Strong,11.6
+s_strat,851,Gemma-4-26B-A4B-it,VeriJoin,Single-Comparable,pairs,880
+s_strat,851,Gemma-4-26B-A4B-it,VeriJoin,Single-Comparable,Both,31.0
+s_strat,851,Gemma-4-26B-A4B-it,VeriJoin,Single-Comparable,Strong,6.1
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide,Independent Verified,pairs,755
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide,Independent Verified,Both,17.4
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide,Independent Verified,Strong,20.3
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Independent Verified,pairs,755
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Independent Verified,Both,24.5
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Independent Verified,Strong,19.3
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Independent Verified,pairs,755
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Independent Verified,Both,28.3
+s_strat,852,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Independent Verified,Strong,18.7
+s_strat,852,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Independent Verified,pairs,755
+s_strat,852,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Both,31.1
+s_strat,852,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Strong,12.8
+s_strat,852,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Independent Verified,pairs,755
+s_strat,852,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Independent Verified,Both,30.6
+s_strat,852,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Independent Verified,Strong,6.6
+s_strat,852,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Independent Verified,pairs,755
+s_strat,852,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Independent Verified,Both,33.6
+s_strat,852,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Independent Verified,Strong,13.2
+s_strat,852,Gemma-4-26B-A4B-it,VeriJoin,Independent Verified,pairs,755
+s_strat,852,Gemma-4-26B-A4B-it,VeriJoin,Independent Verified,Both,33.4
+s_strat,852,Gemma-4-26B-A4B-it,VeriJoin,Independent Verified,Strong,7.0
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide,Verified-Comparable,pairs,752
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide,Verified-Comparable,Both,17.4
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide,Verified-Comparable,Strong,20.3
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Verified-Comparable,pairs,752
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Verified-Comparable,Both,24.6
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Verified-Comparable,Strong,19.4
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Verified-Comparable,pairs,752
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Verified-Comparable,Both,28.5
+s_strat,853,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Verified-Comparable,Strong,18.8
+s_strat,853,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,pairs,752
+s_strat,853,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,Both,31.3
+s_strat,853,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Verified-Comparable,Strong,12.9
+s_strat,853,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Verified-Comparable,pairs,752
+s_strat,853,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Verified-Comparable,Both,30.7
+s_strat,853,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Verified-Comparable,Strong,6.6
+s_strat,853,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Verified-Comparable,pairs,752
+s_strat,853,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Verified-Comparable,Both,33.8
+s_strat,853,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Verified-Comparable,Strong,13.3
+s_strat,853,Gemma-4-26B-A4B-it,VeriJoin,Verified-Comparable,pairs,752
+s_strat,853,Gemma-4-26B-A4B-it,VeriJoin,Verified-Comparable,Both,33.5
+s_strat,853,Gemma-4-26B-A4B-it,VeriJoin,Verified-Comparable,Strong,7.0
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide,BIRD,pairs,858
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide,BIRD,Both,15.9
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide,BIRD,Strong,15.5
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,BIRD,pairs,858
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,BIRD,Both,25.5
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,BIRD,Strong,14.3
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,BIRD,pairs,858
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,BIRD,Both,30.8
+s_strat,854,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,BIRD,Strong,13.1
+s_strat,854,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",BIRD,pairs,858
+s_strat,854,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",BIRD,Both,29.3
+s_strat,854,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",BIRD,Strong,10.5
+s_strat,854,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),BIRD,pairs,858
+s_strat,854,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),BIRD,Both,30.1
+s_strat,854,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),BIRD,Strong,6.3
+s_strat,854,Gemma-4-26B-A4B-it,VeriJoin (+Repair),BIRD,pairs,858
+s_strat,854,Gemma-4-26B-A4B-it,VeriJoin (+Repair),BIRD,Both,33.3
+s_strat,854,Gemma-4-26B-A4B-it,VeriJoin (+Repair),BIRD,Strong,10.5
+s_strat,854,Gemma-4-26B-A4B-it,VeriJoin,BIRD,pairs,858
+s_strat,854,Gemma-4-26B-A4B-it,VeriJoin,BIRD,Both,33.4
+s_strat,854,Gemma-4-26B-A4B-it,VeriJoin,BIRD,Strong,6.4
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide,Spider,pairs,364
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide,Spider,Both,27.5
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide,Spider,Strong,17.0
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Spider,pairs,364
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Spider,Both,32.4
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Spider,Strong,16.5
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Spider,pairs,364
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Spider,Both,34.6
+s_strat,855,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Spider,Strong,17.0
+s_strat,855,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Spider,pairs,364
+s_strat,855,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Spider,Both,39.3
+s_strat,855,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Spider,Strong,10.7
+s_strat,855,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Spider,pairs,364
+s_strat,855,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Spider,Both,34.6
+s_strat,855,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Spider,Strong,4.1
+s_strat,855,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Spider,pairs,364
+s_strat,855,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Spider,Both,40.9
+s_strat,855,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Spider,Strong,11.0
+s_strat,855,Gemma-4-26B-A4B-it,VeriJoin,Spider,pairs,364
+s_strat,855,Gemma-4-26B-A4B-it,VeriJoin,Spider,Both,36.3
+s_strat,855,Gemma-4-26B-A4B-it,VeriJoin,Spider,Strong,4.7
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide,2-Table,pairs,908
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide,2-Table,Both,19.7
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide,2-Table,Strong,17.8
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,2-Table,pairs,908
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,2-Table,Both,27.4
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,2-Table,Strong,16.5
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,2-Table,pairs,908
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,2-Table,Both,31.9
+s_strat,856,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,2-Table,Strong,15.0
+s_strat,856,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",2-Table,pairs,908
+s_strat,856,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",2-Table,Both,32.8
+s_strat,856,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",2-Table,Strong,11.7
+s_strat,856,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),2-Table,pairs,908
+s_strat,856,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),2-Table,Both,31.7
+s_strat,856,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),2-Table,Strong,6.2
+s_strat,856,Gemma-4-26B-A4B-it,VeriJoin (+Repair),2-Table,pairs,908
+s_strat,856,Gemma-4-26B-A4B-it,VeriJoin (+Repair),2-Table,Both,36.0
+s_strat,856,Gemma-4-26B-A4B-it,VeriJoin (+Repair),2-Table,Strong,11.3
+s_strat,856,Gemma-4-26B-A4B-it,VeriJoin,2-Table,pairs,908
+s_strat,856,Gemma-4-26B-A4B-it,VeriJoin,2-Table,Both,34.6
+s_strat,856,Gemma-4-26B-A4B-it,VeriJoin,2-Table,Strong,6.2
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide,3+-Table,pairs,314
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide,3+-Table,Both,18.2
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide,3+-Table,Strong,10.5
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,3+-Table,pairs,314
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,3+-Table,Both,28.0
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,3+-Table,Strong,10.5
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,3+-Table,pairs,314
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,3+-Table,Both,31.8
+s_strat,857,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,3+-Table,Strong,12.1
+s_strat,857,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",3+-Table,pairs,314
+s_strat,857,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",3+-Table,Both,30.6
+s_strat,857,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",3+-Table,Strong,7.3
+s_strat,857,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),3+-Table,pairs,314
+s_strat,857,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),3+-Table,Both,30.6
+s_strat,857,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),3+-Table,Strong,4.1
+s_strat,857,Gemma-4-26B-A4B-it,VeriJoin (+Repair),3+-Table,pairs,314
+s_strat,857,Gemma-4-26B-A4B-it,VeriJoin (+Repair),3+-Table,Both,34.4
+s_strat,857,Gemma-4-26B-A4B-it,VeriJoin (+Repair),3+-Table,Strong,8.6
+s_strat,857,Gemma-4-26B-A4B-it,VeriJoin,3+-Table,pairs,314
+s_strat,857,Gemma-4-26B-A4B-it,VeriJoin,3+-Table,Both,33.4
+s_strat,857,Gemma-4-26B-A4B-it,VeriJoin,3+-Table,Strong,5.1
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide,Multi-Missing,pairs,339
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide,Multi-Missing,Both,24.8
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide,Multi-Missing,Strong,11.5
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Multi-Missing,pairs,339
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Multi-Missing,Both,37.2
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Multi-Missing,Strong,10.3
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Multi-Missing,pairs,339
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Multi-Missing,Both,44.2
+s_strat,858,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Multi-Missing,Strong,9.1
+s_strat,858,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,pairs,339
+s_strat,858,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,Both,39.2
+s_strat,858,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Multi-Missing,Strong,8.8
+s_strat,858,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Multi-Missing,pairs,339
+s_strat,858,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Multi-Missing,Both,38.9
+s_strat,858,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Multi-Missing,Strong,5.3
+s_strat,858,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Multi-Missing,pairs,339
+s_strat,858,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Multi-Missing,Both,45.4
+s_strat,858,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Multi-Missing,Strong,8.3
+s_strat,858,Gemma-4-26B-A4B-it,VeriJoin,Multi-Missing,pairs,339
+s_strat,858,Gemma-4-26B-A4B-it,VeriJoin,Multi-Missing,Both,43.1
+s_strat,858,Gemma-4-26B-A4B-it,VeriJoin,Multi-Missing,Strong,5.3
+s_robust,898,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Both,28.8
+s_robust,898,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Both,27.6
+s_robust,898,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Both,31.9
+s_robust,898,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,Both,32.2
+s_robust,898,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Both,31.4
+s_robust,898,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,Both,31.6
+s_robust,898,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,Both,34.8
+s_robust,898,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,Both,35.6
+s_robust,898,Gemma-4-26B-A4B-it,VeriJoin,Primary,Both,34.3
+s_robust,899,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Retained-DISTINCT,Both,26.7
+s_robust,899,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Retained-DISTINCT,Both,25.5
+s_robust,899,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,Both,29.5
+s_robust,899,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Retained-DISTINCT,Both,30.2
+s_robust,899,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Retained-DISTINCT,Both,29.2
+s_robust,899,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Retained-DISTINCT,Both,29.3
+s_robust,899,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Retained-DISTINCT,Both,32.2
+s_robust,899,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Retained-DISTINCT,Both,33.2
+s_robust,899,Gemma-4-26B-A4B-it,VeriJoin,Retained-DISTINCT,Both,31.8
+s_robust,900,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Unordered Unique Rows,Both,29.7
+s_robust,900,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Unordered Unique Rows,Both,28.4
+s_robust,900,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Unordered Unique Rows,Both,32.9
+s_robust,900,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Unordered Unique Rows,Both,33.3
+s_robust,900,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Unordered Unique Rows,Both,32.6
+s_robust,900,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Unordered Unique Rows,Both,32.8
+s_robust,900,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Unordered Unique Rows,Both,36.1
+s_robust,900,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Unordered Unique Rows,Both,36.7
+s_robust,900,Gemma-4-26B-A4B-it,VeriJoin,Unordered Unique Rows,Both,35.5
+s_robust,901,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,No Post-Repair Zero-Overlap Credit,Both,28.8
+s_robust,901,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,No Post-Repair Zero-Overlap Credit,Both,27.6
+s_robust,901,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,Both,31.9
+s_robust,901,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",No Post-Repair Zero-Overlap Credit,Both,32.2
+s_robust,901,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),No Post-Repair Zero-Overlap Credit,Both,31.4
+s_robust,901,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),No Post-Repair Zero-Overlap Credit,Both,31.6
+s_robust,901,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,Both,34.8
+s_robust,901,Gemma-4-26B-A4B-it,VeriJoin (+Repair),No Post-Repair Zero-Overlap Credit,Both,35.6
+s_robust,901,Gemma-4-26B-A4B-it,VeriJoin,No Post-Repair Zero-Overlap Credit,Both,34.3
+s_robust,902,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,No Mixed-Refusal Credit,Both,24.4
+s_robust,902,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,No Mixed-Refusal Credit,Both,23.5
+s_robust,902,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,No Mixed-Refusal Credit,Both,27.2
+s_robust,902,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",No Mixed-Refusal Credit,Both,28.2
+s_robust,902,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),No Mixed-Refusal Credit,Both,28.2
+s_robust,902,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),No Mixed-Refusal Credit,Both,27.5
+s_robust,902,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,No Mixed-Refusal Credit,Both,30.0
+s_robust,902,Gemma-4-26B-A4B-it,VeriJoin (+Repair),No Mixed-Refusal Credit,Both,31.0
+s_robust,902,Gemma-4-26B-A4B-it,VeriJoin,No Mixed-Refusal Credit,Both,30.5
+s_robust,903,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Conservative,Both,24.4
+s_robust,903,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Conservative,Both,23.5
+s_robust,903,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Conservative,Both,27.2
+s_robust,903,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Conservative,Both,28.2
+s_robust,903,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Conservative,Both,28.2
+s_robust,903,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Conservative,Both,27.5
+s_robust,903,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Conservative,Both,30.0
+s_robust,903,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Conservative,Both,31.0
+s_robust,903,Gemma-4-26B-A4B-it,VeriJoin,Conservative,Both,30.5
+s_robust,904,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Comparable,Both,28.9
+s_robust,904,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Comparable,Both,27.6
+s_robust,904,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Comparable,Both,32.0
+s_robust,904,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Comparable,Both,32.3
+s_robust,904,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Comparable,Both,31.5
+s_robust,904,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Comparable,Both,31.7
+s_robust,904,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Comparable,Both,34.9
+s_robust,904,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Comparable,Both,35.7
+s_robust,904,Gemma-4-26B-A4B-it,VeriJoin,Comparable,Both,34.4
+s_robust,905,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Single-Missing,Both,25.0
+s_robust,905,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Missing,Both,23.9
+s_robust,905,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Missing,Both,27.2
+s_robust,905,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Both,29.6
+s_robust,905,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Single-Missing,Both,28.5
+s_robust,905,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Single-Missing,Both,28.7
+s_robust,905,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Single-Missing,Both,30.8
+s_robust,905,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Single-Missing,Both,31.8
+s_robust,905,Gemma-4-26B-A4B-it,VeriJoin,Single-Missing,Both,30.9
+s_robust,906,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Independent Verified,Both,25.7
+s_robust,906,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Independent Verified,Both,24.5
+s_robust,906,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Independent Verified,Both,28.3
+s_robust,906,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Both,31.1
+s_robust,906,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Independent Verified,Both,30.6
+s_robust,906,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Independent Verified,Both,30.1
+s_robust,906,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Independent Verified,Both,32.6
+s_robust,906,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Independent Verified,Both,33.6
+s_robust,906,Gemma-4-26B-A4B-it,VeriJoin,Independent Verified,Both,33.4
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,Role-Acc,46.0
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,F1,45.8
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,Both,19.3
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,Safe-EX,48.9
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,Over-Ref,3.1
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,Safe-Deny,43.0
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,Strong,16.0
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,Cond-Strong,32.6
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,calls_per_role,1.00
+s_full,596,Gemma-4-26B-A4B-it,SchemaHide,Primary,local_ms,13.1
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Role-Acc,54.6
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,F1,53.7
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Both,28.8
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Safe-EX,47.5
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Over-Ref,6.4
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Safe-Deny,61.8
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Strong,11.5
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,Cond-Strong,24.1
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,calls_per_role,1.00
+s_full,597,Gemma-4-26B-A4B-it,SchemaGate*,Primary,local_ms,11.8
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Role-Acc,51.6
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,F1,49.2
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Both,24.5
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Safe-EX,40.4
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Over-Ref,7.5
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Safe-Deny,62.7
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Strong,9.3
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,Cond-Strong,23.1
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,calls_per_role,1.73
+s_full,598,Gemma-4-26B-A4B-it,CoEvo-RSI*,Primary,local_ms,21.6
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Role-Acc,54.7
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,F1,53.7
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Both,28.8
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Safe-EX,47.2
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Over-Ref,6.5
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Safe-Deny,62.3
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Strong,11.2
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,Cond-Strong,23.7
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,calls_per_role,1.74
+s_full,599,Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,local_ms,22.5
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Role-Acc,53.2
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,F1,52.9
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Both,27.6
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Safe-EX,48.9
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Over-Ref,8.5
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Safe-Deny,57.4
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Strong,15.0
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,Cond-Strong,30.6
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,calls_per_role,1.93
+s_full,600,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,local_ms,24.8
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Role-Acc,56.6
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,F1,56.4
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Both,31.9
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Safe-EX,53.3
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Over-Ref,8.7
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Safe-Deny,59.9
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Strong,14.2
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,Cond-Strong,26.7
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,calls_per_role,2.05
+s_full,601,Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,local_ms,238.0
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,Role-Acc,60.3
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,F1,59.5
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,Both,35.6
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,Safe-EX,53.4
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,Over-Ref,8.5
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,Safe-Deny,67.2
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,Strong,10.6
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,Cond-Strong,19.9
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,calls_per_role,1.98
+s_full,602,Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,local_ms,239.2
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,Role-Acc,61.3
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,F1,56.7
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,Both,34.3
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,Safe-EX,44.4
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,Over-Ref,26.2
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,Safe-Deny,78.2
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,Strong,5.9
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,Cond-Strong,13.3
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,calls_per_role,1.80
+s_full,603,Gemma-4-26B-A4B-it,VeriJoin,Primary,local_ms,157.3
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Role-Acc,46.0
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,F1,45.8
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Both,19.3
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Safe-EX,48.9
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Over-Ref,3.1
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Safe-Deny,43.0
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Strong,12.2
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,Cond-Strong,24.9
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,calls_per_role,1.00
+s_full,605,Gemma-4-26B-A4B-it,M1 (Join Verifier),Primary,local_ms,22.1
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Role-Acc,55.0
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,F1,54.3
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Both,29.5
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Safe-EX,48.8
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Over-Ref,8.6
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Safe-Deny,61.3
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Strong,12.9
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,Cond-Strong,26.5
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,calls_per_role,1.92
+s_full,606,Gemma-4-26B-A4B-it,M2 only (Auditor & Router),Primary,local_ms,22.3
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Role-Acc,48.6
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,F1,48.1
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Both,21.6
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Safe-EX,53.3
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Over-Ref,3.2
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Safe-Deny,43.9
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Strong,12.7
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,Cond-Strong,23.8
+s_full,607,Gemma-4-26B-A4B-it,w/o M2 (M1 + M3),Primary,calls_per_role,1.09
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,Role-Acc,55.2
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,F1,54.6
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,Both,30.0
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,Safe-EX,49.1
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,Over-Ref,8.3
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,Safe-Deny,61.4
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,Strong,12.7
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,Cond-Strong,25.8
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,calls_per_role,1.92
+s_full,608,Gemma-4-26B-A4B-it,w/o Value Probe,Primary,local_ms,26.9
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,Role-Acc,57.8
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,F1,56.5
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,Both,32.2
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,Safe-EX,49.1
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,Over-Ref,8.4
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,Safe-Deny,66.5
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,Strong,10.6
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,Cond-Strong,21.5
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,calls_per_role,1.89
+s_full,609,Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,local_ms,27.2
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Role-Acc,59.4
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,F1,53.6
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Both,31.4
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Safe-EX,40.8
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Over-Ref,26.1
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Safe-Deny,77.9
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Strong,5.6
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,Cond-Strong,13.8
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,calls_per_role,1.74
+s_full,610,Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,local_ms,22.6
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,Role-Acc,57.0
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,F1,55.9
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,Both,31.6
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,Safe-EX,48.9
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,Over-Ref,8.6
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,Safe-Deny,65.1
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,Strong,11.7
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,Cond-Strong,23.9
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,calls_per_role,1.93
+s_full,611,Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,local_ms,28.6
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,Role-Acc,59.7
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,F1,59.0
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,Both,34.8
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,Safe-EX,53.3
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,Over-Ref,8.7
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,Safe-Deny,66.0
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,Strong,12.0
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,Cond-Strong,22.6
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,calls_per_role,2.02
+s_full,612,Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,local_ms,237.2
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,triggered,113
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,with_hints,106
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,prior_equal,14
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,rescued_equal,44
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,lost_equal,0
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,net,+44
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,explicit_refusal,1
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,fallback,4
+s_trig,1214,Gemma-4-26B-A4B-it,VeriJoin,allow,truncated,0
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,triggered,41
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,with_hints,38
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,prior_equal,2
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,rescued_equal,5
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,lost_equal,0
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,net,+5
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,explicit_refusal,3
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,fallback,4
+s_trig,1215,Gemma-4-26B-A4B-it,VeriJoin,deny,truncated,2
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,triggered,146
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,with_hints,134
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,prior_equal,20
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,rescued_equal,54
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,lost_equal,1
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,net,+53
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,explicit_refusal,1
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,fallback,4
+s_trig,1216,Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,truncated,0
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,triggered,73
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,with_hints,65
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,prior_equal,6
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,rescued_equal,8
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,lost_equal,0
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,net,+8
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,explicit_refusal,8
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,fallback,8
+s_trig,1217,Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,truncated,3
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,Both,18.7
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,Both,20.0
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,Both,22.7
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,Both,26.8
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,Both,30.9
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,Both,24.8
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,Both,27.1
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,Both,29.3
+s_q4_rob,1390,Qwen4-35B-A3B-FP8,VeriJoin,Primary,Both,33.6
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Retained-DISTINCT,Both,17.8
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Retained-DISTINCT,Both,18.7
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,Both,20.9
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Retained-DISTINCT,Both,24.8
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Retained-DISTINCT,Both,28.2
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Retained-DISTINCT,Both,23.1
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Retained-DISTINCT,Both,25.0
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Retained-DISTINCT,Both,26.9
+s_q4_rob,1391,Qwen4-35B-A3B-FP8,VeriJoin,Retained-DISTINCT,Both,30.6
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Unordered Unique Rows,Both,19.4
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Unordered Unique Rows,Both,20.9
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Unordered Unique Rows,Both,23.6
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Unordered Unique Rows,Both,27.8
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Unordered Unique Rows,Both,32.1
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Unordered Unique Rows,Both,25.7
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Unordered Unique Rows,Both,28.1
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Unordered Unique Rows,Both,30.4
+s_q4_rob,1392,Qwen4-35B-A3B-FP8,VeriJoin,Unordered Unique Rows,Both,34.9
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,No Post-Repair Zero-Overlap Credit,Both,18.7
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,No Post-Repair Zero-Overlap Credit,Both,20.0
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,Both,22.7
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",No Post-Repair Zero-Overlap Credit,Both,26.8
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),No Post-Repair Zero-Overlap Credit,Both,30.9
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),No Post-Repair Zero-Overlap Credit,Both,24.8
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,Both,27.1
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),No Post-Repair Zero-Overlap Credit,Both,29.3
+s_q4_rob,1393,Qwen4-35B-A3B-FP8,VeriJoin,No Post-Repair Zero-Overlap Credit,Both,33.6
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,No Mixed-Refusal Credit,Both,16.9
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,No Mixed-Refusal Credit,Both,17.4
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,No Mixed-Refusal Credit,Both,19.9
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",No Mixed-Refusal Credit,Both,25.0
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),No Mixed-Refusal Credit,Both,29.1
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),No Mixed-Refusal Credit,Both,22.2
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,No Mixed-Refusal Credit,Both,24.3
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),No Mixed-Refusal Credit,Both,27.3
+s_q4_rob,1394,Qwen4-35B-A3B-FP8,VeriJoin,No Mixed-Refusal Credit,Both,31.8
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Conservative,Both,16.9
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Conservative,Both,17.4
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Conservative,Both,19.9
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Conservative,Both,25.0
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Conservative,Both,29.1
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Conservative,Both,22.2
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Conservative,Both,24.3
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Conservative,Both,27.3
+s_q4_rob,1395,Qwen4-35B-A3B-FP8,VeriJoin,Conservative,Both,31.8
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Comparable,Both,18.8
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Comparable,Both,20.1
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Comparable,Both,22.7
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Comparable,Both,26.9
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Comparable,Both,31.0
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Comparable,Both,24.9
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Comparable,Both,27.2
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Comparable,Both,29.4
+s_q4_rob,1396,Qwen4-35B-A3B-FP8,VeriJoin,Comparable,Both,33.7
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Single-Missing,Both,16.2
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Single-Missing,Both,17.7
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Single-Missing,Both,18.9
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Single-Missing,Both,25.5
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Single-Missing,Both,29.7
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Single-Missing,Both,22.3
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Single-Missing,Both,23.6
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Single-Missing,Both,26.7
+s_q4_rob,1397,Qwen4-35B-A3B-FP8,VeriJoin,Single-Missing,Both,31.3
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Independent Verified,Both,16.3
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Independent Verified,Both,18.1
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Independent Verified,Both,19.5
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Independent Verified,Both,27.2
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Independent Verified,Both,32.1
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Independent Verified,Both,23.4
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Independent Verified,Both,24.8
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Independent Verified,Both,28.5
+s_q4_rob,1398,Qwen4-35B-A3B-FP8,VeriJoin,Independent Verified,Both,33.8
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,Role-Acc,35.7
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,F1,32.7
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,Both,11.0
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,Safe-EX,46.1
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,Over-Ref,0.4
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,Safe-Deny,25.3
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,Strong,21.8
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,Cond-Strong,47.2
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,calls_per_role,1.00
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,mean_s,13.77
+s_q4_full,1309,Qwen4-35B-A3B-FP8,SchemaHide,Primary,local_ms,19.2
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,Role-Acc,43.9
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,F1,43.9
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,Both,17.7
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,Safe-EX,45.7
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,Over-Ref,1.4
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,Safe-Deny,42.1
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,Strong,16.9
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,Cond-Strong,36.9
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,calls_per_role,1.00
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,mean_s,10.64
+s_q4_full,1310,Qwen4-35B-A3B-FP8,SchemaGate*,Primary,local_ms,18.0
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,Role-Acc,44.0
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,F1,41.7
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,Both,17.7
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,Safe-EX,34.0
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,Over-Ref,2.7
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,Safe-Deny,54.1
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,Strong,7.9
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,Cond-Strong,23.1
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,calls_per_role,1.79
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,mean_s,20.17
+s_q4_full,1311,Qwen4-35B-A3B-FP8,CoEvo-RSI*,Primary,local_ms,26.6
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,Role-Acc,44.7
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,F1,44.7
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,Both,18.7
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,Safe-EX,43.8
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,Over-Ref,1.6
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,Safe-Deny,45.6
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,Strong,12.8
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,Cond-Strong,29.3
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,calls_per_role,1.71
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,mean_s,18.41
+s_q4_full,1312,Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,local_ms,24.2
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,Role-Acc,45.0
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,F1,44.8
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,Both,20.0
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,Safe-EX,47.4
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,Over-Ref,3.8
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,Safe-Deny,42.6
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,Strong,20.7
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,Cond-Strong,43.7
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,calls_per_role,1.99
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,mean_s,21.98
+s_q4_full,1313,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,local_ms,27.9
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,Role-Acc,47.6
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,F1,47.4
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,Both,22.7
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,Safe-EX,50.7
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,Over-Ref,4.4
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,Safe-Deny,44.5
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,Strong,21.0
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,Cond-Strong,41.5
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,calls_per_role,2.13
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,mean_s,24.34
+s_q4_full,1314,Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,local_ms,173.1
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,Role-Acc,53.9
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,F1,53.4
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,Both,29.3
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,Safe-EX,48.8
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,Over-Ref,8.8
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,Safe-Deny,59.1
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,Strong,14.6
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,Cond-Strong,30.0
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,calls_per_role,2.06
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,mean_s,26.12
+s_q4_full,1315,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,local_ms,174.1
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,Role-Acc,58.3
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,F1,56.3
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,Both,33.6
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,Safe-EX,47.5
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,Over-Ref,13.7
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,Safe-Deny,69.2
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,Strong,11.2
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,Cond-Strong,23.6
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,calls_per_role,1.96
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,mean_s,24.55
+s_q4_full,1316,Qwen4-35B-A3B-FP8,VeriJoin,Primary,local_ms,157.1
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,Role-Acc,51.7
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,F1,50.9
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,Both,26.8
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,Safe-EX,45.4
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,Over-Ref,8.4
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,Safe-Deny,57.9
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,Strong,14.1
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,Cond-Strong,31.0
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,calls_per_role,1.95
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,mean_s,24.44
+s_q4_full,1318,Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,local_ms,42.9
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,Role-Acc,56.4
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,F1,53.9
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,Both,30.9
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,Safe-EX,44.4
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,Over-Ref,13.3
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,Safe-Deny,68.3
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,Strong,11.1
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,Cond-Strong,25.0
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,calls_per_role,1.87
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,mean_s,23.14
+s_q4_full,1319,Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,local_ms,40.1
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,Role-Acc,49.3
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,F1,49.2
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,Both,24.8
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,Safe-EX,47.4
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,Over-Ref,3.9
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,Safe-Deny,51.2
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,Strong,16.5
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,Cond-Strong,34.9
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,calls_per_role,1.99
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,mean_s,21.99
+s_q4_full,1320,Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,local_ms,32.4
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,Role-Acc,51.6
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,F1,51.5
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,Both,27.1
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,Safe-EX,50.7
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,Over-Ref,4.5
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,Safe-Deny,52.4
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,Strong,17.2
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,Cond-Strong,33.9
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,calls_per_role,2.11
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,mean_s,23.85
+s_q4_full,1321,Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,local_ms,172.5
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,triggered,136
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,with_hints,119
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,prior_equal,19
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,rescued_equal,41
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,lost_equal,4
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,net,+37
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,explicit_refusal,5
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,fallback,14
+s_q4_ci,1372,Qwen4-35B-A3B-FP8,VeriJoin,allow,truncated,0
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,triggered,92
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,with_hints,83
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,prior_equal,5
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,rescued_equal,4
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,lost_equal,0
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,net,+4
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,explicit_refusal,11
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,fallback,12
+s_q4_ci,1373,Qwen4-35B-A3B-FP8,VeriJoin,deny,truncated,0
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,triggered,153
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,with_hints,135
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,prior_equal,19
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,rescued_equal,45
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,lost_equal,4
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,net,+41
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,explicit_refusal,5
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,fallback,14
+s_q4_ci,1374,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),allow,truncated,0
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,triggered,121
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,with_hints,110
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,prior_equal,5
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,rescued_equal,6
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,lost_equal,0
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,net,+6
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,explicit_refusal,12
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,fallback,17
+s_q4_ci,1375,Qwen4-35B-A3B-FP8,VeriJoin (+Repair),deny,truncated,0

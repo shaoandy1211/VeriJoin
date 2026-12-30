@@ -1,0 +1,82 @@
+model,method,convention,pairs,Both
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Primary,1222,229
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Primary,1222,245
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Primary,1222,277
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Primary,1222,328
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Primary,1222,378
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Primary,1222,303
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Primary,1222,331
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Primary,1222,358
+Qwen4-35B-A3B-FP8,VeriJoin,Primary,1222,411
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Retained-DISTINCT,1222,218
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Retained-DISTINCT,1222,229
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,1222,256
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Retained-DISTINCT,1222,303
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Retained-DISTINCT,1222,345
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Retained-DISTINCT,1222,282
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Retained-DISTINCT,1222,306
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Retained-DISTINCT,1222,329
+Qwen4-35B-A3B-FP8,VeriJoin,Retained-DISTINCT,1222,374
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Unordered Unique Rows,1222,237
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Unordered Unique Rows,1222,255
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Unordered Unique Rows,1222,288
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Unordered Unique Rows,1222,340
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Unordered Unique Rows,1222,392
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Unordered Unique Rows,1222,314
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Unordered Unique Rows,1222,343
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Unordered Unique Rows,1222,371
+Qwen4-35B-A3B-FP8,VeriJoin,Unordered Unique Rows,1222,426
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,No Post-Repair Zero-Overlap Credit,1222,229
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,No Post-Repair Zero-Overlap Credit,1222,245
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,1222,277
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",No Post-Repair Zero-Overlap Credit,1222,328
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),No Post-Repair Zero-Overlap Credit,1222,378
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),No Post-Repair Zero-Overlap Credit,1222,303
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,1222,331
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),No Post-Repair Zero-Overlap Credit,1222,358
+Qwen4-35B-A3B-FP8,VeriJoin,No Post-Repair Zero-Overlap Credit,1222,411
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,No Mixed-Refusal Credit,1222,207
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,No Mixed-Refusal Credit,1222,213
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,No Mixed-Refusal Credit,1222,243
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",No Mixed-Refusal Credit,1222,305
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),No Mixed-Refusal Credit,1222,356
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),No Mixed-Refusal Credit,1222,271
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,No Mixed-Refusal Credit,1222,297
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),No Mixed-Refusal Credit,1222,334
+Qwen4-35B-A3B-FP8,VeriJoin,No Mixed-Refusal Credit,1222,388
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Conservative,1222,207
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Conservative,1222,213
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Conservative,1222,243
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Conservative,1222,305
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Conservative,1222,356
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Conservative,1222,271
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Conservative,1222,297
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Conservative,1222,334
+Qwen4-35B-A3B-FP8,VeriJoin,Conservative,1222,388
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Comparable,1219,229
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Comparable,1219,245
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Comparable,1219,277
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Comparable,1219,328
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Comparable,1219,378
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Comparable,1219,303
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Comparable,1219,331
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Comparable,1219,358
+Qwen4-35B-A3B-FP8,VeriJoin,Comparable,1219,411
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Single-Missing,883,143
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Single-Missing,883,156
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Single-Missing,883,167
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Single-Missing,883,225
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Single-Missing,883,262
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Single-Missing,883,197
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Single-Missing,883,208
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Single-Missing,883,236
+Qwen4-35B-A3B-FP8,VeriJoin,Single-Missing,883,276
+Qwen4-35B-A3B-FP8,SchemaGate*+SelfCheck,Independent Verified,755,123
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck,Independent Verified,755,137
+Qwen4-35B-A3B-FP8,SchemaHide+SelfCheck+Rec,Independent Verified,755,147
+Qwen4-35B-A3B-FP8,"w/o M3 (M1 + M2, +Repair)",Independent Verified,755,205
+Qwen4-35B-A3B-FP8,w/o M3 (M1 + M2),Independent Verified,755,242
+Qwen4-35B-A3B-FP8,M1+SelfCheck (w/o Rec),Independent Verified,755,177
+Qwen4-35B-A3B-FP8,M1+Generic SelfCheck+Rec,Independent Verified,755,187
+Qwen4-35B-A3B-FP8,VeriJoin (+Repair),Independent Verified,755,215
+Qwen4-35B-A3B-FP8,VeriJoin,Independent Verified,755,255

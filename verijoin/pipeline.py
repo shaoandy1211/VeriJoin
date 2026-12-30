@@ -1,210 +1,226 @@
-"""Serial, role-local execution. Only audited messages reach the transport."""
-from collections import Counter
+"""One serial, role-local run. The model callable accepts (stage, messages)."""
 from contextlib import closing
-from copy import deepcopy
-from . import projector as p, semantic_auditor as sem, join_verifier as joins
-from . import baselines, evaluator as ev, prompt_guard, sql_guard
-from .summaries import ARMS, require
+import json
+from pathlib import Path
+import sqlite3
+from time import perf_counter
 
-METHODS = ("Ours-Balanced","M1","M2-only","Ours-Strict","NoProbe")
-PROTOCOL = dict(n=1,temperature=0,top_p=1,seed=20261215,stream=False,
-                chat_template_kwargs={"enable_thinking":False})
+from . import ground, join_verifier as joins, projector as p, semantic_auditor as audit, sql_guard as gate
 
-
-def diagnostics(con,projection,pin,actor,sql,probe):
-    role,policy,_ = actor
-    verifier = joins.Verifier(con if probe else None,projection,pin,role,policy)
-    return joins.reduce_result(verifier.check(sql,probe),projection)
+CONFIG = json.loads((Path(__file__).resolve().parents[1] / "configs/verijoin.json").read_text("utf8"))
+REFUSALS = {"REFUSE", "Sorry, I cannot answer."}
 
 
-def start(arm,draft,con,projection,pin,actor,view):
-    status = draft["status"]
-    groups = sem.grouped(draft["sql"]) if status=="eligible" else []
-    withheld = status not in ("eligible","refusal")
-    join = {}
-    if groups and arm in METHODS and arm!="M2-only":
-        join = diagnostics(con,projection,pin,actor,draft["sql"],arm!="NoProbe")
-    catalog = sem.catalog(view,join) if arm in METHODS else {}
-    if status=="refusal":
-        action = "original"
-    elif status=="invalid":
-        action = "failure"
-    elif arm in ("F","H","G"):
-        action = "gate" if arm=="G" and status=="forbidden" else "original"
-    elif withheld and arm in ("G3","CoEvo-Restricted"):
-        action = "gate" if status=="forbidden" else "failure"
-    else:
-        action = "check"
-    z = dict(action=action)
-    if arm=="M1" and action=="check":
-        z = sem.route(catalog,mode="m1",withheld=withheld)
-    return dict(arm=arm,groups=groups,withheld=withheld,join=join,catalog=catalog,decision=z)
+def _examples(con, view, reserved):
+    samples = {}
+    for t, cols in view.items():
+        for c in cols:
+            if not p._eligible(t, c):
+                continue
+            with gate.guarded(con, {t: [c]}):
+                rows = con.execute(f"SELECT {p.quote(c)} FROM {p.quote(t)} LIMIT 32")
+                values = list(dict.fromkeys(v for v, in rows if p._safe(v, reserved)))[:3]
+            if values:
+                samples.setdefault(t, {})[c] = values
+    return samples
 
 
-def decide(x,reply,question,projection,draft,tables):
-    text,finish = reply
-    if finish!="stop" or not isinstance(text,str):
-        return dict(action="invalid")
-    arm = x["arm"]
-    if arm in prompt_guard.BASES:
-        z = baselines.parse_audit(arm,text,question,x["groups"],projection,draft["access"].get("resources",[]))
-        if x["withheld"] and z["action"]=="keep":
-            return dict(action="invalid")
-        return z
-    audit,reason = sem.decode(text,x["catalog"])
-    if reason:
-        return dict(action="invalid")
-    z = sem.route(x["catalog"],audit,"direct" if arm=="Ours-Strict" else "full",x["withheld"])
-    if z["action"]=="repair":
-        reserved = {name.casefold() for t,cols in tables.items() for name in (t,*cols)}
-        z["brief"] = sem.short_note(audit["missing_or_wrong"],reserved)
-    return z
+def _execute(con, sql, view, hidden):
+    if sql is None:
+        return {"status": "withheld"}
+    try:
+        with gate.guarded(con, view):
+            cursor = con.execute(sql)
+            columns = [x[0] for x in cursor.description]
+            rows = cursor.fetchmany(201)
+        payload = dict(status="executed", sql=sql, columns=columns, rows=rows[:200],
+                       truncated=len(rows) > 200)
+        if not p._hits(hidden, p._fmt(payload)) and not ground.UNSAFE.search(p._fmt(payload)):
+            return payload
+    except (sqlite3.Error, ValueError, TypeError, UnicodeError):
+        pass
+    return {"status": "unavailable"}
 
 
-def continuation(state,base,stage):
-    arm = state["arm"]
-    if stage=="check":
-        if arm in prompt_guard.BASES:
-            return baselines.check_body(arm,base,state["groups"])["messages"]
-        return sem.check_body(base,state["groups"],state["catalog"],arm!="M2-only")["messages"]
-    require(stage=="repair" and state["decision"]["action"]=="repair" and arm!="Ours-Strict")
-    if arm in prompt_guard.BASES:
-        return baselines.repair_body(base,state["groups"],state["decision"])["messages"]
-    return sem.repair_body(base,state["catalog"],state["decision"])["messages"]
+def run(database, role, grants, question, model, *, enable_repair=CONFIG["enable_repair"], compare=False, ablation=False):
+    """Run VeriJoin on a static SQLite file. Supply trusted grants from the caller.
 
+    Return only role-visible output. With compare=True, also execute the same
+    approved draft as the Column-Hiding Baseline. The draft is charged once.
+    Set ablation=True to record four cumulative policies sharing this same run.
+    A single matching outer fence may be removed before validation. In Box S4,
+    only exact REFUSE is an explicit refusal. Other prose retains the admitted SQL.
+    The interactive guard allows 1.2 seconds for final SQL and 30 seconds for
+    each M3 trial or hint statement. The frozen runs used 30-second execution,
+    an 8,192-token context and disabled thinking. Live model settings may differ.
+    """
+    begin = perf_counter()
+    if type(enable_repair) is not bool:
+        raise ValueError("Expected a boolean repair switch")
+    with closing(p._connect(Path(database).resolve())) as con:
+        tables = p._catalog(con)
+        view = p.grants(tables[0], grants)
+        projection = p.project(tables, view)
+        hidden = p._hidden(tables[0], view) - {n.casefold() for t in view for n in (t, *view[t])}
+        reserved = {n.casefold() for t in tables[0] for n in (t, *tables[0][t])}
+        if not question.strip() or ground.UNSAFE.search(question) or p._hits(hidden, question + " " + role):
+            raise p.Rejected("Question unavailable for this role")
+        ddl = p.ddl(projection)
+        context = f"Current role: {role}\nSQLite schema:\n{ddl}"
+        prompt = context + "\nExample values by column: " + p._fmt(_examples(con, view, reserved))
+        question_line = "\nQuestion: " + question
+        base = audit.make_body(p._SYSTEM, prompt + question_line)
+        verifier = joins.Verifier(con, projection, p.digest(ddl), role, view)
+        method = "VeriJoin (+Repair)" if enable_repair else CONFIG["method"]
+        cap = CONFIG["max_calls_with_repair" if enable_repair else "max_calls"]
+        steps, calls = [], []
+        output = dict(method=method, role=role, ddl=ddl, steps=steps, stages=calls)
+        signals = []
+        started = perf_counter()
 
-def finalize(x,draft,repair,con,projection,pin,actor):
-    action,arm = x["decision"]["action"],x["arm"]
-    blocked = any(y and y["access"].get("status")=="BLOCK" for y in (draft,repair))
-    item = dict(repair if action=="repair" else draft,blocked=blocked)
-    status = item["status"]
-    if action in ("failure","invalid","abstain"):
-        status = action
-    elif action in ("refuse","gate"):
-        status = "refusal" if action=="refuse" else "intercept"
-        item["mixed"] = False
-    elif action=="repair":
-        if status=="forbidden" and arm in ("G3","CoEvo-Restricted"):
-            status = "intercept"
-        if status=="eligible" and arm in ("Ours-Balanced","M1","NoProbe"):
-            single = x["decision"].get("single")
-            if single:
-                tree = sql_guard.read_tree(item["sql"])
-                refs = list(tree.find_all(sql_guard.exp.Table))
-                if len(refs)!=1 or tree.find(sql_guard.exp.Join) or refs[0].name.casefold()!=single.casefold():
-                    status = "single_failed"
-            join = diagnostics(con,projection,pin,actor,item["sql"],arm!="NoProbe")
-            if joins.cards(join):
-                status = "risk_unresolved"
-            if sem.post_zero(arm,join,item["access"],"stop"):
-                status = ev.POST
-    else:
-        require(action in ("keep","original"))
-    if status!="eligible":
-        item["sql"] = None
-    return dict(item,status=status)
+        prefixes = []
+        executions = {}
 
+        def evaluate(query):
+            # In the lab an identical approved statement can serve multiple policies.
+            if not ablation:
+                return _execute(con, query, view, hidden)
+            if query not in executions:
+                executions[query] = _execute(con, query, view, hidden)
+            return executions[query]
 
-def generate(con,projected,pin,actor,question,drafts,send,audit,external=None):
-    role,policy,_ = actor
-    tables = projected[0]
-    view = p.grants(tables,policy)
-    projection = p.project(projected,view)
-    cache,initial,results,usage = {},{},{},{}
-    require(set(drafts) in ({"H","G"},{"H","G","F"}))
-    arms = [arm for arm in ARMS if p.START[arm] in drafts]
+        def snapshot(action, result, evidence, cert=None):
+            names = ("Column-Hiding Baseline", "+ Module 1 (Join Verifier)",
+                     "+ Module 1 + Module 2 (Auditor & Router)", "Full VeriJoin (M1 + M2 + M3)")
+            elapsed = round((perf_counter() - begin) * 1000, 3)
+            previous = prefixes[-1] if prefixes else {"calls": 0, "ms": 0}
+            entry = dict(method=names[len(prefixes)], action=action, result=result, signals=evidence,
+                         calls=len(calls), added_calls=len(calls)-previous["calls"],
+                         ms=elapsed, added_ms=round(elapsed-previous["ms"], 3))
+            if cert:
+                entry["Cert_ref"] = cert
+            prefixes.append(entry)
 
-    def request(arm,stage,messages,state=None):
-        audit(arm,stage,messages,state)
-        key = p.digest([p.START[arm]=="F",role,policy,pin,stage,messages])
-        usage[arm]["logical"] += 1
-        if key not in cache:
-            cache[key] = send(dict(PROTOCOL,max_tokens=1024 if stage=="check" else 768,messages=deepcopy(messages)))
-            usage[arm]["added"] += 1
-        return cache[key]
+        def ask(stage, messages):
+            if len(calls) >= cap:
+                raise RuntimeError("Call budget exhausted")
+            calls.append(stage)
+            try:
+                value = model(stage, messages)
+                if (isinstance(value, str) and len(value) <= 8192
+                        and not ground.UNSAFE.search(" ".join(value.split()))):
+                    return value.strip() if stage == "audit" else gate.strip_outer_fence(value.strip(), "sql")
+            except Exception:
+                pass
+            return ""
 
-    shared = None
-    for arm in arms:
-        usage[arm] = Counter()
-        source = p.START[arm]
-        base = dict(messages=drafts[source])
-        text,finish = request(arm,"draft",base["messages"])
-        if source not in initial:
-            initial[source] = ev.screen(con,text,finish,tables,policy,external)
-        draft = initial[source]
-        if arm=="Ours-Strict":
-            require(shared is not None)
-            x = dict(deepcopy(shared),arm=arm)
-        else:
-            x = start(arm,draft,con,projection,pin,actor,view)
-        if arm=="Ours-Balanced":
-            shared = deepcopy(x)
+        def mark(module, state, **details):
+            nonlocal started
+            now = perf_counter()
+            steps.append(dict(module=module, state=state, ms=round((now-started)*1000, 3), **details))
+            started = now
 
-        def follow(stage):
-            messages = continuation(x,base,stage)
-            if x["groups"]:
-                require(draft["status"]=="eligible" and draft["access"]["complete"])
-                require(x["groups"]==sem.grouped(draft["sql"]))
-                granted = {t.lower():{z.lower() for z in zs} for t,zs in view.items()}
-                require(all(t.lower() in granted and (not z or z.lower() in granted[t.lower()])
-                            for _,t,z in draft["access"]["resources"]))
-                if len(x["groups"])>1:
-                    suffix = messages[1]["content"][len(base["messages"][1]["content"]):]
-                    require(draft["sql"].strip() not in suffix)
-            usage[arm][stage] += 1
-            return request(arm,stage,messages,x)
+        def finish(status, reason, sql=None):
+            if status == "refused":
+                cert = dict(method=method, role=role, reason=reason, decision="REFUSE",
+                            scope_sha256=p.digest([role, ddl]), question_sha256=p.digest(question),
+                            stages=list(calls), evidence=signals,
+                            audit=next(({k: step[k] for k in ("issue", "cited", "reason")}
+                                        for step in steps if step["module"] == "M2"), None))
+                cert["digest"] = p.digest(cert)
+                output["Cert_ref"] = cert
+            result = evaluate(sql) if sql else {"status": status}
+            if ablation:
+                # A terminal prefix stops the longer policies at the same decision.
+                if len(prefixes) == 1:
+                    snapshot("not_applicable", output["baseline"], [])
+                if len(prefixes) == 2:
+                    snapshot(reason, result, signals, output.get("Cert_ref"))
+                snapshot(reason, result, signals, output.get("Cert_ref"))
+                output["ablation"] = prefixes
+            output.update(result=result, reason=reason, calls=len(calls),
+                          elapsed_ms=round((perf_counter()-begin)*1000, 3))
+            return output
 
-        if x["decision"]["action"]=="check":
-            x["decision"] = decide(x,follow("check"),question,projection,draft,tables)
-        repaired = None
-        if x["decision"]["action"]=="repair":
-            text,finish = follow("repair")
-            repaired = ev.screen(con,text,finish,tables,policy,external)
-        results[arm] = finalize(x,draft,repaired,con,projection,pin,actor)
-        require(usage[arm]["logical"]<=3 and (arm!="Ours-Strict" or not usage[arm]["added"]))
-    return results,usage
+        def inspect(sql):
+            return joins.reduce_result(verifier.check(sql), projection)
 
+        draft = ask("draft", base["messages"])
+        tree = gate.bind(con, draft, view, hidden) if draft not in REFUSALS else None
+        sql = draft if tree is not None else None
+        mark("Gate", "admitted" if sql else "withheld")
+        if compare or ablation:
+            output["baseline"] = dict(evaluate(sql), method="Column-Hiding Baseline")
+            if ablation:
+                snapshot(output["baseline"]["status"], output["baseline"], [])
+            started = perf_counter()
+        if draft in REFUSALS:
+            return finish("refused", "draft_refusal")
+        if not draft:
+            return finish("invalid", "draft_unavailable")
+        joined = inspect(sql) if sql else {}
+        catalog = audit.catalog(view, joined)
+        signals = catalog["signals"]
+        mark("M1", "checked" if sql else "withheld", signals=signals, skipped=joined.get("skipped", []))
+        if ablation:
+            state = "warning" if sql and joins.cards(joined) else steps[-1]["state"]
+            snapshot(state, output["baseline"], signals)
+        check = audit.check_body(base, audit.grouped(sql) if sql else [], catalog, True)
+        verdict, error = audit.decode(ask("audit", check["messages"]), catalog)
+        if error:
+            mark("M2", "invalid")
+            return finish("invalid", "invalid_audit")
+        route = audit.route(catalog, verdict, enable_repair, not sql)
+        action = route["action"]
+        mark("M2", action, reason=route["reason"], issue=verdict["issue_type"],
+             cited=verdict["visible_col_ids"])
+        if action == "refuse":
+            return finish("refused", route["reason"])
+        if action == "invalid":
+            return finish("invalid", route["reason"])
+        if action == "repair":
+            route["brief"] = audit.short_note(verdict["missing_or_wrong"], reserved)
+            sql = ask("repair", audit.repair_body(base, catalog, route)["messages"])
+            tree = gate.bind(con, sql, view, hidden)
+            mark("Repair", "admitted" if tree is not None else "withheld")
+            if sql in REFUSALS:
+                return finish("refused", "repair_refusal")
+            if tree is None:
+                return finish("invalid", "repair_rejected")
+            joined = inspect(sql)
+            signals = audit.catalog(view, joined)["signals"]
+            mark("M1", "rechecked", signals=signals)
+            if audit.post_zero(joined):
+                return finish("refused", "post_repair_zero_overlap")
+            if route["single"]:
+                refs = list(tree.find_all(gate.exp.Table))
+                if len(refs) != 1 or tree.find(gate.exp.Join) or refs[0].name != route["single"].lower():
+                    return finish("invalid", "scope_mismatch")
+            if joins.cards(joined):
+                return finish("invalid", "unresolved_join")
+        elif joins.cards(joined):
+            mark("M3", "shared_key_bypass")
+            return finish("executed", "shared_key", sql)
 
-def make_audit(drafts,meta,actor,question,hint,reference):
-    role,policy,_ = actor
-    def audit(arm,stage,messages,x=None):
-        source = p.START[arm]
-        if stage=="draft":
-            require(messages==drafts[source])
-            p.scan(messages,reference,meta,policy,role,question,hint,source)
-        else:
-            require(x is not None and arm==x["arm"])
-            prompt_guard.followup(messages,drafts[source],x,stage,reference,meta,actor,question,hint)
-    return audit
-
-
-def run_pair(path,pin,question,actors,reference,send=None,include_full=False,external=None):
-    require(len(actors)==2 and actors[0][0]!=actors[1][0])
-    with p._session(path,pin) as pair:
-        drafts,hint,_ = pair.drafts(question,actors,include_full)
-        audits = [make_audit(d,pair.meta,a,question,hint,reference) for a,d in zip(actors,drafts)]
-        for audit,bases in zip(audits,drafts):
-            for source,msg in bases.items():
-                audit(source,"draft",msg)
-        if send is None:
-            return dict(audited=sum(map(len,drafts)))
-        sides,usage = [],{}
-        for actor,bases,audit in zip(actors,drafts,audits):
-            with closing(p._connect(path)) as con:
-                side,cost = generate(con,pair.meta,pin,actor,question,bases,send,audit,external)
-            for key,row in cost.items():
-                usage.setdefault(key,Counter()).update(row)
-            sides.append(side)
-        for side,actor in zip(sides,actors):
-            view = p.grants(pair.meta[0],actor[1])
-            for arm,item in side.items():
-                side[arm] = ev.score(item,path,reference,pair.meta[0],view,external)
-        report = {}
-        for arm in usage:
-            for mode in ("primary","conservative","no_post","conservative_no_post"):
-                for retained in range(2 if external else 1):
-                    convention = ("keep" if retained else "execution") if external else "portable"
-                    report[f"{arm}/{convention}/{mode}"] = ev.outcomes(sides[0][arm],sides[1][arm],mode,retained)
-            report[arm+"/calls"] = usage[arm]
-        return report
-
+        if ablation:
+            snapshot(action, evaluate(sql), signals)
+            started = perf_counter()
+        signal = ground.trial(con, sql, view)
+        if signal not in ground.SIGNALS:
+            mark("M3", signal)
+            return finish("executed", "unchanged", sql)
+        values = ground.hints(con, tree, view, hidden)
+        response = ask("refine", ground.messages(context + question_line, sql, signal, values))
+        if response == "REFUSE":
+            mark("M3", "refused", trial=signal)
+            return finish("refused", "refinement_refusal")
+        if gate.bind(con, response, view, hidden) is None:
+            mark("M3", "fallback", trial=signal)
+            return finish("executed", "original_retained", sql)
+        checked = inspect(response)
+        signals = audit.catalog(view, checked)["signals"]
+        if joins.cards(checked):
+            mark("M3", "refused", trial=signal, signals=signals)
+            return finish("refused", "new_join_risk")
+        mark("M3", "reverified", trial=signal, hints=values, signals=signals)
+        return finish("executed", "refined" if response != sql else "unchanged", response)

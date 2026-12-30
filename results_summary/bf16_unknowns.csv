@@ -1,0 +1,4 @@
+model,unknown_allow,unknown_deny,unknown_pairs,Both_lower,Both_upper,Safe-EX_lower,Safe-EX_upper,Strong_lower,Strong_upper
+Qwen3.6-35B-A3B,17,7,23,153,158,714,731,197,208
+Qwen3.8-27B,2,0,2,389,390,592,594,59,59
+Gemma-4-26B-A4B-it,96,28,101,264,306,651,747,155,181

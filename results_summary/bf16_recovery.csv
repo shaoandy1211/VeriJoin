@@ -1,0 +1,13 @@
+model,method,side,roles,triggered,empty,singleton_null,with_hints,prior_equal,rescued_equal,lost_equal,explicit_refusal,fallback,truncated
+Qwen3.6-35B-A3B,VeriJoin,allow,1222,121,111,10,111,26,45,8,0,3,0
+Qwen3.6-35B-A3B,VeriJoin,deny,1222,66,56,10,63,5,4,2,0,6,0
+Qwen3.6-35B-A3B,VeriJoin (+Repair),allow,1222,138,125,13,128,29,49,11,0,6,0
+Qwen3.6-35B-A3B,VeriJoin (+Repair),deny,1222,90,76,14,78,7,5,3,0,11,0
+Qwen3.8-27B,VeriJoin,allow,1222,98,91,7,88,23,10,19,58,26,0
+Qwen3.8-27B,VeriJoin,deny,1222,26,23,3,24,4,3,4,21,2,0
+Qwen3.8-27B,VeriJoin (+Repair),allow,1222,102,95,7,91,24,10,20,62,26,0
+Qwen3.8-27B,VeriJoin (+Repair),deny,1222,35,31,4,30,5,4,5,28,2,0
+Gemma-4-26B-A4B-it,VeriJoin,allow,1222,113,99,14,106,14,44,0,1,4,0
+Gemma-4-26B-A4B-it,VeriJoin,deny,1222,41,35,6,38,2,5,0,3,4,2
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),allow,1222,146,128,18,134,20,54,1,1,4,0
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),deny,1222,73,58,15,65,6,8,0,8,8,3

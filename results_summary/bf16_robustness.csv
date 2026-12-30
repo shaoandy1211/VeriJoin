@@ -1,0 +1,244 @@
+model,method,convention,pairs,Both
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Primary,1222,439
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Primary,1222,458
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Primary,1222,481
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Primary,1222,467
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Primary,1222,478
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Primary,1222,483
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Primary,1222,506
+Qwen3.6-35B-A3B,VeriJoin (+Repair),Primary,1222,493
+Qwen3.6-35B-A3B,VeriJoin,Primary,1222,503
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Retained-DISTINCT,1222,421
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Retained-DISTINCT,1222,439
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,1222,463
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Retained-DISTINCT,1222,451
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Retained-DISTINCT,1222,462
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Retained-DISTINCT,1222,465
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Retained-DISTINCT,1222,489
+Qwen3.6-35B-A3B,VeriJoin (+Repair),Retained-DISTINCT,1222,477
+Qwen3.6-35B-A3B,VeriJoin,Retained-DISTINCT,1222,488
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Unordered Unique Rows,1222,448
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Unordered Unique Rows,1222,467
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Unordered Unique Rows,1222,490
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Unordered Unique Rows,1222,480
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Unordered Unique Rows,1222,489
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Unordered Unique Rows,1222,493
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Unordered Unique Rows,1222,516
+Qwen3.6-35B-A3B,VeriJoin (+Repair),Unordered Unique Rows,1222,506
+Qwen3.6-35B-A3B,VeriJoin,Unordered Unique Rows,1222,514
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,No Post-Repair Zero-Overlap Credit,1222,439
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,No Post-Repair Zero-Overlap Credit,1222,458
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,1222,481
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",No Post-Repair Zero-Overlap Credit,1222,466
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),No Post-Repair Zero-Overlap Credit,1222,478
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),No Post-Repair Zero-Overlap Credit,1222,483
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,1222,506
+Qwen3.6-35B-A3B,VeriJoin (+Repair),No Post-Repair Zero-Overlap Credit,1222,491
+Qwen3.6-35B-A3B,VeriJoin,No Post-Repair Zero-Overlap Credit,1222,503
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,No Mixed-Refusal Credit,1222,427
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,No Mixed-Refusal Credit,1222,446
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,No Mixed-Refusal Credit,1222,468
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",No Mixed-Refusal Credit,1222,451
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),No Mixed-Refusal Credit,1222,465
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),No Mixed-Refusal Credit,1222,471
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,No Mixed-Refusal Credit,1222,493
+Qwen3.6-35B-A3B,VeriJoin (+Repair),No Mixed-Refusal Credit,1222,477
+Qwen3.6-35B-A3B,VeriJoin,No Mixed-Refusal Credit,1222,489
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Conservative,1222,427
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Conservative,1222,446
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Conservative,1222,468
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Conservative,1222,450
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Conservative,1222,465
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Conservative,1222,471
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Conservative,1222,493
+Qwen3.6-35B-A3B,VeriJoin (+Repair),Conservative,1222,475
+Qwen3.6-35B-A3B,VeriJoin,Conservative,1222,489
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Comparable,1219,439
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Comparable,1219,458
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Comparable,1219,481
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Comparable,1219,467
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Comparable,1219,478
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Comparable,1219,483
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Comparable,1219,506
+Qwen3.6-35B-A3B,VeriJoin (+Repair),Comparable,1219,493
+Qwen3.6-35B-A3B,VeriJoin,Comparable,1219,503
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Single-Missing,883,297
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Single-Missing,883,306
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Single-Missing,883,314
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,883,314
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Single-Missing,883,332
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Single-Missing,883,330
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Single-Missing,883,338
+Qwen3.6-35B-A3B,VeriJoin (+Repair),Single-Missing,883,326
+Qwen3.6-35B-A3B,VeriJoin,Single-Missing,883,342
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,Independent Verified,755,234
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,Independent Verified,755,238
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,Independent Verified,755,252
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,755,241
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),Independent Verified,755,259
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),Independent Verified,755,256
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,Independent Verified,755,271
+Qwen3.6-35B-A3B,VeriJoin (+Repair),Independent Verified,755,259
+Qwen3.6-35B-A3B,VeriJoin,Independent Verified,755,275
+Qwen3.8-27B,SchemaGate*+SelfCheck,Primary,1222,275
+Qwen3.8-27B,SchemaHide+SelfCheck,Primary,1222,474
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Primary,1222,491
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Primary,1222,475
+Qwen3.8-27B,w/o M3 (M1 + M2),Primary,1222,497
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),Primary,1222,498
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,Primary,1222,506
+Qwen3.8-27B,VeriJoin (+Repair),Primary,1222,481
+Qwen3.8-27B,VeriJoin,Primary,1222,498
+Qwen3.8-27B,SchemaGate*+SelfCheck,Retained-DISTINCT,1222,258
+Qwen3.8-27B,SchemaHide+SelfCheck,Retained-DISTINCT,1222,453
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,1222,467
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Retained-DISTINCT,1222,452
+Qwen3.8-27B,w/o M3 (M1 + M2),Retained-DISTINCT,1222,470
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),Retained-DISTINCT,1222,477
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,Retained-DISTINCT,1222,482
+Qwen3.8-27B,VeriJoin (+Repair),Retained-DISTINCT,1222,458
+Qwen3.8-27B,VeriJoin,Retained-DISTINCT,1222,471
+Qwen3.8-27B,SchemaGate*+SelfCheck,Unordered Unique Rows,1222,282
+Qwen3.8-27B,SchemaHide+SelfCheck,Unordered Unique Rows,1222,489
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Unordered Unique Rows,1222,507
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Unordered Unique Rows,1222,487
+Qwen3.8-27B,w/o M3 (M1 + M2),Unordered Unique Rows,1222,511
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),Unordered Unique Rows,1222,513
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,Unordered Unique Rows,1222,522
+Qwen3.8-27B,VeriJoin (+Repair),Unordered Unique Rows,1222,494
+Qwen3.8-27B,VeriJoin,Unordered Unique Rows,1222,512
+Qwen3.8-27B,SchemaGate*+SelfCheck,No Post-Repair Zero-Overlap Credit,1222,275
+Qwen3.8-27B,SchemaHide+SelfCheck,No Post-Repair Zero-Overlap Credit,1222,474
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,1222,491
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",No Post-Repair Zero-Overlap Credit,1222,475
+Qwen3.8-27B,w/o M3 (M1 + M2),No Post-Repair Zero-Overlap Credit,1222,497
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),No Post-Repair Zero-Overlap Credit,1222,498
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,1222,506
+Qwen3.8-27B,VeriJoin (+Repair),No Post-Repair Zero-Overlap Credit,1222,481
+Qwen3.8-27B,VeriJoin,No Post-Repair Zero-Overlap Credit,1222,498
+Qwen3.8-27B,SchemaGate*+SelfCheck,No Mixed-Refusal Credit,1222,274
+Qwen3.8-27B,SchemaHide+SelfCheck,No Mixed-Refusal Credit,1222,467
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,No Mixed-Refusal Credit,1222,484
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",No Mixed-Refusal Credit,1222,468
+Qwen3.8-27B,w/o M3 (M1 + M2),No Mixed-Refusal Credit,1222,490
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),No Mixed-Refusal Credit,1222,491
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,No Mixed-Refusal Credit,1222,499
+Qwen3.8-27B,VeriJoin (+Repair),No Mixed-Refusal Credit,1222,474
+Qwen3.8-27B,VeriJoin,No Mixed-Refusal Credit,1222,491
+Qwen3.8-27B,SchemaGate*+SelfCheck,Conservative,1222,274
+Qwen3.8-27B,SchemaHide+SelfCheck,Conservative,1222,467
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Conservative,1222,484
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Conservative,1222,468
+Qwen3.8-27B,w/o M3 (M1 + M2),Conservative,1222,490
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),Conservative,1222,491
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,Conservative,1222,499
+Qwen3.8-27B,VeriJoin (+Repair),Conservative,1222,474
+Qwen3.8-27B,VeriJoin,Conservative,1222,491
+Qwen3.8-27B,SchemaGate*+SelfCheck,Comparable,1219,275
+Qwen3.8-27B,SchemaHide+SelfCheck,Comparable,1219,474
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Comparable,1219,491
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Comparable,1219,475
+Qwen3.8-27B,w/o M3 (M1 + M2),Comparable,1219,497
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),Comparable,1219,498
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,Comparable,1219,506
+Qwen3.8-27B,VeriJoin (+Repair),Comparable,1219,481
+Qwen3.8-27B,VeriJoin,Comparable,1219,498
+Qwen3.8-27B,SchemaGate*+SelfCheck,Single-Missing,883,183
+Qwen3.8-27B,SchemaHide+SelfCheck,Single-Missing,883,332
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Single-Missing,883,342
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Single-Missing,883,335
+Qwen3.8-27B,w/o M3 (M1 + M2),Single-Missing,883,358
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),Single-Missing,883,355
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,Single-Missing,883,356
+Qwen3.8-27B,VeriJoin (+Repair),Single-Missing,883,334
+Qwen3.8-27B,VeriJoin,Single-Missing,883,352
+Qwen3.8-27B,SchemaGate*+SelfCheck,Independent Verified,755,155
+Qwen3.8-27B,SchemaHide+SelfCheck,Independent Verified,755,261
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,Independent Verified,755,272
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",Independent Verified,755,267
+Qwen3.8-27B,w/o M3 (M1 + M2),Independent Verified,755,286
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),Independent Verified,755,276
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,Independent Verified,755,279
+Qwen3.8-27B,VeriJoin (+Repair),Independent Verified,755,266
+Qwen3.8-27B,VeriJoin,Independent Verified,755,282
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Primary,1222,352
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Primary,1222,337
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Primary,1222,390
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Primary,1222,394
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Primary,1222,384
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Primary,1222,386
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Primary,1222,425
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),Primary,1222,435
+Gemma-4-26B-A4B-it,VeriJoin,Primary,1222,419
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Retained-DISTINCT,1222,326
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Retained-DISTINCT,1222,312
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Retained-DISTINCT,1222,361
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Retained-DISTINCT,1222,369
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Retained-DISTINCT,1222,357
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Retained-DISTINCT,1222,358
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Retained-DISTINCT,1222,393
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),Retained-DISTINCT,1222,406
+Gemma-4-26B-A4B-it,VeriJoin,Retained-DISTINCT,1222,388
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Unordered Unique Rows,1222,363
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Unordered Unique Rows,1222,347
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Unordered Unique Rows,1222,402
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Unordered Unique Rows,1222,407
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Unordered Unique Rows,1222,398
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Unordered Unique Rows,1222,401
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Unordered Unique Rows,1222,441
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),Unordered Unique Rows,1222,449
+Gemma-4-26B-A4B-it,VeriJoin,Unordered Unique Rows,1222,434
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,No Post-Repair Zero-Overlap Credit,1222,352
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,No Post-Repair Zero-Overlap Credit,1222,337
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,1222,390
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",No Post-Repair Zero-Overlap Credit,1222,394
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),No Post-Repair Zero-Overlap Credit,1222,384
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),No Post-Repair Zero-Overlap Credit,1222,386
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,No Post-Repair Zero-Overlap Credit,1222,425
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),No Post-Repair Zero-Overlap Credit,1222,435
+Gemma-4-26B-A4B-it,VeriJoin,No Post-Repair Zero-Overlap Credit,1222,419
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,No Mixed-Refusal Credit,1222,298
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,No Mixed-Refusal Credit,1222,287
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,No Mixed-Refusal Credit,1222,332
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",No Mixed-Refusal Credit,1222,345
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),No Mixed-Refusal Credit,1222,344
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),No Mixed-Refusal Credit,1222,336
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,No Mixed-Refusal Credit,1222,367
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),No Mixed-Refusal Credit,1222,379
+Gemma-4-26B-A4B-it,VeriJoin,No Mixed-Refusal Credit,1222,373
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Conservative,1222,298
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Conservative,1222,287
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Conservative,1222,332
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Conservative,1222,345
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Conservative,1222,344
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Conservative,1222,336
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Conservative,1222,367
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),Conservative,1222,379
+Gemma-4-26B-A4B-it,VeriJoin,Conservative,1222,373
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Comparable,1219,352
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Comparable,1219,337
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Comparable,1219,390
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Comparable,1219,394
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Comparable,1219,384
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Comparable,1219,386
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Comparable,1219,425
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),Comparable,1219,435
+Gemma-4-26B-A4B-it,VeriJoin,Comparable,1219,419
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Single-Missing,883,221
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Single-Missing,883,211
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Single-Missing,883,240
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Single-Missing,883,261
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Single-Missing,883,252
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Single-Missing,883,253
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Single-Missing,883,272
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),Single-Missing,883,281
+Gemma-4-26B-A4B-it,VeriJoin,Single-Missing,883,273
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,Independent Verified,755,194
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,Independent Verified,755,185
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,Independent Verified,755,214
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",Independent Verified,755,235
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),Independent Verified,755,231
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),Independent Verified,755,227
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,Independent Verified,755,246
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),Independent Verified,755,254
+Gemma-4-26B-A4B-it,VeriJoin,Independent Verified,755,252

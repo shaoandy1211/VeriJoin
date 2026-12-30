@@ -1,0 +1,7 @@
+{
+  "method": "VeriJoin",
+  "enable_repair": false,
+  "max_calls": 3,
+  "max_calls_with_repair": 4,
+  "seed": 20261215
+}

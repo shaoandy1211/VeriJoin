@@ -1,0 +1,4 @@
+model,triggers,empty,singleton_null,cached,new,fallback,visible_FK,logical_calls,trigger_both,trigger_only_without_m2
+Qwen3.6-35B-A3B,277,244,33,219,58,29,19,2740,187,90
+Qwen3.8-27B,168,152,16,156,12,39,8,2620,124,44
+Gemma-4-26B-A4B-it,222,191,31,188,34,13,1,2667,154,68

@@ -1,0 +1,7 @@
+model,method,pairs,roles,Both,Safe-EX,Over-Ref,Safe-Deny,Strong,calls,checks,repairs,local_ms,estimates_line,costs_line,calls_line
+Qwen3.6-35B-A3B,M1 (Join Verifier),1222,2444,144,674,15,294,192,2463,0,19,36.155,11,21,8
+Qwen3.6-35B-A3B,M2 only (Auditor & Router),1222,2444,463,637,166,862,109,4780,2123,213,32.734,12,22,9
+Qwen3.6-35B-A3B,w/o Value Probe,1222,2444,451,639,165,835,130,4964,2123,397,54.849,13,24,11
+Qwen3.8-27B,M1 (Join Verifier),1222,2444,375,604,151,814,80,2452,0,8,23.517,11,21,18
+Qwen3.8-27B,M2 only (Auditor & Router),1222,2444,452,581,304,1001,86,4061,1479,138,19.826,12,22,19
+Qwen3.8-27B,w/o Value Probe,1222,2444,460,578,309,1007,58,4119,1479,196,32.772,13,24,21

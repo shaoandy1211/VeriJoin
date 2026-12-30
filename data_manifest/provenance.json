@@ -1,0 +1,101 @@
+{
+  "scope": "Aggregate-only verification. No benchmark rows, prompts, model artifacts or execution traces. Digests identify upstream inputs checked at export. Offline checks cover the distributed extracts only.",
+  "sources": {
+    "v2_exec_ground_supp": {
+      "manifest_sha256": "d8e52c7d0b6e57687436716975a67669ef6f41bd4ed0b0055acaf0dbffa86996",
+      "files": {
+        "estimates_phase10.csv": "92b6422815b02e194cb302199cf48f0deae2dae0f41bf60738bc56cf6745dfe8",
+        "per_db_phase10.csv": "d634c0c350366e4dbb81bdac7c8f3be05bd660a48fc97a18e2d903256665fa7a",
+        "subgroups_phase10.csv": "966f1ffa8bd2f61af3283d812edcd7a71b9dece4ff505359e9475ce0057087bd",
+        "table_iii_phase10.csv": "65db47c952a06c9673d48276b8fbd299e2bc19abfdc1ee42914cf6d8e10c554c",
+        "trigger_accounting_phase10.csv": "f3d65393e0498307d37fccf1e1b2ce3c69ae1d9771dd1b50a0179dddaa4ba9e2",
+        "verification.json": "c54db376ba8ca10a5e37b61a1f9f147b193d9ac4b5f0a436b382185d5b617fa0"
+      }
+    },
+    "v3_gemma4_bf16_supp": {
+      "manifest_sha256": "5a4d058dd4bd6421d773d47cf6956155a637ffe8df25b4a82e8852f957d775b4",
+      "files": {
+        "estimates_phase11.csv": "2ea5be4411c8f20ee63ba296e8ff8579e8e8353025cecab19ade1eb39a9557ee",
+        "per_db_phase11.csv": "42ec54215e5c75f15fe4e7d218db90f86efc822360dd1e72d59b59303b7193d4",
+        "subgroups_phase11.csv": "fa1b4cff3b85873447d51110318ff67fc79191b2ffea3b4720bea2677d7f52ad",
+        "table_iii_phase11.csv": "d3ab62018a16a3f8844ce3a1e0c891efabb469b2e72d7cfd6596e5b0fd93a7b5",
+        "trigger_accounting_phase11.csv": "93234de12df5f537380697adbd45e8938ccbbda9fc3ed96f8b566d6c275c6612",
+        "module1_precision_phase11.csv": "63e39d052724e983a56db67aba44f02e3a620cc4743580e41846525083c82f05"
+      }
+    },
+    "v4_m1m3_ablation_supp": {
+      "manifest_sha256": "ac4b842a39c15797bba4e2b4a7addb2258f451686c7af55c3b393feea9945b09",
+      "files": {
+        "estimates_m1m3.csv": "949257ef33c07f475a43b82e00c1512d75eb925eb4323d86e4a327ec47c4ac24",
+        "per_db_m1m3.csv": "ca27ad96c97b00e5041a1d10da5693b62d4e3e6ddbb501ed03bd90156b6d0f4b",
+        "trigger_accounting_m1m3.csv": "8a9337434c82a2a0c3bf6be9b9866baa7c948630441db1e554d944f187e23439",
+        "uncertainty_m1m3.csv": "444a1744a0d5aaf1cb69c4f741cbd01e3761675456ba3dbd0f206fe16c7132fc",
+        "provenance.json": "2524d44cda39395364b6f8c2250d62c47fcc7988ddeb8415a0c319271e208e1e"
+      }
+    },
+    "v1_v11_supp": {
+      "manifest_sha256": "39ff5c9bebe2af69cba8675a035b6ff75fab969849c44cf8c41fa5318af0db27",
+      "files": {
+        "MANIFEST.md": "511827be80ecba2c47749cfb36802a499f9c193945609f0384a42d16630c0b90",
+        "METHODS.md": "1a07429907de6d68376be1c6df34239b803dcd7d99e9108e405c3fd83ff9f45e",
+        "tables/calls.csv": "32f3eb62cd806045915fe06f2b94688079e1b289e98994e6ab13260ab201bf75",
+        "tables/precision.csv": "e4f1b090e1faef4d50811642fd4c40a765a9f8b8a2ee2d39117146525922d0f9",
+        "tables/alerts.csv": "d03d68d63f6bafe6eaf55a0f6bc26d00985d9f956a539fd7f4387915bde3eb06",
+        "tables/timing.csv": "905635a16e85fffc8c9ff98201a4b6d031ea07b749d32df8b08095f4e795038b"
+      }
+    },
+    "v1": {
+      "manifest_sha256": "443ac610385b7ce61fc9c6127d837017547d9dc104592d24532913b15681d0fc",
+      "files": {
+        "m2_35b/estimates.csv": "f19c232b3c11bae30d7fe9fa7660e7c78f3a7afbc661c7afcc2ad64614a0f570",
+        "m2_35b/by_database.csv": "2b4977111a98e8f4098c1ba8123a3c0e82f7e6d72f39534b8bf9255e7208806d",
+        "m2_35b/costs.md": "79da5cb1945ba34c8df3c6107068af7a3b56491b0085e38e1f625d955c6d6ed3",
+        "m2_27b/estimates.csv": "9d03233ea7cc3c69233779cf9acb8eee0815039639a1372ed220bf4bbcccf7e4",
+        "m2_27b/by_database.csv": "a230ee63f7d1f77423e79a2bad235a4b01515a531c7271f1694101aacb6d81a0",
+        "m2_27b/costs.md": "94985f6cdfa1ab5d7ae7246e96334ecd90f42d1d39a868ea344c635e12031287"
+      }
+    }
+  },
+  "paper_sha256": {
+    "05_experimental_setup.tex": "9354328ec88aaf5cf317cdaefee2084db6c45ea861391ee2c7a6a4469e1135c9",
+    "06_results.tex": "295e3873c8820fa1c73261b7ed30fbd6e7d3a585a609ae3249bf3fba1d6d186a",
+    "supplementary_material": "b7ce19046a85751771e95f3c0b9987c92963febb2bdaa0ac8a9ee77f3ec98797"
+  },
+  "mapping": {
+    "primary, clusters, robustness, strata, recovery": "estimates, per_db, table_iii, subgroups, trigger_accounting from the first two archives. Preserve separate model families. Each cluster label is local to its archive.",
+    "ablation, paired_changes, reuse, unknowns": "estimates, per_db, trigger_accounting, uncertainty from the third archive. The measured w/o M2 route includes visible foreign-key repairs and no semantic self-check.",
+    "gemma_alerts": "module1_precision, pooled alert type within the Gemma model.",
+    "paper_cells": "Independent numeric transcriptions from typeset source tables. Line numbers refer to experimental setup (main), results (other main tables), or supplementary material (s_ prefix). Percentages use counts, conditional rates use Safe-EX, and role accuracy and mean calls use twice the pair count. Timing is compared as reported.",
+    "qwen_components": "Native BF16 only. Match v1 model folders m2_35b and m2_27b, all pairs, execution, primary in estimates.csv. Local ms is the direct per-role column of costs.md. Logical calls also match v1_v11_supp/tables/calls.csv. Line references are one-based including headers.",
+    "qwen_no_probe_clusters": "Reindexed in archive order from the corresponding v1 by_database.csv rows. Only anonymous counts are retained. Do not join cluster IDs across archives.",
+    "qwen_alerts": "Use v1_v11_supp/tables/precision.csv, alerts.csv (all initial warnings, default no-repair route) and timing.csv (role, triggered or warned). Divide observed role sums by timed counts. The warned roles are the denominator for alert percentages."
+  },
+  "limits": [
+    "Only selected performance, subgroup, sensitivity, alert and recovery tables are checked. No raw inference, timing rerun, bootstrap, significance or model-serving reproduction."
+  ],
+  "files": {
+    "bf16_ablation.csv": "70865fe7423d6a62425db2bc7f616f03070b081ed023230355ca3e561781e9e3",
+    "bf16_clusters.csv": "0a42ff9f1bc623ac4df89b7ade6c9b14100336e9a3093293660e232217d9ed2b",
+    "bf16_paired_changes.csv": "770d2a74f68190caabf4094f8d191e0a5a9e7fbc5a1db88ea21f6f33dfa77cfc",
+    "bf16_primary.csv": "6476d742b0d1a83ac508aff04714057a806020d55d05747c1ba96d6d16b6560b",
+    "bf16_recovery.csv": "f3f060f57a67327e49eeb12c8cfd38d290850d497986567b3182942948d5d574",
+    "bf16_reuse.csv": "4b715bdca50eddde9f16e35a2561a27ab4919aa6f38d996e777c7310ab4d9df0",
+    "bf16_robustness.csv": "a41ec9470035bd6f516cd78281775eb6fd590d532211038291de611ed16d1eda",
+    "bf16_strata.csv": "5eede7ce3247feb1888874356d09ca555c114c4def8808758cc8b857eeb93d38",
+    "bf16_unknowns.csv": "898681eb7e62f6965167cb462672df02a478d87a9d63bbeb27f5053f9800fb06",
+    "fp8_clusters.csv": "8bc5dc207ea91edc52fe5066f84154a5f071eaf7008ea540746294eaae309bd6",
+    "fp8_primary.csv": "1f9504411441dc673d408d6028de3cc362c012b7bfc8b1797f615ba3eb6bbf12",
+    "fp8_recovery.csv": "d2c268987371afff6a86819a39456a88031758e9aec27f8b100058220cba6519",
+    "fp8_robustness.csv": "7e92d53e00d7eeaa4bb06f3bfa625b5a3e809ef3df807eb2330eed35b44bfa6a",
+    "gemma_alerts.csv": "2a758065d9dae6728d5a9956515ec9459337257a2024df369be193f991b57dcc",
+    "paper_cells.csv": "4dc667d2f7fb9b94313553ae7f74270ef556987f6fc475d4f2ec55de65b7b718",
+    "qwen_alerts.csv": "d352ffe697eae49a57c832c465c186d88a66ba25e70aa9f50f87cce0d0afb111",
+    "qwen_components.csv": "ea2860f9ad02ef5d2e03087c251ba7f2082d9342c9451350b3ca1ac3c221b41e",
+    "qwen_no_probe_clusters.csv": "f8736dcad3dbf9ae447584eba01c442c98427b29dc6e351dbe193f69685205b7"
+  },
+  "upstream_checks": [
+    "The primary v2 verification baseline pins and v4 previous-archive pins match the v1 manifest digest.",
+    "The v4 previous-archive pin matches the v1_v11_supp manifest digest. Its own manifest identifies v1. Only de-identified numeric extracts are distributed.",
+    "The main paper results lines 53-54 and supplementary lines 567-568, 570, 586-587 and 589 are checked against upstream evidence, independently of paper cells."
+  ]
+}

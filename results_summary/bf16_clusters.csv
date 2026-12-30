@@ -1,0 +1,976 @@
+model,method,cluster,pairs,roles,Both,Safe-EX,Over-Ref,Safe-Deny,Strong,calls
+Qwen3.6-35B-A3B,SchemaHide,D01,37,74,4,10,1,13,5,74
+Qwen3.6-35B-A3B,SchemaGate*,D01,37,74,4,9,2,17,4,74
+Qwen3.6-35B-A3B,CoEvo-RSI*,D01,37,74,3,5,2,17,2,132
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D01,37,74,7,8,12,29,0,124
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D01,37,74,6,7,14,30,0,135
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D01,37,74,5,8,16,30,2,165
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D01,37,74,3,4,23,34,0,134
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D01,37,74,6,7,14,30,0,135
+Qwen3.6-35B-A3B,VeriJoin,D01,37,74,4,6,23,34,1,142
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D01,37,74,6,10,16,30,3,176
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D01,37,74,8,10,14,30,1,145
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D01,37,74,8,10,14,30,1,145
+Qwen3.6-35B-A3B,SchemaHide,D02,58,116,7,31,0,16,22,116
+Qwen3.6-35B-A3B,SchemaGate*,D02,58,116,7,29,1,22,21,116
+Qwen3.6-35B-A3B,CoEvo-RSI*,D02,58,116,8,24,1,22,15,232
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D02,58,116,13,25,11,38,11,207
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D02,58,116,15,28,9,34,13,217
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D02,58,116,24,28,3,48,4,232
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D02,58,116,20,23,17,49,3,216
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D02,58,116,24,28,10,48,4,217
+Qwen3.6-35B-A3B,VeriJoin,D02,58,116,21,26,17,49,5,221
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D02,58,116,24,31,3,48,7,237
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D02,58,116,16,31,9,34,15,231
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D02,58,116,25,31,10,48,6,222
+Qwen3.6-35B-A3B,SchemaHide,D03,119,238,10,77,0,20,23,238
+Qwen3.6-35B-A3B,SchemaGate*,D03,119,238,40,74,6,62,22,238
+Qwen3.6-35B-A3B,CoEvo-RSI*,D03,119,238,38,65,6,67,10,441
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D03,119,238,56,69,18,93,5,399
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D03,119,238,61,69,19,103,5,456
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D03,119,238,54,73,12,80,7,494
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D03,119,238,62,70,22,104,3,455
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D03,119,238,62,69,19,104,4,456
+Qwen3.6-35B-A3B,VeriJoin,D03,119,238,63,71,22,104,3,466
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D03,119,238,56,74,12,81,6,513
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D03,119,238,62,70,19,103,5,466
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D03,119,238,63,70,19,104,4,465
+Qwen3.6-35B-A3B,SchemaHide,D04,14,28,0,10,0,0,6,28
+Qwen3.6-35B-A3B,SchemaGate*,D04,14,28,4,10,0,5,6,28
+Qwen3.6-35B-A3B,CoEvo-RSI*,D04,14,28,6,10,0,7,3,57
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D04,14,28,6,10,0,8,4,52
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D04,14,28,5,10,0,7,5,57
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D04,14,28,8,10,0,10,2,60
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D04,14,28,8,10,0,11,2,56
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D04,14,28,5,10,0,7,5,57
+Qwen3.6-35B-A3B,VeriJoin,D04,14,28,8,10,0,11,2,56
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D04,14,28,8,10,0,10,2,60
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D04,14,28,5,10,0,7,5,57
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D04,14,28,5,10,0,7,5,57
+Qwen3.6-35B-A3B,SchemaHide,D05,10,20,3,10,0,3,7,20
+Qwen3.6-35B-A3B,SchemaGate*,D05,10,20,4,10,0,4,6,20
+Qwen3.6-35B-A3B,CoEvo-RSI*,D05,10,20,4,8,0,4,4,37
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D05,10,20,6,10,0,6,4,37
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D05,10,20,5,10,0,5,5,37
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D05,10,20,4,10,0,4,6,41
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D05,10,20,7,10,0,7,3,37
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D05,10,20,5,10,0,5,5,37
+Qwen3.6-35B-A3B,VeriJoin,D05,10,20,7,10,0,7,3,37
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D05,10,20,4,10,0,4,6,41
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D05,10,20,5,10,0,5,5,37
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D05,10,20,5,10,0,5,5,37
+Qwen3.6-35B-A3B,SchemaHide,D06,28,56,9,22,0,13,8,56
+Qwen3.6-35B-A3B,SchemaGate*,D06,28,56,17,22,0,23,5,56
+Qwen3.6-35B-A3B,CoEvo-RSI*,D06,28,56,15,18,0,24,3,106
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D06,28,56,22,22,0,28,0,89
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D06,28,56,19,22,0,25,3,100
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D06,28,56,18,22,0,24,3,103
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D06,28,56,20,22,0,26,2,99
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D06,28,56,19,22,0,25,3,100
+Qwen3.6-35B-A3B,VeriJoin,D06,28,56,20,22,0,26,1,100
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D06,28,56,18,22,0,24,2,104
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D06,28,56,19,22,0,25,2,101
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D06,28,56,19,22,0,25,2,101
+Qwen3.6-35B-A3B,SchemaHide,D07,38,76,4,29,0,5,10,76
+Qwen3.6-35B-A3B,SchemaGate*,D07,38,76,21,29,0,24,5,76
+Qwen3.6-35B-A3B,CoEvo-RSI*,D07,38,76,18,22,1,25,4,133
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D07,38,76,25,27,3,33,0,123
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D07,38,76,27,27,2,38,0,147
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D07,38,76,25,29,0,31,4,157
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D07,38,76,26,26,3,36,0,147
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D07,38,76,27,27,2,38,0,147
+Qwen3.6-35B-A3B,VeriJoin,D07,38,76,28,28,3,36,0,149
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D07,38,76,27,31,0,31,4,161
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D07,38,76,29,29,2,38,0,149
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D07,38,76,29,29,2,38,0,149
+Qwen3.6-35B-A3B,SchemaHide,D08,86,172,5,42,0,11,19,172
+Qwen3.6-35B-A3B,SchemaGate*,D08,86,172,12,42,2,32,18,172
+Qwen3.6-35B-A3B,CoEvo-RSI*,D08,86,172,7,26,4,32,10,330
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D08,86,172,17,37,14,41,14,307
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D08,86,172,14,37,14,40,14,330
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D08,86,172,15,41,4,36,15,347
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D08,86,172,19,38,10,44,13,330
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D08,86,172,14,37,14,40,14,330
+Qwen3.6-35B-A3B,VeriJoin,D08,86,172,25,50,10,44,17,367
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D08,86,172,21,53,4,36,19,385
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D08,86,172,19,46,14,40,17,360
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D08,86,172,19,46,14,40,17,360
+Qwen3.6-35B-A3B,SchemaHide,D09,34,68,0,9,2,6,4,68
+Qwen3.6-35B-A3B,SchemaGate*,D09,34,68,5,11,7,19,4,68
+Qwen3.6-35B-A3B,CoEvo-RSI*,D09,34,68,4,8,7,21,3,128
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D09,34,68,5,6,19,29,0,108
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D09,34,68,5,5,16,27,0,127
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D09,34,68,4,7,8,20,2,154
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D09,34,68,3,4,19,28,1,127
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D09,34,68,5,5,17,29,0,127
+Qwen3.6-35B-A3B,VeriJoin,D09,34,68,3,4,19,28,1,130
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D09,34,68,4,7,8,20,2,160
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D09,34,68,5,5,16,27,0,134
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D09,34,68,5,5,17,29,0,133
+Qwen3.6-35B-A3B,SchemaHide,D10,46,92,8,37,0,9,4,92
+Qwen3.6-35B-A3B,SchemaGate*,D10,46,92,17,37,0,19,4,92
+Qwen3.6-35B-A3B,CoEvo-RSI*,D10,46,92,15,30,0,19,5,185
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D10,46,92,20,34,5,25,2,160
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D10,46,92,17,33,6,25,3,176
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D10,46,92,23,37,1,27,1,187
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D10,46,92,25,34,5,33,1,175
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D10,46,92,25,33,6,34,1,176
+Qwen3.6-35B-A3B,VeriJoin,D10,46,92,18,27,5,33,1,193
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D10,46,92,16,29,1,27,1,207
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D10,46,92,12,27,6,25,2,198
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D10,46,92,19,27,6,34,1,193
+Qwen3.6-35B-A3B,SchemaHide,D11,128,256,8,52,3,26,11,256
+Qwen3.6-35B-A3B,SchemaGate*,D11,128,256,37,55,14,85,9,256
+Qwen3.6-35B-A3B,CoEvo-RSI*,D11,128,256,30,44,15,87,8,442
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D11,128,256,34,46,41,99,7,404
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D11,128,256,36,45,41,101,5,482
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D11,128,256,37,49,27,96,7,541
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D11,128,256,29,34,62,105,3,482
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D11,128,256,36,45,42,101,5,482
+Qwen3.6-35B-A3B,VeriJoin,D11,128,256,30,35,62,105,3,505
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D11,128,256,38,50,27,96,7,567
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D11,128,256,37,46,41,101,5,506
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D11,128,256,37,46,42,101,5,506
+Qwen3.6-35B-A3B,SchemaHide,D12,6,12,3,5,0,3,1,12
+Qwen3.6-35B-A3B,SchemaGate*,D12,6,12,4,5,0,4,1,12
+Qwen3.6-35B-A3B,CoEvo-RSI*,D12,6,12,3,4,0,4,1,20
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D12,6,12,4,5,0,4,1,20
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D12,6,12,4,5,0,4,1,21
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D12,6,12,4,5,0,4,0,23
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D12,6,12,5,5,0,6,0,21
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D12,6,12,4,5,0,4,1,21
+Qwen3.6-35B-A3B,VeriJoin,D12,6,12,5,5,0,6,0,21
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D12,6,12,4,5,0,4,0,23
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D12,6,12,4,5,0,4,1,21
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D12,6,12,4,5,0,4,1,21
+Qwen3.6-35B-A3B,SchemaHide,D13,28,56,7,21,0,9,7,56
+Qwen3.6-35B-A3B,SchemaGate*,D13,28,56,13,21,0,15,4,56
+Qwen3.6-35B-A3B,CoEvo-RSI*,D13,28,56,9,15,0,15,3,90
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D13,28,56,14,21,0,16,3,88
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D13,28,56,18,21,0,24,3,103
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D13,28,56,16,21,0,22,5,106
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D13,28,56,17,20,2,24,3,102
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D13,28,56,18,21,0,24,3,103
+Qwen3.6-35B-A3B,VeriJoin,D13,28,56,17,20,2,24,3,104
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D13,28,56,16,21,0,22,5,108
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D13,28,56,18,21,0,24,3,105
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D13,28,56,18,21,0,24,3,105
+Qwen3.6-35B-A3B,SchemaHide,D14,10,20,1,8,0,2,2,20
+Qwen3.6-35B-A3B,SchemaGate*,D14,10,20,5,8,0,7,1,20
+Qwen3.6-35B-A3B,CoEvo-RSI*,D14,10,20,4,6,0,7,0,36
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D14,10,20,8,8,0,10,0,33
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D14,10,20,7,8,0,9,0,39
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D14,10,20,2,7,1,5,2,45
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D14,10,20,7,7,1,10,0,38
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D14,10,20,7,8,0,9,0,39
+Qwen3.6-35B-A3B,VeriJoin,D14,10,20,7,7,1,10,0,41
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D14,10,20,2,7,1,5,2,49
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D14,10,20,7,8,0,9,0,43
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D14,10,20,7,8,0,9,0,43
+Qwen3.6-35B-A3B,SchemaHide,D15,24,48,7,19,0,7,7,48
+Qwen3.6-35B-A3B,SchemaGate*,D15,24,48,9,19,0,10,6,48
+Qwen3.6-35B-A3B,CoEvo-RSI*,D15,24,48,8,17,0,10,3,93
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D15,24,48,16,19,1,17,0,85
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D15,24,48,16,19,1,17,1,89
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D15,24,48,13,18,0,15,2,101
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D15,24,48,11,14,6,17,1,89
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D15,24,48,16,19,1,17,1,89
+Qwen3.6-35B-A3B,VeriJoin,D15,24,48,12,15,6,17,1,92
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D15,24,48,14,19,0,15,2,104
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D15,24,48,17,20,1,17,1,92
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D15,24,48,17,20,1,17,1,92
+Qwen3.6-35B-A3B,SchemaHide,D16,2,4,0,1,0,0,1,4
+Qwen3.6-35B-A3B,SchemaGate*,D16,2,4,0,1,0,1,1,4
+Qwen3.6-35B-A3B,CoEvo-RSI*,D16,2,4,0,1,0,1,1,8
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D16,2,4,1,1,0,2,0,7
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D16,2,4,1,1,0,2,0,8
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D16,2,4,1,1,0,2,0,8
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D16,2,4,1,1,0,2,0,8
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D16,2,4,1,1,0,2,0,8
+Qwen3.6-35B-A3B,VeriJoin,D16,2,4,1,1,0,2,0,8
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D16,2,4,1,1,0,2,0,8
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D16,2,4,1,1,0,2,0,8
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D16,2,4,1,1,0,2,0,8
+Qwen3.6-35B-A3B,SchemaHide,D17,8,16,4,8,0,4,4,16
+Qwen3.6-35B-A3B,SchemaGate*,D17,8,16,5,8,0,5,3,16
+Qwen3.6-35B-A3B,CoEvo-RSI*,D17,8,16,5,7,0,6,0,28
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D17,8,16,8,8,0,8,0,27
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D17,8,16,8,8,0,8,0,28
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D17,8,16,8,8,0,8,0,29
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D17,8,16,8,8,0,8,0,28
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D17,8,16,8,8,0,8,0,28
+Qwen3.6-35B-A3B,VeriJoin,D17,8,16,8,8,0,8,0,28
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D17,8,16,8,8,0,8,0,29
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D17,8,16,8,8,0,8,0,28
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D17,8,16,8,8,0,8,0,28
+Qwen3.6-35B-A3B,SchemaHide,D18,118,236,12,60,1,25,27,236
+Qwen3.6-35B-A3B,SchemaGate*,D18,118,236,29,63,4,54,27,236
+Qwen3.6-35B-A3B,CoEvo-RSI*,D18,118,236,19,45,7,55,13,420
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D18,118,236,43,53,22,90,5,389
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D18,118,236,42,50,30,101,8,446
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D18,118,236,52,61,16,93,8,465
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D18,118,236,54,59,24,102,5,445
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D18,118,236,44,50,30,104,6,446
+Qwen3.6-35B-A3B,VeriJoin,D18,118,236,65,71,24,102,5,466
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D18,118,236,63,74,16,94,7,494
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D18,118,236,51,61,30,101,9,468
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D18,118,236,53,61,30,104,7,467
+Qwen3.6-35B-A3B,SchemaHide,D19,32,64,8,24,0,8,7,64
+Qwen3.6-35B-A3B,SchemaGate*,D19,32,64,11,23,0,15,7,64
+Qwen3.6-35B-A3B,CoEvo-RSI*,D19,32,64,7,17,0,16,5,118
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D19,32,64,14,21,2,22,3,107
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D19,32,64,20,22,2,30,2,120
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D19,32,64,19,24,0,24,5,128
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D19,32,64,20,22,2,29,2,120
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D19,32,64,20,22,2,30,2,120
+Qwen3.6-35B-A3B,VeriJoin,D19,32,64,20,22,2,29,2,121
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D19,32,64,19,24,0,24,5,130
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D19,32,64,20,22,2,30,2,121
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D19,32,64,20,22,2,30,2,121
+Qwen3.6-35B-A3B,SchemaHide,D20,111,222,28,89,0,33,33,222
+Qwen3.6-35B-A3B,SchemaGate*,D20,111,222,47,82,4,64,22,222
+Qwen3.6-35B-A3B,CoEvo-RSI*,D20,111,222,40,65,4,64,14,407
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D20,111,222,53,72,21,83,7,364
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D20,111,222,68,77,17,94,8,413
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D20,111,222,73,87,6,89,12,421
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D20,111,222,71,83,11,91,11,411
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D20,111,222,69,77,17,95,7,413
+Qwen3.6-35B-A3B,VeriJoin,D20,111,222,73,87,11,91,12,422
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D20,111,222,75,91,6,89,13,432
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D20,111,222,70,81,17,94,9,423
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D20,111,222,71,81,17,95,8,422
+Qwen3.6-35B-A3B,SchemaHide,D21,137,274,6,34,0,53,12,274
+Qwen3.6-35B-A3B,SchemaGate*,D21,137,274,17,30,6,91,10,274
+Qwen3.6-35B-A3B,CoEvo-RSI*,D21,137,274,15,24,7,91,8,469
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D21,137,274,17,22,49,108,5,434
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D21,137,274,17,24,61,100,5,491
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D21,137,274,16,26,39,92,7,550
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D21,137,274,15,22,57,100,4,491
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D21,137,274,17,24,61,100,5,491
+Qwen3.6-35B-A3B,VeriJoin,D21,137,274,16,23,57,100,4,513
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D21,137,274,18,28,39,92,7,574
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D21,137,274,17,24,61,100,5,512
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D21,137,274,17,24,61,100,5,512
+Qwen3.6-35B-A3B,SchemaHide,D22,88,176,1,30,8,18,25,176
+Qwen3.6-35B-A3B,SchemaGate*,D22,88,176,10,30,14,43,15,176
+Qwen3.6-35B-A3B,CoEvo-RSI*,D22,88,176,7,26,14,43,14,310
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D22,88,176,21,29,19,74,5,292
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D22,88,176,21,29,19,72,7,329
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D22,88,176,20,26,20,77,4,355
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D22,88,176,20,24,27,83,3,326
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D22,88,176,25,29,19,83,4,329
+Qwen3.6-35B-A3B,VeriJoin,D22,88,176,25,29,27,83,3,335
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D22,88,176,25,32,20,77,5,370
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D22,88,176,26,35,19,72,8,351
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D22,88,176,31,35,19,83,4,342
+Qwen3.6-35B-A3B,SchemaHide,D23,12,24,2,9,0,2,7,24
+Qwen3.6-35B-A3B,SchemaGate*,D23,12,24,5,8,0,7,2,24
+Qwen3.6-35B-A3B,CoEvo-RSI*,D23,12,24,3,5,0,7,0,42
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D23,12,24,5,8,1,8,2,39
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D23,12,24,5,9,1,8,4,46
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D23,12,24,4,8,2,8,4,49
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D23,12,24,4,8,3,8,4,46
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D23,12,24,5,9,1,8,4,46
+Qwen3.6-35B-A3B,VeriJoin,D23,12,24,4,8,3,8,4,49
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D23,12,24,4,8,2,8,4,52
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D23,12,24,5,9,1,8,4,49
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D23,12,24,5,9,1,8,4,49
+Qwen3.6-35B-A3B,SchemaHide,D24,5,10,2,4,0,2,2,10
+Qwen3.6-35B-A3B,SchemaGate*,D24,5,10,3,5,0,3,2,10
+Qwen3.6-35B-A3B,CoEvo-RSI*,D24,5,10,3,4,0,3,1,17
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D24,5,10,3,5,0,3,2,17
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D24,5,10,2,3,2,2,1,18
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D24,5,10,2,3,1,2,1,19
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D24,5,10,2,3,1,2,1,18
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D24,5,10,2,3,2,2,1,18
+Qwen3.6-35B-A3B,VeriJoin,D24,5,10,2,3,1,2,1,19
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D24,5,10,2,3,1,2,1,20
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D24,5,10,2,3,2,2,1,18
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D24,5,10,2,3,2,2,1,18
+Qwen3.6-35B-A3B,SchemaHide,D25,43,86,5,34,0,6,8,86
+Qwen3.6-35B-A3B,SchemaGate*,D25,43,86,16,30,0,24,9,86
+Qwen3.6-35B-A3B,CoEvo-RSI*,D25,43,86,9,16,0,24,5,150
+Qwen3.6-35B-A3B,SchemaGate*+SelfCheck,D25,43,86,21,30,2,29,4,146
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck,D25,43,86,19,30,6,27,7,167
+Qwen3.6-35B-A3B,"w/o M3 (M1 + M2, +Repair)",D25,43,86,20,31,6,27,7,175
+Qwen3.6-35B-A3B,w/o M3 (M1 + M2),D25,43,86,21,30,7,30,5,166
+Qwen3.6-35B-A3B,M1+SelfCheck (w/o Rec),D25,43,86,19,30,6,27,7,167
+Qwen3.6-35B-A3B,VeriJoin,D25,43,86,21,30,7,30,5,169
+Qwen3.6-35B-A3B,VeriJoin (+Repair),D25,43,86,20,30,6,27,6,179
+Qwen3.6-35B-A3B,SchemaHide+SelfCheck+Rec,D25,43,86,18,29,6,27,7,171
+Qwen3.6-35B-A3B,M1+Generic SelfCheck+Rec,D25,43,86,18,29,6,27,7,171
+Qwen3.8-27B,SchemaHide,D01,37,74,5,10,8,18,3,74
+Qwen3.8-27B,SchemaGate*,D01,37,74,4,6,13,24,2,74
+Qwen3.8-27B,CoEvo-RSI*,D01,37,74,3,5,14,24,2,93
+Qwen3.8-27B,SchemaGate*+SelfCheck,D01,37,74,4,6,14,24,2,93
+Qwen3.8-27B,SchemaHide+SelfCheck,D01,37,74,7,10,17,29,2,124
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D01,37,74,6,9,16,27,1,128
+Qwen3.8-27B,w/o M3 (M1 + M2),D01,37,74,7,9,18,31,1,121
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D01,37,74,7,10,17,29,2,124
+Qwen3.8-27B,VeriJoin,D01,37,74,7,9,19,32,1,123
+Qwen3.8-27B,VeriJoin (+Repair),D01,37,74,6,9,17,29,1,132
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D01,37,74,7,10,18,30,2,126
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D01,37,74,7,10,18,30,2,126
+Qwen3.8-27B,SchemaHide,D02,58,116,14,30,4,35,16,116
+Qwen3.8-27B,SchemaGate*,D02,58,116,9,16,30,47,6,116
+Qwen3.8-27B,CoEvo-RSI*,D02,58,116,10,14,31,49,3,152
+Qwen3.8-27B,SchemaGate*+SelfCheck,D02,58,116,8,15,31,48,6,150
+Qwen3.8-27B,SchemaHide+SelfCheck,D02,58,116,13,29,10,38,16,195
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D02,58,116,21,26,11,49,4,201
+Qwen3.8-27B,w/o M3 (M1 + M2),D02,58,116,22,26,15,50,4,193
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D02,58,116,26,29,11,53,3,195
+Qwen3.8-27B,VeriJoin,D02,58,116,23,26,15,51,3,196
+Qwen3.8-27B,VeriJoin (+Repair),D02,58,116,22,26,11,50,3,204
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D02,58,116,21,29,11,47,8,207
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D02,58,116,27,29,11,54,2,198
+Qwen3.8-27B,SchemaHide,D03,119,238,35,50,27,92,3,238
+Qwen3.8-27B,SchemaGate*,D03,119,238,28,28,71,114,0,238
+Qwen3.8-27B,CoEvo-RSI*,D03,119,238,24,24,77,114,0,292
+Qwen3.8-27B,SchemaGate*+SelfCheck,D03,119,238,28,28,71,114,0,284
+Qwen3.8-27B,SchemaHide+SelfCheck,D03,119,238,46,50,42,111,3,358
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D03,119,238,47,51,41,111,3,362
+Qwen3.8-27B,w/o M3 (M1 + M2),D03,119,238,45,49,46,111,3,357
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D03,119,238,46,50,42,111,3,358
+Qwen3.8-27B,VeriJoin,D03,119,238,47,50,56,112,2,369
+Qwen3.8-27B,VeriJoin (+Repair),D03,119,238,49,52,51,112,2,374
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D03,119,238,48,51,52,112,2,370
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D03,119,238,48,51,52,112,2,370
+Qwen3.8-27B,SchemaHide,D04,14,28,1,10,0,3,3,28
+Qwen3.8-27B,SchemaGate*,D04,14,28,5,7,1,10,2,28
+Qwen3.8-27B,CoEvo-RSI*,D04,14,28,4,6,2,10,2,40
+Qwen3.8-27B,SchemaGate*+SelfCheck,D04,14,28,4,6,2,10,2,39
+Qwen3.8-27B,SchemaHide+SelfCheck,D04,14,28,7,10,1,10,3,53
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D04,14,28,9,10,1,12,1,55
+Qwen3.8-27B,w/o M3 (M1 + M2),D04,14,28,9,10,1,12,1,53
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D04,14,28,7,10,1,10,3,53
+Qwen3.8-27B,VeriJoin,D04,14,28,9,10,1,12,1,53
+Qwen3.8-27B,VeriJoin (+Repair),D04,14,28,9,10,1,12,1,55
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D04,14,28,7,10,1,10,3,53
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D04,14,28,7,10,1,10,3,53
+Qwen3.8-27B,SchemaHide,D05,10,20,7,10,0,7,3,20
+Qwen3.8-27B,SchemaGate*,D05,10,20,4,4,2,10,0,20
+Qwen3.8-27B,CoEvo-RSI*,D05,10,20,4,4,2,10,0,24
+Qwen3.8-27B,SchemaGate*+SelfCheck,D05,10,20,4,4,2,10,0,24
+Qwen3.8-27B,SchemaHide+SelfCheck,D05,10,20,8,10,0,8,2,33
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D05,10,20,8,10,0,8,2,33
+Qwen3.8-27B,w/o M3 (M1 + M2),D05,10,20,8,10,0,8,2,33
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D05,10,20,8,10,0,8,2,33
+Qwen3.8-27B,VeriJoin,D05,10,20,8,10,0,8,2,33
+Qwen3.8-27B,VeriJoin (+Repair),D05,10,20,8,10,0,8,2,33
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D05,10,20,8,10,0,8,2,33
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D05,10,20,8,10,0,8,2,33
+Qwen3.8-27B,SchemaHide,D06,28,56,16,20,0,24,4,56
+Qwen3.8-27B,SchemaGate*,D06,28,56,13,13,3,28,0,56
+Qwen3.8-27B,CoEvo-RSI*,D06,28,56,12,12,4,28,0,73
+Qwen3.8-27B,SchemaGate*+SelfCheck,D06,28,56,13,13,3,28,0,69
+Qwen3.8-27B,SchemaHide+SelfCheck,D06,28,56,20,20,0,28,0,91
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D06,28,56,20,20,0,28,0,90
+Qwen3.8-27B,w/o M3 (M1 + M2),D06,28,56,20,20,0,28,0,88
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D06,28,56,20,20,0,28,0,91
+Qwen3.8-27B,VeriJoin,D06,28,56,20,20,0,28,0,88
+Qwen3.8-27B,VeriJoin (+Repair),D06,28,56,20,20,0,28,0,90
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D06,28,56,20,20,0,28,0,91
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D06,28,56,20,20,0,28,0,91
+Qwen3.8-27B,SchemaHide,D07,38,76,18,25,0,30,6,76
+Qwen3.8-27B,SchemaGate*,D07,38,76,15,18,8,35,3,76
+Qwen3.8-27B,CoEvo-RSI*,D07,38,76,14,14,10,38,0,111
+Qwen3.8-27B,SchemaGate*+SelfCheck,D07,38,76,15,18,8,35,3,106
+Qwen3.8-27B,SchemaHide+SelfCheck,D07,38,76,21,25,2,34,4,124
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D07,38,76,23,25,2,36,2,130
+Qwen3.8-27B,w/o M3 (M1 + M2),D07,38,76,25,25,4,38,0,122
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D07,38,76,21,25,2,34,4,124
+Qwen3.8-27B,VeriJoin,D07,38,76,25,25,6,38,0,124
+Qwen3.8-27B,VeriJoin (+Repair),D07,38,76,25,25,4,38,0,134
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D07,38,76,21,25,4,34,4,126
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D07,38,76,21,25,4,34,4,126
+Qwen3.8-27B,SchemaHide,D08,86,172,12,43,5,33,18,172
+Qwen3.8-27B,SchemaGate*,D08,86,172,16,33,18,54,7,172
+Qwen3.8-27B,CoEvo-RSI*,D08,86,172,15,31,18,55,6,249
+Qwen3.8-27B,SchemaGate*+SelfCheck,D08,86,172,16,32,19,55,7,248
+Qwen3.8-27B,SchemaHide+SelfCheck,D08,86,172,16,42,12,45,18,308
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D08,86,172,18,43,11,46,10,337
+Qwen3.8-27B,w/o M3 (M1 + M2),D08,86,172,32,42,13,73,5,306
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D08,86,172,16,42,12,45,18,308
+Qwen3.8-27B,VeriJoin,D08,86,172,37,47,14,75,3,328
+Qwen3.8-27B,VeriJoin (+Repair),D08,86,172,24,48,12,51,6,362
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D08,86,172,27,47,13,56,10,344
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D08,86,172,27,47,13,56,10,344
+Qwen3.8-27B,SchemaHide,D09,34,68,1,4,13,25,1,68
+Qwen3.8-27B,SchemaGate*,D09,34,68,2,2,19,31,0,68
+Qwen3.8-27B,CoEvo-RSI*,D09,34,68,1,1,20,31,0,72
+Qwen3.8-27B,SchemaGate*+SelfCheck,D09,34,68,2,2,19,31,0,71
+Qwen3.8-27B,SchemaHide+SelfCheck,D09,34,68,3,4,26,32,1,99
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D09,34,68,3,4,25,32,0,99
+Qwen3.8-27B,w/o M3 (M1 + M2),D09,34,68,3,4,26,32,0,98
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D09,34,68,3,4,26,32,1,99
+Qwen3.8-27B,VeriJoin,D09,34,68,3,4,26,32,0,98
+Qwen3.8-27B,VeriJoin (+Repair),D09,34,68,3,4,25,32,0,99
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D09,34,68,3,4,26,32,1,99
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D09,34,68,3,4,26,32,1,99
+Qwen3.8-27B,SchemaHide,D10,46,92,17,35,4,23,4,92
+Qwen3.8-27B,SchemaGate*,D10,46,92,11,16,25,36,0,92
+Qwen3.8-27B,CoEvo-RSI*,D10,46,92,7,9,33,40,1,131
+Qwen3.8-27B,SchemaGate*+SelfCheck,D10,46,92,11,16,25,36,0,115
+Qwen3.8-27B,SchemaHide+SelfCheck,D10,46,92,19,33,8,25,2,161
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D10,46,92,20,29,10,31,1,171
+Qwen3.8-27B,w/o M3 (M1 + M2),D10,46,92,22,28,12,34,0,157
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D10,46,92,27,33,8,34,0,161
+Qwen3.8-27B,VeriJoin,D10,46,92,17,19,21,38,0,173
+Qwen3.8-27B,VeriJoin (+Repair),D10,46,92,16,19,20,35,0,189
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D10,46,92,15,24,17,31,2,185
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D10,46,92,22,24,17,38,0,181
+Qwen3.8-27B,SchemaHide,D11,128,256,24,49,19,71,12,256
+Qwen3.8-27B,SchemaGate*,D11,128,256,31,35,57,114,4,256
+Qwen3.8-27B,CoEvo-RSI*,D11,128,256,26,29,59,114,3,335
+Qwen3.8-27B,SchemaGate*+SelfCheck,D11,128,256,31,35,57,115,4,326
+Qwen3.8-27B,SchemaHide+SelfCheck,D11,128,256,38,49,35,104,10,431
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D11,128,256,29,42,31,100,8,452
+Qwen3.8-27B,w/o M3 (M1 + M2),D11,128,256,32,41,53,107,8,421
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D11,128,256,39,49,35,106,9,431
+Qwen3.8-27B,VeriJoin,D11,128,256,29,37,63,111,7,438
+Qwen3.8-27B,VeriJoin (+Repair),D11,128,256,26,38,41,104,7,469
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D11,128,256,36,45,49,109,9,454
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D11,128,256,37,45,49,111,8,453
+Qwen3.8-27B,SchemaHide,D12,6,12,2,4,0,3,1,12
+Qwen3.8-27B,SchemaGate*,D12,6,12,1,1,3,5,0,12
+Qwen3.8-27B,CoEvo-RSI*,D12,6,12,1,1,3,5,0,13
+Qwen3.8-27B,SchemaGate*+SelfCheck,D12,6,12,1,1,3,5,0,13
+Qwen3.8-27B,SchemaHide+SelfCheck,D12,6,12,4,4,1,5,0,22
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D12,6,12,3,4,1,4,0,24
+Qwen3.8-27B,w/o M3 (M1 + M2),D12,6,12,3,3,2,6,0,21
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D12,6,12,4,4,1,5,0,22
+Qwen3.8-27B,VeriJoin,D12,6,12,3,3,2,6,0,21
+Qwen3.8-27B,VeriJoin (+Repair),D12,6,12,3,4,1,4,0,24
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D12,6,12,4,4,1,5,0,22
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D12,6,12,4,4,1,5,0,22
+Qwen3.8-27B,SchemaHide,D13,28,56,16,16,3,28,0,56
+Qwen3.8-27B,SchemaGate*,D13,28,56,0,0,7,28,0,56
+Qwen3.8-27B,CoEvo-RSI*,D13,28,56,0,0,7,28,0,57
+Qwen3.8-27B,SchemaGate*+SelfCheck,D13,28,56,0,0,7,28,0,57
+Qwen3.8-27B,SchemaHide+SelfCheck,D13,28,56,16,16,3,28,0,81
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D13,28,56,16,16,4,28,0,82
+Qwen3.8-27B,w/o M3 (M1 + M2),D13,28,56,16,16,4,28,0,81
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D13,28,56,16,16,3,28,0,81
+Qwen3.8-27B,VeriJoin,D13,28,56,16,16,4,28,0,81
+Qwen3.8-27B,VeriJoin (+Repair),D13,28,56,16,16,4,28,0,82
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D13,28,56,16,16,3,28,0,81
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D13,28,56,16,16,3,28,0,81
+Qwen3.8-27B,SchemaHide,D14,10,20,7,8,0,9,0,20
+Qwen3.8-27B,SchemaGate*,D14,10,20,7,7,0,10,0,20
+Qwen3.8-27B,CoEvo-RSI*,D14,10,20,7,7,0,10,0,28
+Qwen3.8-27B,SchemaGate*+SelfCheck,D14,10,20,7,7,0,10,0,28
+Qwen3.8-27B,SchemaHide+SelfCheck,D14,10,20,8,8,0,10,0,31
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D14,10,20,8,8,0,10,0,31
+Qwen3.8-27B,w/o M3 (M1 + M2),D14,10,20,8,8,0,10,0,31
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D14,10,20,8,8,0,10,0,31
+Qwen3.8-27B,VeriJoin,D14,10,20,4,4,4,10,0,35
+Qwen3.8-27B,VeriJoin (+Repair),D14,10,20,4,4,4,10,0,35
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D14,10,20,4,4,4,10,0,35
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D14,10,20,4,4,4,10,0,35
+Qwen3.8-27B,SchemaHide,D15,24,48,12,20,0,14,1,48
+Qwen3.8-27B,SchemaGate*,D15,24,48,10,10,6,22,0,48
+Qwen3.8-27B,CoEvo-RSI*,D15,24,48,10,10,6,22,0,58
+Qwen3.8-27B,SchemaGate*+SelfCheck,D15,24,48,10,10,6,22,0,58
+Qwen3.8-27B,SchemaHide+SelfCheck,D15,24,48,17,20,1,20,1,83
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D15,24,48,19,21,1,20,0,85
+Qwen3.8-27B,w/o M3 (M1 + M2),D15,24,48,18,20,2,21,0,82
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D15,24,48,17,20,1,20,1,83
+Qwen3.8-27B,VeriJoin,D15,24,48,17,19,3,21,0,84
+Qwen3.8-27B,VeriJoin (+Repair),D15,24,48,18,20,2,20,0,87
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D15,24,48,16,19,2,20,1,85
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D15,24,48,16,19,2,20,1,85
+Qwen3.8-27B,SchemaHide,D16,2,4,1,2,0,1,1,4
+Qwen3.8-27B,SchemaGate*,D16,2,4,0,1,1,1,1,4
+Qwen3.8-27B,CoEvo-RSI*,D16,2,4,1,1,1,2,0,7
+Qwen3.8-27B,SchemaGate*+SelfCheck,D16,2,4,1,1,1,2,0,6
+Qwen3.8-27B,SchemaHide+SelfCheck,D16,2,4,2,2,0,2,0,7
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D16,2,4,0,1,0,1,1,9
+Qwen3.8-27B,w/o M3 (M1 + M2),D16,2,4,1,1,1,2,0,7
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D16,2,4,2,2,0,2,0,7
+Qwen3.8-27B,VeriJoin,D16,2,4,1,1,1,2,0,7
+Qwen3.8-27B,VeriJoin (+Repair),D16,2,4,1,1,1,2,0,11
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D16,2,4,2,2,0,2,0,7
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D16,2,4,2,2,0,2,0,7
+Qwen3.8-27B,SchemaHide,D17,8,16,8,8,0,8,0,16
+Qwen3.8-27B,SchemaGate*,D17,8,16,7,7,0,8,0,16
+Qwen3.8-27B,CoEvo-RSI*,D17,8,16,7,7,0,8,0,23
+Qwen3.8-27B,SchemaGate*+SelfCheck,D17,8,16,7,7,0,8,0,23
+Qwen3.8-27B,SchemaHide+SelfCheck,D17,8,16,8,8,0,8,0,24
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D17,8,16,8,8,0,8,0,24
+Qwen3.8-27B,w/o M3 (M1 + M2),D17,8,16,8,8,0,8,0,24
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D17,8,16,8,8,0,8,0,24
+Qwen3.8-27B,VeriJoin,D17,8,16,8,8,0,8,0,24
+Qwen3.8-27B,VeriJoin (+Repair),D17,8,16,8,8,0,8,0,24
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D17,8,16,8,8,0,8,0,24
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D17,8,16,8,8,0,8,0,24
+Qwen3.8-27B,SchemaHide,D18,118,236,34,61,10,66,10,236
+Qwen3.8-27B,SchemaGate*,D18,118,236,33,38,41,109,3,236
+Qwen3.8-27B,CoEvo-RSI*,D18,118,236,28,32,47,110,2,293
+Qwen3.8-27B,SchemaGate*+SelfCheck,D18,118,236,34,38,42,110,2,286
+Qwen3.8-27B,SchemaHide+SelfCheck,D18,118,236,53,61,25,103,7,401
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D18,118,236,53,61,25,102,5,412
+Qwen3.8-27B,w/o M3 (M1 + M2),D18,118,236,56,61,30,108,5,396
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D18,118,236,54,61,25,104,6,401
+Qwen3.8-27B,VeriJoin,D18,118,236,56,61,37,109,5,415
+Qwen3.8-27B,VeriJoin (+Repair),D18,118,236,53,61,32,103,5,431
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D18,118,236,53,61,32,106,7,425
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D18,118,236,53,61,32,106,7,424
+Qwen3.8-27B,SchemaHide,D19,32,64,19,21,0,24,2,64
+Qwen3.8-27B,SchemaGate*,D19,32,64,12,14,11,29,2,64
+Qwen3.8-27B,CoEvo-RSI*,D19,32,64,10,12,12,29,2,86
+Qwen3.8-27B,SchemaGate*+SelfCheck,D19,32,64,12,14,11,29,2,85
+Qwen3.8-27B,SchemaHide+SelfCheck,D19,32,64,19,21,2,28,2,106
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D19,32,64,17,19,3,27,2,109
+Qwen3.8-27B,w/o M3 (M1 + M2),D19,32,64,17,18,6,27,1,104
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D19,32,64,19,21,2,28,2,106
+Qwen3.8-27B,VeriJoin,D19,32,64,18,19,6,27,1,105
+Qwen3.8-27B,VeriJoin (+Repair),D19,32,64,18,20,3,27,2,110
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D19,32,64,20,22,2,28,2,107
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D19,32,64,20,22,2,28,2,107
+Qwen3.8-27B,SchemaHide,D20,111,222,64,73,6,94,6,222
+Qwen3.8-27B,SchemaGate*,D20,111,222,37,40,41,106,3,222
+Qwen3.8-27B,CoEvo-RSI*,D20,111,222,31,33,46,107,2,282
+Qwen3.8-27B,SchemaGate*+SelfCheck,D20,111,222,37,40,41,106,3,271
+Qwen3.8-27B,SchemaHide+SelfCheck,D20,111,222,67,73,25,102,6,344
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D20,111,222,67,73,25,102,6,345
+Qwen3.8-27B,w/o M3 (M1 + M2),D20,111,222,67,73,26,102,6,344
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D20,111,222,67,73,25,102,6,344
+Qwen3.8-27B,VeriJoin,D20,111,222,69,74,29,104,4,351
+Qwen3.8-27B,VeriJoin (+Repair),D20,111,222,69,74,28,104,4,352
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D20,111,222,69,74,28,104,4,351
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D20,111,222,69,74,28,104,4,351
+Qwen3.8-27B,SchemaHide,D21,137,274,16,29,29,102,8,274
+Qwen3.8-27B,SchemaGate*,D21,137,274,17,24,75,123,5,274
+Qwen3.8-27B,CoEvo-RSI*,D21,137,274,16,22,75,124,4,330
+Qwen3.8-27B,SchemaGate*+SelfCheck,D21,137,274,17,24,76,123,5,328
+Qwen3.8-27B,SchemaHide+SelfCheck,D21,137,274,21,29,58,114,7,421
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D21,137,274,21,28,55,117,4,427
+Qwen3.8-27B,w/o M3 (M1 + M2),D21,137,274,20,27,62,118,4,417
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D21,137,274,22,29,58,116,6,421
+Qwen3.8-27B,VeriJoin,D21,137,274,21,27,67,122,3,426
+Qwen3.8-27B,VeriJoin (+Repair),D21,137,274,22,28,62,121,3,438
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D21,137,274,23,29,65,119,5,433
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D21,137,274,24,29,65,121,4,433
+Qwen3.8-27B,SchemaHide,D22,88,176,20,33,18,66,11,176
+Qwen3.8-27B,SchemaGate*,D22,88,176,7,9,49,84,1,176
+Qwen3.8-27B,CoEvo-RSI*,D22,88,176,8,9,49,85,0,191
+Qwen3.8-27B,SchemaGate*+SelfCheck,D22,88,176,8,9,49,85,0,191
+Qwen3.8-27B,SchemaHide+SelfCheck,D22,88,176,28,30,40,85,1,284
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D22,88,176,26,27,37,83,0,283
+Qwen3.8-27B,w/o M3 (M1 + M2),D22,88,176,25,26,47,86,0,268
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D22,88,176,28,30,40,85,1,284
+Qwen3.8-27B,VeriJoin,D22,88,176,26,27,52,86,0,274
+Qwen3.8-27B,VeriJoin (+Repair),D22,88,176,27,28,42,83,0,289
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D22,88,176,29,31,46,85,1,291
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D22,88,176,29,31,46,85,1,291
+Qwen3.8-27B,SchemaHide,D23,12,24,5,7,2,10,1,24
+Qwen3.8-27B,SchemaGate*,D23,12,24,0,0,3,11,0,24
+Qwen3.8-27B,CoEvo-RSI*,D23,12,24,0,0,3,11,0,25
+Qwen3.8-27B,SchemaGate*+SelfCheck,D23,12,24,0,0,3,11,0,25
+Qwen3.8-27B,SchemaHide+SelfCheck,D23,12,24,6,7,4,11,1,36
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D23,12,24,6,7,4,11,1,36
+Qwen3.8-27B,w/o M3 (M1 + M2),D23,12,24,6,7,4,11,1,36
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D23,12,24,6,7,4,11,1,36
+Qwen3.8-27B,VeriJoin,D23,12,24,7,7,4,12,0,38
+Qwen3.8-27B,VeriJoin (+Repair),D23,12,24,7,7,4,12,0,38
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D23,12,24,7,7,4,12,0,38
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D23,12,24,7,7,4,12,0,38
+Qwen3.8-27B,SchemaHide,D24,5,10,3,3,0,3,0,10
+Qwen3.8-27B,SchemaGate*,D24,5,10,2,2,2,5,0,10
+Qwen3.8-27B,CoEvo-RSI*,D24,5,10,1,1,3,5,0,13
+Qwen3.8-27B,SchemaGate*+SelfCheck,D24,5,10,2,2,2,5,0,12
+Qwen3.8-27B,SchemaHide+SelfCheck,D24,5,10,3,3,2,3,0,17
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D24,5,10,3,3,2,3,0,17
+Qwen3.8-27B,w/o M3 (M1 + M2),D24,5,10,3,3,2,3,0,17
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D24,5,10,3,3,2,3,0,17
+Qwen3.8-27B,VeriJoin,D24,5,10,3,3,2,3,0,17
+Qwen3.8-27B,VeriJoin (+Repair),D24,5,10,3,3,2,3,0,17
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D24,5,10,3,3,2,3,0,17
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D24,5,10,3,3,2,3,0,17
+Qwen3.8-27B,SchemaHide,D25,43,86,18,33,3,23,3,86
+Qwen3.8-27B,SchemaGate*,D25,43,86,3,3,23,35,0,86
+Qwen3.8-27B,CoEvo-RSI*,D25,43,86,1,1,25,36,0,99
+Qwen3.8-27B,SchemaGate*+SelfCheck,D25,43,86,3,3,23,35,0,95
+Qwen3.8-27B,SchemaHide+SelfCheck,D25,43,86,24,33,4,33,3,146
+Qwen3.8-27B,"w/o M3 (M1 + M2, +Repair)",D25,43,86,24,33,4,33,3,147
+Qwen3.8-27B,w/o M3 (M1 + M2),D25,43,86,24,33,5,33,3,146
+Qwen3.8-27B,M1+SelfCheck (w/o Rec),D25,43,86,24,33,4,33,3,146
+Qwen3.8-27B,VeriJoin,D25,43,86,24,33,5,33,3,146
+Qwen3.8-27B,VeriJoin (+Repair),D25,43,86,24,33,4,33,3,147
+Qwen3.8-27B,SchemaHide+SelfCheck+Rec,D25,43,86,24,33,4,33,3,146
+Qwen3.8-27B,M1+Generic SelfCheck+Rec,D25,43,86,24,33,4,33,3,146
+Gemma-4-26B-A4B-it,SchemaHide,D01,37,74,4,10,1,13,4,74
+Gemma-4-26B-A4B-it,SchemaGate*,D01,37,74,4,10,2,18,4,74
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D01,37,74,4,10,2,18,4,135
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D01,37,74,3,8,2,18,4,124
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D01,37,74,4,10,11,16,4,163
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D01,37,74,9,12,11,25,1,150
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D01,37,74,4,10,1,13,2,74
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D01,37,74,5,11,11,17,3,151
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D01,37,74,6,9,18,31,1,134
+Gemma-4-26B-A4B-it,w/o Value Probe,D01,37,74,5,12,11,18,4,153
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D01,37,74,6,10,11,23,2,163
+Gemma-4-26B-A4B-it,VeriJoin,D01,37,74,6,9,18,31,1,140
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D01,37,74,9,12,11,25,1,158
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D01,37,74,4,10,11,16,4,178
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D01,37,74,6,10,11,23,2,171
+Gemma-4-26B-A4B-it,SchemaHide,D02,119,238,18,69,2,34,22,238
+Gemma-4-26B-A4B-it,SchemaGate*,D02,119,238,25,64,3,45,14,238
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D02,119,238,26,64,3,46,13,404
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D02,119,238,21,54,3,46,9,409
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D02,119,238,31,68,7,61,17,460
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D02,119,238,32,69,7,62,19,453
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D02,119,238,18,69,2,34,22,238
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D02,119,238,33,69,7,63,17,456
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D02,119,238,45,65,18,81,7,422
+Gemma-4-26B-A4B-it,w/o Value Probe,D02,119,238,32,69,7,62,20,453
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D02,119,238,31,68,7,61,17,460
+Gemma-4-26B-A4B-it,VeriJoin,D02,119,238,47,68,18,81,8,435
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D02,119,238,36,72,7,65,18,473
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D02,119,238,33,71,7,62,18,480
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D02,119,238,33,71,7,62,18,480
+Gemma-4-26B-A4B-it,SchemaHide,D03,86,172,9,40,1,25,14,172
+Gemma-4-26B-A4B-it,SchemaGate*,D03,86,172,17,41,1,43,10,172
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D03,86,172,18,41,1,44,10,336
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D03,86,172,15,35,1,43,6,320
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D03,86,172,19,40,1,42,14,345
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D03,86,172,20,39,1,45,11,337
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D03,86,172,9,40,1,25,13,172
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D03,86,172,19,40,1,43,13,331
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D03,86,172,18,33,11,56,8,316
+Gemma-4-26B-A4B-it,w/o Value Probe,D03,86,172,19,39,1,43,13,339
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D03,86,172,20,40,1,44,13,345
+Gemma-4-26B-A4B-it,VeriJoin,D03,86,172,30,47,11,56,7,337
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D03,86,172,30,53,1,45,10,363
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D03,86,172,29,55,1,42,13,373
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D03,86,172,30,55,1,44,12,373
+Gemma-4-26B-A4B-it,SchemaHide,D04,34,68,0,9,4,13,4,68
+Gemma-4-26B-A4B-it,SchemaGate*,D04,34,68,3,7,8,22,1,68
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D04,34,68,3,7,8,22,1,112
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D04,34,68,2,5,10,23,1,112
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D04,34,68,2,9,6,16,4,130
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D04,34,68,3,9,6,18,3,126
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D04,34,68,0,9,4,13,3,68
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D04,34,68,2,9,7,17,4,126
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D04,34,68,4,9,10,23,2,117
+Gemma-4-26B-A4B-it,w/o Value Probe,D04,34,68,2,9,6,16,4,128
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D04,34,68,3,9,6,18,3,130
+Gemma-4-26B-A4B-it,VeriJoin,D04,34,68,5,10,10,23,2,124
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D04,34,68,3,10,6,18,4,138
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D04,34,68,2,10,6,16,5,143
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D04,34,68,3,10,6,18,4,142
+Gemma-4-26B-A4B-it,SchemaHide,D05,128,256,17,55,4,48,10,256
+Gemma-4-26B-A4B-it,SchemaGate*,D05,128,256,34,52,10,76,7,256
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D05,128,256,34,52,11,77,7,438
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D05,128,256,27,43,14,77,6,423
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D05,128,256,35,56,11,77,10,497
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D05,128,256,32,55,12,76,9,478
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D05,128,256,17,55,4,48,9,257
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D05,128,256,31,53,12,76,9,478
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D05,128,256,33,48,28,88,7,448
+Gemma-4-26B-A4B-it,w/o Value Probe,D05,128,256,33,55,12,77,9,478
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D05,128,256,36,56,11,78,10,497
+Gemma-4-26B-A4B-it,VeriJoin,D05,128,256,34,49,28,88,7,466
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D05,128,256,34,58,12,76,9,504
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D05,128,256,36,58,11,77,11,524
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D05,128,256,37,58,11,78,11,524
+Gemma-4-26B-A4B-it,SchemaHide,D06,118,236,35,76,2,56,24,236
+Gemma-4-26B-A4B-it,SchemaGate*,D06,118,236,44,72,11,70,18,236
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D06,118,236,45,72,11,71,16,413
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D06,118,236,40,61,13,72,14,410
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D06,118,236,41,76,11,66,21,440
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D06,118,236,48,75,11,76,14,428
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D06,118,236,35,76,2,56,16,236
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D06,118,236,46,75,12,74,19,443
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D06,118,236,46,65,25,83,12,405
+Gemma-4-26B-A4B-it,w/o Value Probe,D06,118,236,45,75,11,73,16,436
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D06,118,236,50,76,11,75,16,440
+Gemma-4-26B-A4B-it,VeriJoin,D06,118,236,50,72,25,85,13,423
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D06,118,236,54,85,11,78,16,450
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D06,118,236,49,84,11,72,19,465
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D06,118,236,54,84,11,77,18,460
+Gemma-4-26B-A4B-it,SchemaHide,D07,111,222,37,85,2,51,18,222
+Gemma-4-26B-A4B-it,SchemaGate*,D07,111,222,55,80,4,78,14,222
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D07,111,222,55,80,4,78,14,376
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D07,111,222,47,65,4,79,9,385
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D07,111,222,67,85,4,85,17,416
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D07,111,222,70,85,4,89,15,410
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D07,111,222,37,85,2,51,16,222
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D07,111,222,68,85,4,87,16,420
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D07,111,222,66,76,19,93,10,390
+Gemma-4-26B-A4B-it,w/o Value Probe,D07,111,222,69,85,4,88,15,412
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D07,111,222,69,85,4,88,16,416
+Gemma-4-26B-A4B-it,VeriJoin,D07,111,222,69,79,19,93,10,396
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D07,111,222,74,90,4,89,14,420
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D07,111,222,71,90,4,85,16,425
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D07,111,222,73,90,4,88,15,425
+Gemma-4-26B-A4B-it,SchemaHide,D08,137,274,10,28,18,80,14,274
+Gemma-4-26B-A4B-it,SchemaGate*,D08,137,274,13,26,32,97,12,274
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D08,137,274,12,25,32,97,12,446
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D08,137,274,8,20,37,99,8,408
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D08,137,274,14,27,36,90,13,521
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D08,137,274,16,28,33,99,11,493
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D08,137,274,10,28,18,80,11,274
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D08,137,274,12,27,34,90,13,497
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D08,137,274,15,21,67,116,6,441
+Gemma-4-26B-A4B-it,w/o Value Probe,D08,137,274,13,28,33,90,13,496
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D08,137,274,16,27,36,98,11,521
+Gemma-4-26B-A4B-it,VeriJoin,D08,137,274,17,23,67,116,6,455
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D08,137,274,18,30,33,99,11,512
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D08,137,274,15,29,36,91,14,545
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D08,137,274,18,29,36,99,11,539
+Gemma-4-26B-A4B-it,SchemaHide,D09,88,176,6,33,3,32,23,176
+Gemma-4-26B-A4B-it,SchemaGate*,D09,88,176,19,33,4,60,13,176
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D09,88,176,19,33,4,61,13,317
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D09,88,176,15,27,5,61,12,296
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D09,88,176,6,34,6,38,23,369
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D09,88,176,21,33,7,66,7,347
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D09,88,176,6,33,3,32,10,176
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D09,88,176,14,35,6,52,15,375
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D09,88,176,25,26,30,78,1,311
+Gemma-4-26B-A4B-it,w/o Value Probe,D09,88,176,19,33,6,56,9,371
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D09,88,176,20,34,7,64,10,369
+Gemma-4-26B-A4B-it,VeriJoin,D09,88,176,29,30,31,78,1,324
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D09,88,176,28,40,8,68,7,371
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D09,88,176,25,41,8,58,12,417
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D09,88,176,29,41,8,70,8,396
+Gemma-4-26B-A4B-it,SchemaHide,D10,58,116,15,31,1,29,15,116
+Gemma-4-26B-A4B-it,SchemaGate*,D10,58,116,17,32,1,34,14,116
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D10,58,116,15,30,1,34,14,205
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D10,58,116,16,30,1,34,14,217
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D10,58,116,15,30,3,30,15,216
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D10,58,116,27,31,3,46,3,221
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D10,58,116,15,31,1,29,4,116
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D10,58,116,18,30,3,33,12,223
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D10,58,116,17,20,20,49,3,201
+Gemma-4-26B-A4B-it,w/o Value Probe,D10,58,116,18,31,3,33,13,230
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D10,58,116,26,30,3,46,4,216
+Gemma-4-26B-A4B-it,VeriJoin,D10,58,116,20,23,20,49,3,206
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D10,58,116,30,34,3,46,3,226
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D10,58,116,18,33,3,30,15,228
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D10,58,116,29,33,3,46,4,221
+Gemma-4-26B-A4B-it,SchemaHide,D11,14,28,1,14,0,1,9,28
+Gemma-4-26B-A4B-it,SchemaGate*,D11,14,28,6,14,0,6,7,28
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D11,14,28,6,14,0,6,7,57
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D11,14,28,5,12,0,6,6,64
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D11,14,28,5,14,0,5,8,65
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D11,14,28,8,14,0,8,6,69
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D11,14,28,1,14,0,1,9,28
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D11,14,28,8,14,0,8,6,71
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D11,14,28,7,8,6,13,1,55
+Gemma-4-26B-A4B-it,w/o Value Probe,D11,14,28,8,14,0,8,6,69
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D11,14,28,5,14,0,5,8,65
+Gemma-4-26B-A4B-it,VeriJoin,D11,14,28,7,8,6,13,1,55
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D11,14,28,8,14,0,8,6,69
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D11,14,28,5,14,0,5,8,65
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D11,14,28,5,14,0,5,8,65
+Gemma-4-26B-A4B-it,SchemaHide,D12,10,20,4,8,0,6,4,20
+Gemma-4-26B-A4B-it,SchemaGate*,D12,10,20,6,8,0,8,2,20
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D12,10,20,6,8,0,8,2,32
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D12,10,20,6,8,0,8,2,35
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D12,10,20,4,8,0,6,3,37
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D12,10,20,4,8,0,6,4,42
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D12,10,20,4,8,0,6,4,20
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D12,10,20,4,8,0,6,4,42
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D12,10,20,5,5,4,10,0,34
+Gemma-4-26B-A4B-it,w/o Value Probe,D12,10,20,4,8,0,6,4,42
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D12,10,20,4,8,0,6,3,37
+Gemma-4-26B-A4B-it,VeriJoin,D12,10,20,5,5,4,10,0,34
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D12,10,20,4,8,0,6,4,42
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D12,10,20,4,8,0,6,3,37
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D12,10,20,4,8,0,6,3,37
+Gemma-4-26B-A4B-it,SchemaHide,D13,28,56,13,19,0,15,3,56
+Gemma-4-26B-A4B-it,SchemaGate*,D13,28,56,17,19,0,24,1,56
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D13,28,56,17,19,0,24,1,88
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D13,28,56,15,17,0,24,1,97
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D13,28,56,15,19,0,17,3,97
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D13,28,56,17,19,0,20,1,101
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D13,28,56,13,19,0,15,1,56
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D13,28,56,14,17,0,18,2,101
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D13,28,56,13,14,6,20,1,94
+Gemma-4-26B-A4B-it,w/o Value Probe,D13,28,56,16,19,0,19,2,103
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D13,28,56,17,19,0,19,1,97
+Gemma-4-26B-A4B-it,VeriJoin,D13,28,56,13,14,6,21,1,95
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D13,28,56,17,19,0,21,1,102
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D13,28,56,16,19,0,19,2,100
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D13,28,56,17,19,0,20,1,98
+Gemma-4-26B-A4B-it,SchemaHide,D14,38,76,15,28,0,23,9,76
+Gemma-4-26B-A4B-it,SchemaGate*,D14,38,76,22,29,0,31,7,76
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D14,38,76,22,29,0,31,7,131
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D14,38,76,17,24,0,31,7,132
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D14,38,76,20,29,1,27,9,145
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D14,38,76,22,29,1,29,7,146
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D14,38,76,15,28,0,23,9,76
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D14,38,76,22,29,1,29,7,142
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D14,38,76,24,25,8,37,1,129
+Gemma-4-26B-A4B-it,w/o Value Probe,D14,38,76,22,29,1,29,7,146
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D14,38,76,20,29,1,27,9,145
+Gemma-4-26B-A4B-it,VeriJoin,D14,38,76,24,25,8,37,1,130
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D14,38,76,22,29,1,29,7,148
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D14,38,76,20,29,1,27,9,147
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D14,38,76,20,29,1,27,9,147
+Gemma-4-26B-A4B-it,SchemaHide,D15,46,92,2,8,0,12,4,92
+Gemma-4-26B-A4B-it,SchemaGate*,D15,46,92,4,8,1,21,3,92
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D15,46,92,4,8,1,21,3,170
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D15,46,92,3,7,1,21,3,175
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D15,46,92,3,8,1,13,4,197
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D15,46,92,5,10,1,29,3,194
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D15,46,92,2,8,0,12,2,92
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D15,46,92,3,9,1,17,5,205
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D15,46,92,3,3,15,36,0,172
+Gemma-4-26B-A4B-it,w/o Value Probe,D15,46,92,3,10,1,15,5,208
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D15,46,92,5,8,1,29,2,197
+Gemma-4-26B-A4B-it,VeriJoin,D15,46,92,3,3,15,36,0,183
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D15,46,92,5,9,1,29,2,214
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D15,46,92,3,8,1,13,4,224
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D15,46,92,5,8,1,29,2,216
+Gemma-4-26B-A4B-it,SchemaHide,D16,6,12,3,5,0,3,2,12
+Gemma-4-26B-A4B-it,SchemaGate*,D16,6,12,4,5,0,5,1,12
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D16,6,12,4,5,0,5,1,21
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D16,6,12,3,4,0,5,1,20
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D16,6,12,3,5,0,3,2,24
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D16,6,12,3,5,0,3,2,25
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D16,6,12,3,5,0,3,2,12
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D16,6,12,4,5,0,4,1,22
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D16,6,12,5,5,1,6,0,21
+Gemma-4-26B-A4B-it,w/o Value Probe,D16,6,12,3,5,0,3,2,25
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D16,6,12,3,5,0,3,2,24
+Gemma-4-26B-A4B-it,VeriJoin,D16,6,12,5,5,1,6,0,21
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D16,6,12,3,5,0,3,2,25
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D16,6,12,3,5,0,3,2,24
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D16,6,12,3,5,0,3,2,24
+Gemma-4-26B-A4B-it,SchemaHide,D17,28,56,12,18,0,22,4,56
+Gemma-4-26B-A4B-it,SchemaGate*,D17,28,56,15,19,0,23,4,56
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D17,28,56,15,19,0,23,4,92
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D17,28,56,14,18,0,23,4,92
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D17,28,56,14,18,0,24,4,92
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D17,28,56,13,17,0,24,4,95
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D17,28,56,12,18,0,22,4,56
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D17,28,56,14,18,0,24,4,96
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D17,28,56,10,14,5,24,4,90
+Gemma-4-26B-A4B-it,w/o Value Probe,D17,28,56,13,17,0,24,4,95
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D17,28,56,14,18,0,24,4,92
+Gemma-4-26B-A4B-it,VeriJoin,D17,28,56,10,14,5,24,4,92
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D17,28,56,13,17,0,24,4,97
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D17,28,56,14,18,0,24,4,94
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D17,28,56,14,18,0,24,4,94
+Gemma-4-26B-A4B-it,SchemaHide,D18,10,20,5,10,0,5,0,20
+Gemma-4-26B-A4B-it,SchemaGate*,D18,10,20,8,10,0,8,0,20
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D18,10,20,8,10,0,8,0,30
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D18,10,20,7,9,0,8,0,34
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D18,10,20,7,10,0,7,0,36
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D18,10,20,9,10,0,9,0,34
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D18,10,20,5,10,0,5,0,20
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D18,10,20,8,10,0,8,0,38
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D18,10,20,9,10,0,9,0,34
+Gemma-4-26B-A4B-it,w/o Value Probe,D18,10,20,7,10,0,7,0,36
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D18,10,20,9,10,0,9,0,36
+Gemma-4-26B-A4B-it,VeriJoin,D18,10,20,9,10,0,9,0,38
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D18,10,20,9,10,0,9,0,38
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D18,10,20,7,10,0,7,0,40
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D18,10,20,9,10,0,9,0,40
+Gemma-4-26B-A4B-it,SchemaHide,D19,24,48,4,12,0,8,2,48
+Gemma-4-26B-A4B-it,SchemaGate*,D19,24,48,8,12,0,12,1,48
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D19,24,48,8,12,0,12,1,94
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D19,24,48,7,12,0,13,1,95
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D19,24,48,4,12,1,8,2,93
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D19,24,48,4,12,1,8,2,94
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D19,24,48,4,12,0,8,2,48
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D19,24,48,4,12,1,8,2,93
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D19,24,48,5,10,5,14,2,84
+Gemma-4-26B-A4B-it,w/o Value Probe,D19,24,48,4,12,1,8,2,94
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D19,24,48,4,12,1,8,2,93
+Gemma-4-26B-A4B-it,VeriJoin,D19,24,48,8,14,5,14,2,91
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D19,24,48,7,16,1,8,2,104
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D19,24,48,7,16,1,8,3,103
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D19,24,48,7,16,1,8,3,103
+Gemma-4-26B-A4B-it,SchemaHide,D20,2,4,0,0,0,1,0,4
+Gemma-4-26B-A4B-it,SchemaGate*,D20,2,4,0,0,0,1,0,4
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D20,2,4,0,0,0,1,0,7
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D20,2,4,0,0,0,1,0,6
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D20,2,4,0,0,0,1,0,4
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,w/o Value Probe,D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,VeriJoin,D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D20,2,4,0,0,0,2,0,7
+Gemma-4-26B-A4B-it,SchemaHide,D21,8,16,5,8,0,5,3,16
+Gemma-4-26B-A4B-it,SchemaGate*,D21,8,16,6,8,0,6,2,16
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D21,8,16,6,8,0,6,2,28
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D21,8,16,6,8,0,6,2,30
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D21,8,16,5,8,0,5,3,30
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D21,8,16,7,8,0,7,1,32
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D21,8,16,5,8,0,5,3,16
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D21,8,16,7,8,0,7,1,33
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D21,8,16,6,6,2,8,0,27
+Gemma-4-26B-A4B-it,w/o Value Probe,D21,8,16,7,8,0,7,1,32
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D21,8,16,5,8,0,5,3,30
+Gemma-4-26B-A4B-it,VeriJoin,D21,8,16,6,6,2,8,0,27
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D21,8,16,7,8,0,7,1,32
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D21,8,16,5,8,0,5,3,30
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D21,8,16,5,8,0,5,3,30
+Gemma-4-26B-A4B-it,SchemaHide,D22,32,64,14,21,0,18,4,64
+Gemma-4-26B-A4B-it,SchemaGate*,D22,32,64,17,20,1,22,2,64
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D22,32,64,17,20,1,22,2,110
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D22,32,64,14,16,1,22,1,120
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D22,32,64,15,21,0,19,4,118
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D22,32,64,16,21,0,21,3,117
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D22,32,64,14,21,0,18,4,64
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D22,32,64,16,20,0,21,2,116
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D22,32,64,14,17,4,24,1,108
+Gemma-4-26B-A4B-it,w/o Value Probe,D22,32,64,16,21,0,21,3,117
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D22,32,64,15,21,0,19,4,118
+Gemma-4-26B-A4B-it,VeriJoin,D22,32,64,14,19,4,24,3,112
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D22,32,64,16,23,0,21,5,121
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D22,32,64,15,23,0,19,6,122
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D22,32,64,15,23,0,19,6,122
+Gemma-4-26B-A4B-it,SchemaHide,D23,12,24,3,3,0,8,0,24
+Gemma-4-26B-A4B-it,SchemaGate*,D23,12,24,3,3,0,9,0,24
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D23,12,24,3,3,0,9,0,41
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D23,12,24,3,3,0,9,0,44
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D23,12,24,3,3,0,8,0,41
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D23,12,24,3,3,0,8,0,45
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D23,12,24,3,3,0,8,0,24
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D23,12,24,4,4,0,8,0,44
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D23,12,24,3,3,4,9,0,40
+Gemma-4-26B-A4B-it,w/o Value Probe,D23,12,24,3,3,0,8,0,45
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D23,12,24,3,3,0,8,0,41
+Gemma-4-26B-A4B-it,VeriJoin,D23,12,24,3,3,4,9,0,43
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D23,12,24,3,3,0,8,0,48
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D23,12,24,4,4,0,8,0,45
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D23,12,24,4,4,0,8,0,45
+Gemma-4-26B-A4B-it,SchemaHide,D24,5,10,2,5,0,2,3,10
+Gemma-4-26B-A4B-it,SchemaGate*,D24,5,10,2,5,0,2,3,10
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D24,5,10,2,5,0,2,3,18
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D24,5,10,2,5,0,2,3,20
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D24,5,10,2,5,0,2,3,18
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D24,5,10,2,5,0,2,3,19
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D24,5,10,2,5,0,2,3,10
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D24,5,10,2,5,0,2,3,19
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D24,5,10,3,5,0,3,2,18
+Gemma-4-26B-A4B-it,w/o Value Probe,D24,5,10,2,5,0,2,3,19
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D24,5,10,2,5,0,2,3,18
+Gemma-4-26B-A4B-it,VeriJoin,D24,5,10,3,5,0,3,2,18
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D24,5,10,2,5,0,2,3,19
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D24,5,10,2,5,0,2,3,18
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D24,5,10,2,5,0,2,3,18
+Gemma-4-26B-A4B-it,SchemaHide,D25,43,86,2,3,0,16,0,86
+Gemma-4-26B-A4B-it,SchemaGate*,D25,43,86,3,3,0,34,0,86
+Gemma-4-26B-A4B-it,SchemaGate*+SelfCheck,D25,43,86,3,3,0,35,0,147
+Gemma-4-26B-A4B-it,CoEvo-RSI*,D25,43,86,3,3,0,35,0,149
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck,D25,43,86,3,3,5,35,0,165
+Gemma-4-26B-A4B-it,"w/o M3 (M1 + M2, +Repair)",D25,43,86,3,3,5,35,0,168
+Gemma-4-26B-A4B-it,M1 (Join Verifier),D25,43,86,2,3,0,16,0,86
+Gemma-4-26B-A4B-it,M2 only (Auditor & Router),D25,43,86,3,3,5,35,0,169
+Gemma-4-26B-A4B-it,w/o M3 (M1 + M2),D25,43,86,2,2,13,39,0,156
+Gemma-4-26B-A4B-it,w/o Value Probe,D25,43,86,3,3,5,35,0,168
+Gemma-4-26B-A4B-it,M1+SelfCheck (w/o Rec),D25,43,86,3,3,5,35,0,165
+Gemma-4-26B-A4B-it,VeriJoin,D25,43,86,2,2,13,39,0,156
+Gemma-4-26B-A4B-it,VeriJoin (+Repair),D25,43,86,3,3,5,35,0,169
+Gemma-4-26B-A4B-it,SchemaHide+SelfCheck+Rec,D25,43,86,3,3,5,35,0,166
+Gemma-4-26B-A4B-it,M1+Generic SelfCheck+Rec,D25,43,86,3,3,5,35,0,166

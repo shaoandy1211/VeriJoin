@@ -1,6 +1,2 @@
-# Python 3.12. Offline verification and SVG plots use these two packages.
-numpy==1.26.4
-sqlglot==30.18.0
-# Additional dependencies of the optional external evaluator
-sqlparse==0.5.5
-func-timeout==4.3.5
+# Python 3.12+ with SQLite 3.37+
+sqlglot==30.12.0

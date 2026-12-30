@@ -2,8 +2,6 @@
 from collections import defaultdict, deque
 import sqlite3
 from time import perf_counter
-
-
 from copy import deepcopy
 from .projector import quote, digest
 from . import sql_guard as p
@@ -106,7 +104,7 @@ def path(projection,first,last):
     graph = defaultdict(list)
     for t,(_,_,fks,_) in projection.items():
         for left,target,right in fks:
-            link = " AND ".join(f"{t}.{a} = {target}.{b}" for a,b in zip(left,right))
+            link = [((t,a),(target,b)) for a,b in zip(left,right)]
             graph[t].append((target,link))
             graph[target].append((t,link))
     q,seen = deque([(first,[])]),{first}
